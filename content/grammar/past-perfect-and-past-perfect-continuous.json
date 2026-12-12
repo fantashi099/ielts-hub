@@ -4,7 +4,10 @@
   "titleVi": "Quá khứ hoàn thành và quá khứ hoàn thành tiếp diễn",
   "level": "B2",
   "topic": "tenses",
-  "bookUnits": [15, 16],
+  "bookUnits": [
+    15,
+    16
+  ],
   "bandFocus": "7.5",
   "summary": "Đặt hai sự kiện quá khứ theo đúng thứ tự thời gian — chìa khoá để kể chuyện và viết bối cảnh lịch sử mạch lạc.",
   "whyItMatters": "Task 1 mô tả dữ liệu có nhiều mốc thời gian, và Task 2 thường cần bối cảnh lịch sử (*By 1990, the city had already lost most of its wetlands*). Thiếu `past perfect` khiến người đọc không biết việc nào xảy ra trước; dùng thừa lại làm câu văn nặng nề. Kiểm soát được ranh giới này là dấu hiệu của band 7.5+.",
@@ -17,10 +20,23 @@
         "Without a second past reference, the past perfect usually has no job to do. *I had seen him yesterday* sounds odd because there is nothing for it to be earlier than."
       ],
       "examples": [
-        { "right": "When I arrived, the film had already started.", "note": "**had started** precedes **arrived**." },
-        { "right": "She had never flown before that trip.", "note": "Experience up to a past point." },
-        { "right": "The council had approved the plan before the consultation closed.", "note": "**before** makes the order explicit." },
-        { "right": "When I got to the station, the train had left.", "wrong": "When I got to the station, the train already left.", "note": "Vietnamese has no separate form here, but English needs **had left**." }
+        {
+          "right": "When I arrived, the film had already started.",
+          "note": "**had started** precedes **arrived**."
+        },
+        {
+          "right": "She had never flown before that trip.",
+          "note": "Experience up to a past point."
+        },
+        {
+          "right": "The council had approved the plan before the consultation closed.",
+          "note": "**before** makes the order explicit."
+        },
+        {
+          "right": "When I got to the station, the train had left.",
+          "wrong": "When I got to the station, the train already left.",
+          "note": "Vietnamese has no separate form here, but English needs **had left**."
+        }
       ]
     },
     {
@@ -31,9 +47,19 @@
         "In narrative writing, use the past perfect sparingly — one clause to set up the background, then return to the past simple for the events."
       ],
       "examples": [
-        { "right": "After he had eaten, he went out.", "note": "Formal and explicit; the past simple also works here." },
-        { "right": "The building had been evacuated before the fire spread.", "wrong": "The building was evacuated before the fire spread.", "note": "**had been evacuated** makes the earlier completion unambiguous." },
-        { "right": "I didn't know that she had resigned.", "note": "Reporting an earlier event from a past viewpoint." }
+        {
+          "right": "After he had eaten, he went out.",
+          "note": "Formal and explicit; the past simple also works here."
+        },
+        {
+          "right": "The building had been evacuated before the fire spread.",
+          "wrong": "The building was evacuated before the fire spread.",
+          "note": "**had been evacuated** makes the earlier completion unambiguous."
+        },
+        {
+          "right": "I didn't know that she had resigned.",
+          "note": "Reporting an earlier event from a past viewpoint."
+        }
       ]
     },
     {
@@ -44,9 +70,19 @@
         "It is the natural tense for cause and effect in the past: *The ground was saturated because it had been raining for days.*"
       ],
       "examples": [
-        { "right": "She was exhausted because she had been working since dawn.", "note": "Duration explaining a past state." },
-        { "right": "They had been negotiating for months when the deal collapsed.", "note": "Long process interrupted by a short event." },
-        { "right": "The road was flooded; it had been raining for three days.", "wrong": "The road was flooded; it had rained for three days.", "note": "The continuous emphasises the unbroken process leading to the flood." }
+        {
+          "right": "She was exhausted because she had been working since dawn.",
+          "note": "Duration explaining a past state."
+        },
+        {
+          "right": "They had been negotiating for months when the deal collapsed.",
+          "note": "Long process interrupted by a short event."
+        },
+        {
+          "right": "The road was flooded; it had been raining for three days.",
+          "wrong": "The road was flooded; it had rained for three days.",
+          "note": "The continuous emphasises the unbroken process leading to the flood."
+        }
       ]
     },
     {
@@ -57,12 +93,32 @@
         "Keep the anchor clear. The anchor is the later past moment — the arrival, the statement, the surprise. Everything earlier takes **had**."
       ],
       "table": {
-        "headers": ["Form", "Function", "Example"],
+        "headers": [
+          "Form",
+          "Function",
+          "Example"
+        ],
         "rows": [
-          ["had + V3", "completed before a past moment", "She had left before I arrived."],
-          ["had been + V-ing", "duration before a past moment", "She had been waiting for an hour."],
-          ["past simple", "the later event / the narrative line", "I arrived at eight."],
-          ["past simple + before/after", "sequence clear from the conjunction", "He ate, then he went out."]
+          [
+            "had + V3",
+            "completed before a past moment",
+            "She had left before I arrived."
+          ],
+          [
+            "had been + V-ing",
+            "duration before a past moment",
+            "She had been waiting for an hour."
+          ],
+          [
+            "past simple",
+            "the later event / the narrative line",
+            "I arrived at eight."
+          ],
+          [
+            "past simple + before/after",
+            "sequence clear from the conjunction",
+            "He ate, then he went out."
+          ]
         ]
       }
     },
@@ -74,9 +130,18 @@
         "Avoid stacking several past perfects in a row. One is enough to establish the earlier layer; after that, the past simple carries the story."
       ],
       "examples": [
-        { "right": "By 2000, the population had already passed one million.", "note": "A baseline established before the chart period." },
-        { "right": "By the time legislation was introduced, the damage had been done.", "note": "Passive past perfect compressing two stages." },
-        { "right": "The scheme had been running for a decade before it was evaluated.", "note": "Duration before a past evaluation." }
+        {
+          "right": "By 2000, the population had already passed one million.",
+          "note": "A baseline established before the chart period."
+        },
+        {
+          "right": "By the time legislation was introduced, the damage had been done.",
+          "note": "Passive past perfect compressing two stages."
+        },
+        {
+          "right": "The scheme had been running for a decade before it was evaluated.",
+          "note": "Duration before a past evaluation."
+        }
       ]
     }
   ],
@@ -118,8 +183,13 @@
       "id": "ex1",
       "type": "mcq",
       "question": "When we got to the theatre, the play ___.",
-      "options": ["already started", "had already started", "has already started", "was already starting"],
-      "answerIndex": 1,
+      "options": [
+        "already started",
+        "has already started",
+        "was already starting",
+        "had already started"
+      ],
+      "answerIndex": 3,
       "explanation": "Vở kịch bắt đầu trước khi chúng tôi đến → **past perfect**."
     },
     {
@@ -128,19 +198,24 @@
       "question": "Which sentence is correct?",
       "options": [
         "I had seen him yesterday at the market.",
-        "I saw him yesterday at the market.",
         "I have seen him yesterday at the market.",
+        "I saw him yesterday at the market.",
         "I was seeing him yesterday at the market."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "Một sự kiện quá khứ đơn lẻ, không có mốc so sánh thứ hai → **past simple**."
     },
     {
       "id": "ex3",
       "type": "mcq",
       "question": "She was tired because she ___ since 5 a.m.",
-      "options": ["worked", "had been working", "has been working", "was working"],
-      "answerIndex": 1,
+      "options": [
+        "was working",
+        "worked",
+        "has been working",
+        "had been working"
+      ],
+      "answerIndex": 3,
       "explanation": "Hoạt động kéo dài trước một trạng thái trong quá khứ → **past perfect continuous**."
     },
     {
@@ -148,9 +223,9 @@
       "type": "mcq",
       "question": "Which sentence shows that the evacuation happened first?",
       "options": [
-        "The building was evacuated before the fire spread.",
-        "The building had been evacuated before the fire spread.",
         "The building is evacuated before the fire spread.",
+        "The building had been evacuated before the fire spread.",
+        "The building was evacuated before the fire spread.",
         "The building has been evacuated before the fire spread."
       ],
       "answerIndex": 1,
@@ -161,19 +236,21 @@
       "type": "mcq",
       "question": "Which sentence combines the past perfect continuous and the past simple correctly?",
       "options": [
-        "She had been working there for two years before she had left.",
         "She had been working there for two years before she left.",
         "She was working there for two years before she had left.",
+        "She had been working there for two years before she had left.",
         "She has been working there for two years before she left."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "Chỉ mệnh đề trước dùng **past perfect**; mệnh đề sau **before** dùng **past simple**."
     },
     {
       "id": "ex6",
       "type": "gap",
       "question": "By the time the ambulance arrived, the patient ___ (regain) consciousness.",
-      "answers": ["had regained"],
+      "answers": [
+        "had regained"
+      ],
       "hint": "By the time + past simple",
       "explanation": "Hành động hoàn tất trước mốc **arrived** → past perfect."
     },
@@ -181,7 +258,9 @@
       "id": "ex7",
       "type": "gap",
       "question": "The streets were empty because everyone ___ (go) home early.",
-      "answers": ["had gone"],
+      "answers": [
+        "had gone"
+      ],
       "hint": "nguyên nhân của trạng thái quá khứ",
       "explanation": "Việc về nhà xảy ra trước trạng thái đường vắng → past perfect."
     },
@@ -189,7 +268,9 @@
       "id": "ex8",
       "type": "gap",
       "question": "They ___ (negotiate) for six months when the deal finally collapsed.",
-      "answers": ["had been negotiating"],
+      "answers": [
+        "had been negotiating"
+      ],
       "hint": "for six months + when",
       "explanation": "Quá trình kéo dài trước sự kiện **collapsed** → past perfect continuous."
     },
@@ -197,7 +278,9 @@
       "id": "ex9",
       "type": "gap",
       "question": "I was surprised that so few candidates ___ (apply) for the scholarship.",
-      "answers": ["had applied"],
+      "answers": [
+        "had applied"
+      ],
       "hint": "trước cảm giác ngạc nhiên",
       "explanation": "Việc nộp đơn xảy ra trước **was surprised** → past perfect."
     },
@@ -205,7 +288,9 @@
       "id": "ex10",
       "type": "gap",
       "question": "By 1990, the city ___ (already / lose) most of its wetlands.",
-      "answers": ["had already lost"],
+      "answers": [
+        "had already lost"
+      ],
       "hint": "By 1990",
       "explanation": "**By + mốc quá khứ** đánh dấu hành động hoàn tất trước mốc đó → past perfect."
     }

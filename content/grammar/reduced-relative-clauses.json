@@ -4,7 +4,9 @@
   "titleVi": "Rút gọn mệnh đề quan hệ",
   "level": "C1",
   "topic": "relative-clauses",
-  "bookUnits": [97],
+  "bookUnits": [
+    97
+  ],
   "bandFocus": "8.0",
   "summary": "Bỏ who/which/that + be để nén cả mệnh đề vào một cụm từ — dấu hiệu câu văn học thuật band 8.",
   "whyItMatters": "Ở band 7.0 bạn viết đúng mệnh đề quan hệ; ở band 8.0 bạn biết **nén** nó. Giám khảo gọi đó là *complex noun phrases*: *policies **aimed at** cutting emissions*, *households **earning** below the poverty line*. Dùng sai dạng `-ing`/`-ed` thì câu tối nghĩa ngay, nên đây là điểm ngữ pháp vừa ghi điểm vừa dễ mất điểm.",
@@ -17,9 +19,20 @@
         "Only two forms do most of the work: the **present participle (-ing)** when the original verb is active, and the **past participle (-ed / V3)** when it is passive."
       ],
       "examples": [
-        { "right": "The report examining air quality in Hanoi was published last week.", "wrong": "The report which examining air quality in Hanoi was published last week.", "note": "Active verb → **-ing**; never keep *which* and drop *be* at the same time." },
-        { "right": "Data collected by the census suggest a north–south divide.", "wrong": "Data collecting by the census suggest a north–south divide.", "note": "The data do not collect anything — passive meaning needs the past participle." },
-        { "right": "Cities facing severe congestion have started to charge drivers.", "note": "**facing** = which face — an active habit, so -ing is correct." }
+        {
+          "right": "The report examining air quality in Hanoi was published last week.",
+          "wrong": "The report which examining air quality in Hanoi was published last week.",
+          "note": "Active verb → **-ing**; never keep *which* and drop *be* at the same time."
+        },
+        {
+          "right": "Data collected by the census suggest a north–south divide.",
+          "wrong": "Data collecting by the census suggest a north–south divide.",
+          "note": "The data do not collect anything — passive meaning needs the past participle."
+        },
+        {
+          "right": "Cities facing severe congestion have started to charge drivers.",
+          "note": "**facing** = which face — an active habit, so -ing is correct."
+        }
       ]
     },
     {
@@ -30,13 +43,37 @@
         "The table shows which clauses survive reduction and which must stay full."
       ],
       "table": {
-        "headers": ["Full relative clause", "Reduced form", "Why it works"],
+        "headers": [
+          "Full relative clause",
+          "Reduced form",
+          "Why it works"
+        ],
         "rows": [
-          ["workers who were made redundant", "workers made redundant", "passive → past participle"],
-          ["a report that examines air quality", "a report examining air quality", "active, present → -ing"],
-          ["a trend that has continued since 2010", "a trend continuing since 2010", "active → -ing carries the ongoing sense"],
-          ["the scheme, which was launched in 2022", "the scheme, launched in 2022", "non-defining passive reduction"],
-          ["the book which I bought", "no reduced form", "pronoun is the object, not the subject"]
+          [
+            "workers who were made redundant",
+            "workers made redundant",
+            "passive → past participle"
+          ],
+          [
+            "a report that examines air quality",
+            "a report examining air quality",
+            "active, present → -ing"
+          ],
+          [
+            "a trend that has continued since 2010",
+            "a trend continuing since 2010",
+            "active → -ing carries the ongoing sense"
+          ],
+          [
+            "the scheme, which was launched in 2022",
+            "the scheme, launched in 2022",
+            "non-defining passive reduction"
+          ],
+          [
+            "the book which I bought",
+            "no reduced form",
+            "pronoun is the object, not the subject"
+          ]
         ]
       }
     },
@@ -48,9 +85,20 @@
         "Intransitive verbs normally take **-ing** only, because there is no object to receive the action: *the population **growing** fastest*, never *the population grown fastest*."
       ],
       "examples": [
-        { "right": "Families living in overcrowded housing report higher rates of stress.", "wrong": "Families lived in overcrowded housing report higher rates of stress.", "note": "The families are the ones doing the living — active, so **living**." },
-        { "right": "The taxes imposed on sugary drinks reduced consumption.", "wrong": "The taxes imposing on sugary drinks reduced consumption.", "note": "Taxes are imposed by the government — passive." },
-        { "right": "A government attempting to cut spending must explain its priorities.", "note": "**attempting** = which attempts; the government is the agent." }
+        {
+          "right": "Families living in overcrowded housing report higher rates of stress.",
+          "wrong": "Families lived in overcrowded housing report higher rates of stress.",
+          "note": "The families are the ones doing the living — active, so **living**."
+        },
+        {
+          "right": "The taxes imposed on sugary drinks reduced consumption.",
+          "wrong": "The taxes imposing on sugary drinks reduced consumption.",
+          "note": "Taxes are imposed by the government — passive."
+        },
+        {
+          "right": "A government attempting to cut spending must explain its priorities.",
+          "note": "**attempting** = which attempts; the government is the agent."
+        }
       ]
     },
     {
@@ -61,9 +109,19 @@
         "Used sparingly, it gives a formal, evaluative tone that suits conclusions and topic sentences."
       ],
       "examples": [
-        { "right": "Norway was the first country to tax carbon emissions at scale.", "note": "country = subject of *tax*." },
-        { "right": "This is the only study to compare all five regions.", "note": "Superlative-type frame + to-infinitive." },
-        { "right": "The first policy that the ministry approved was a subsidy for solar panels.", "wrong": "The first policy to approve was a subsidy for solar panels.", "note": "Here *policy* is the object of *approve*, so keep the full clause." }
+        {
+          "right": "Norway was the first country to tax carbon emissions at scale.",
+          "note": "country = subject of *tax*."
+        },
+        {
+          "right": "This is the only study to compare all five regions.",
+          "note": "Superlative-type frame + to-infinitive."
+        },
+        {
+          "right": "The first policy that the ministry approved was a subsidy for solar panels.",
+          "wrong": "The first policy to approve was a subsidy for solar panels.",
+          "note": "Here *policy* is the object of *approve*, so keep the full clause."
+        }
       ]
     },
     {
@@ -74,9 +132,19 @@
         "Do not stack reductions. One reduced clause per noun phrase is the readable limit; beyond that, restore a full relative clause or split the sentence. Dense is not the same as complex."
       ],
       "examples": [
-        { "right": "Residents affected by the new flight path have demanded compensation.", "note": "Compact subject; the main verb *have demanded* carries the argument." },
-        { "right": "The figure for graduates entering teaching fell sharply after 2015.", "note": "Task 1: the reduced clause identifies the category." },
-        { "right": "Companies pioneering green technology often struggle to scale up.", "wrong": "Companies pioneered green technology often struggle to scale up.", "note": "Active present meaning → **-ing**, not the past participle." }
+        {
+          "right": "Residents affected by the new flight path have demanded compensation.",
+          "note": "Compact subject; the main verb *have demanded* carries the argument."
+        },
+        {
+          "right": "The figure for graduates entering teaching fell sharply after 2015.",
+          "note": "Task 1: the reduced clause identifies the category."
+        },
+        {
+          "right": "Companies pioneering green technology often struggle to scale up.",
+          "wrong": "Companies pioneered green technology often struggle to scale up.",
+          "note": "Active present meaning → **-ing**, not the past participle."
+        }
       ]
     }
   ],
@@ -118,16 +186,26 @@
       "id": "ex1",
       "type": "mcq",
       "question": "The students ___ in rural areas often face longer commutes.",
-      "options": ["living", "lived", "who living", "live"],
-      "answerIndex": 0,
+      "options": [
+        "who living",
+        "living",
+        "live",
+        "lived"
+      ],
+      "answerIndex": 1,
       "explanation": "Students are the ones who live there — active meaning → **living**."
     },
     {
       "id": "ex2",
       "type": "mcq",
       "question": "The report ___ by the environment ministry warns of severe water stress.",
-      "options": ["publishing", "published", "which publishing", "publishes"],
-      "answerIndex": 1,
+      "options": [
+        "publishes",
+        "publishing",
+        "published",
+        "which publishing"
+      ],
+      "answerIndex": 2,
       "explanation": "The report is published by someone — passive → past participle **published**."
     },
     {
@@ -135,12 +213,12 @@
       "type": "mcq",
       "question": "Which sentence cannot be reduced?",
       "options": [
-        "The workers who were dismissed last month are appealing.",
+        "The trend which has continued since 2010 worries economists.",
         "The city which attracts the most tourists is Da Nang.",
-        "The book which I borrowed from the library was overdue.",
-        "The trend which has continued since 2010 worries economists."
+        "The workers who were dismissed last month are appealing.",
+        "The book which I borrowed from the library was overdue."
       ],
-      "answerIndex": 2,
+      "answerIndex": 3,
       "explanation": "*Which* is the **object** of *borrowed*, so the clause has its own subject (*I*) and cannot be reduced."
     },
     {
@@ -148,10 +226,10 @@
       "type": "mcq",
       "question": "Choose the correct reduced form of: *The policies that were introduced in 2019 changed the market.*",
       "options": [
-        "The policies introducing in 2019 changed the market.",
+        "The policies introduce in 2019 changed the market.",
         "The policies introduced in 2019 changed the market.",
-        "The policies which introduced in 2019 changed the market.",
-        "The policies introduce in 2019 changed the market."
+        "The policies introducing in 2019 changed the market.",
+        "The policies which introduced in 2019 changed the market."
       ],
       "answerIndex": 1,
       "explanation": "Passive relative clause → past participle, with **that were** deleted."
@@ -162,9 +240,9 @@
       "question": "Which sentence uses the to-infinitive reduction correctly?",
       "options": [
         "She was the first scientist to identify the virus.",
-        "She was the first scientist to the virus was identified.",
+        "She was the first scientist identifying the virus first.",
         "The virus was the first to identify by her.",
-        "She was the first scientist identifying the virus first."
+        "She was the first scientist to the virus was identified."
       ],
       "answerIndex": 0,
       "explanation": "**the first + noun + to-infinitive** works when the noun is the subject of the verb — *she* identifies the virus."
@@ -173,7 +251,9 @@
       "id": "ex6",
       "type": "gap",
       "question": "Households ___ (earn) above the national average spend more on leisure.",
-      "answers": ["earning"],
+      "answers": [
+        "earning"
+      ],
       "hint": "active meaning",
       "explanation": "Households earn money — active → **earning**."
     },
@@ -181,7 +261,9 @@
       "id": "ex7",
       "type": "gap",
       "question": "The data ___ (collect) between 2010 and 2020 show a steady decline.",
-      "answers": ["collected"],
+      "answers": [
+        "collected"
+      ],
       "hint": "passive meaning",
       "explanation": "Data are collected by researchers → past participle **collected**."
     },
@@ -189,7 +271,9 @@
       "id": "ex8",
       "type": "gap",
       "question": "The number of people ___ (work) from home has doubled since 2019.",
-      "answers": ["working"],
+      "answers": [
+        "working"
+      ],
       "hint": "people do the working",
       "explanation": "People work from home — active → **working**."
     },
@@ -197,7 +281,9 @@
       "id": "ex9",
       "type": "gap",
       "question": "The tax ___ (impose) on single-use plastics was unpopular with manufacturers.",
-      "answers": ["imposed"],
+      "answers": [
+        "imposed"
+      ],
       "hint": "the tax is imposed",
       "explanation": "The tax is imposed by the government → past participle **imposed**."
     },
@@ -205,7 +291,9 @@
       "id": "ex10",
       "type": "gap",
       "question": "Norway was the first country ___ (introduce) a carbon tax at national level.",
-      "answers": ["to introduce"],
+      "answers": [
+        "to introduce"
+      ],
       "hint": "the first + to-infinitive",
       "explanation": "**the first country** is the subject of *introduce*, so the to-infinitive reduction is correct."
     }

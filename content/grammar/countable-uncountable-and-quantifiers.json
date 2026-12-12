@@ -4,7 +4,11 @@
   "titleVi": "Danh từ đếm được, không đếm được và lượng từ",
   "level": "B1",
   "topic": "articles-nouns",
-  "bookUnits": [69, 70, 87],
+  "bookUnits": [
+    69,
+    70,
+    87
+  ],
   "bandFocus": "7.0",
   "summary": "Danh sách danh từ không đếm được người Việt hay chia số nhiều, cùng much/many, few/little và các đơn vị đo.",
   "whyItMatters": "*Informations, advices, furnitures* là những lỗi mà người Việt mắc nhiều nhất vì tiếng Việt cho phép nói *những thông tin*, *những lời khuyên*. Trong Writing Task 1 và 2, nhóm từ này xuất hiện ở mọi đoạn — *information, research, evidence, data* — nên chỉ một lỗi chia số nhiều cũng đủ làm giám khảo ghi nhận là lỗi hệ thống.",
@@ -17,14 +21,35 @@
         "Some nouns are countable in one meaning and uncountable in another. *Chicken* (the animal) is countable; *chicken* (the meat) is uncountable. *Paper* (material) is uncountable; *a paper* (a newspaper or an essay) is countable."
       ],
       "table": {
-        "headers": ["Countable", "Uncountable"],
+        "headers": [
+          "Countable",
+          "Uncountable"
+        ],
         "rows": [
-          ["a job / two jobs", "work"],
-          ["a suggestion / three suggestions", "advice"],
-          ["a study / several studies", "research"],
-          ["a fact / these facts", "information / evidence"],
-          ["a room / two rooms", "accommodation"],
-          ["a suitcase / two suitcases", "luggage / baggage"]
+          [
+            "a job / two jobs",
+            "work"
+          ],
+          [
+            "a suggestion / three suggestions",
+            "advice"
+          ],
+          [
+            "a study / several studies",
+            "research"
+          ],
+          [
+            "a fact / these facts",
+            "information / evidence"
+          ],
+          [
+            "a room / two rooms",
+            "accommodation"
+          ],
+          [
+            "a suitcase / two suitcases",
+            "luggage / baggage"
+          ]
         ]
       }
     },
@@ -36,9 +61,21 @@
         "A few of them look plural but are singular: *news*, *mathematics*, *physics*, *economics*, *politics* (as a subject). *The news is on at nine.*"
       ],
       "examples": [
-        { "right": "She gave me some useful advice.", "wrong": "She gave me some useful advices.", "note": "*advice* không có số nhiều; muốn đếm thì dùng *a piece of advice*." },
-        { "right": "The research was conducted over two years.", "wrong": "The researches were conducted over two years.", "note": "*research* không đếm được; nhiều nghiên cứu thì nói *several studies*." },
-        { "right": "All the furniture was replaced.", "wrong": "All the furnitures were replaced.", "note": "Động từ chia **số ít** với danh từ không đếm được." }
+        {
+          "right": "She gave me some useful advice.",
+          "wrong": "She gave me some useful advices.",
+          "note": "*advice* không có số nhiều; muốn đếm thì dùng *a piece of advice*."
+        },
+        {
+          "right": "The research was conducted over two years.",
+          "wrong": "The researches were conducted over two years.",
+          "note": "*research* không đếm được; nhiều nghiên cứu thì nói *several studies*."
+        },
+        {
+          "right": "All the furniture was replaced.",
+          "wrong": "All the furnitures were replaced.",
+          "note": "Động từ chia **số ít** với danh từ không đếm được."
+        }
       ]
     },
     {
@@ -49,14 +86,42 @@
         "**a few** and **a little** mean \"some, a small amount\" and are positive. **few** and **little** without *a* mean \"almost none\" and are negative: *Few people attended* (almost nobody came) versus *A few people attended* (some came)."
       ],
       "table": {
-        "headers": ["Quantifier", "Used with", "Example"],
+        "headers": [
+          "Quantifier",
+          "Used with",
+          "Example"
+        ],
         "rows": [
-          ["many", "plural countable", "Many graduates move abroad."],
-          ["much", "uncountable", "There isn't much demand for it."],
-          ["a lot of / lots of", "both", "A lot of research has been done."],
-          ["a few / few", "plural countable", "A few students failed. / Few students failed."],
-          ["a little / little", "uncountable", "There is a little time left. / There is little time left."],
-          ["fewer / less", "fewer + plural, less + uncountable", "Fewer cars, less pollution."]
+          [
+            "many",
+            "plural countable",
+            "Many graduates move abroad."
+          ],
+          [
+            "much",
+            "uncountable",
+            "There isn't much demand for it."
+          ],
+          [
+            "a lot of / lots of",
+            "both",
+            "A lot of research has been done."
+          ],
+          [
+            "a few / few",
+            "plural countable",
+            "A few students failed. / Few students failed."
+          ],
+          [
+            "a little / little",
+            "uncountable",
+            "There is a little time left. / There is little time left."
+          ],
+          [
+            "fewer / less",
+            "fewer + plural, less + uncountable",
+            "Fewer cars, less pollution."
+          ]
         ]
       }
     },
@@ -68,9 +133,19 @@
         "**no + noun** makes the verb positive: *There are no vacancies* (= *There aren't any vacancies*). Do not double the negative: *There aren't no vacancies* is non-standard."
       ],
       "examples": [
-        { "right": "We need some more equipment.", "note": "*equipment* uncountable, *some* + singular verb agreement." },
-        { "right": "There wasn't any evidence to support the claim.", "note": "Negative → **any**." },
-        { "right": "No additional funding was provided.", "wrong": "There wasn't no additional funding provided.", "note": "**no** thay cho *not any*, không dùng cả hai." }
+        {
+          "right": "We need some more equipment.",
+          "note": "*equipment* uncountable, *some* + singular verb agreement."
+        },
+        {
+          "right": "There wasn't any evidence to support the claim.",
+          "note": "Negative → **any**."
+        },
+        {
+          "right": "No additional funding was provided.",
+          "wrong": "There wasn't no additional funding provided.",
+          "note": "**no** thay cho *not any*, không dùng cả hai."
+        }
       ]
     },
     {
@@ -81,14 +156,35 @@
         "Some dual-meaning nouns shift with the partitive: *a hair* (one strand) versus *hair* (the mass); *an experience* (one event) versus *experience* (knowledge); *a noise* (one sound) versus *noise* (the phenomenon); *a room* (one room) versus *room* (space)."
       ],
       "table": {
-        "headers": ["Uncountable", "Counted form"],
+        "headers": [
+          "Uncountable",
+          "Counted form"
+        ],
         "rows": [
-          ["advice", "a piece of advice / two pieces of advice"],
-          ["information", "a piece of information / an item of information"],
-          ["furniture", "a piece of furniture / an item of furniture"],
-          ["equipment", "a piece of equipment"],
-          ["bread", "a slice of bread / a loaf of bread"],
-          ["research", "a study / a piece of research"]
+          [
+            "advice",
+            "a piece of advice / two pieces of advice"
+          ],
+          [
+            "information",
+            "a piece of information / an item of information"
+          ],
+          [
+            "furniture",
+            "a piece of furniture / an item of furniture"
+          ],
+          [
+            "equipment",
+            "a piece of equipment"
+          ],
+          [
+            "bread",
+            "a slice of bread / a loaf of bread"
+          ],
+          [
+            "research",
+            "a study / a piece of research"
+          ]
         ]
       }
     }
@@ -131,24 +227,39 @@
       "id": "ex1",
       "type": "mcq",
       "question": "The researcher collected ___ information over six months.",
-      "options": ["many", "a large number of", "a great deal of", "few"],
-      "answerIndex": 2,
+      "options": [
+        "a great deal of",
+        "a large number of",
+        "few",
+        "many"
+      ],
+      "answerIndex": 0,
       "explanation": "*information* không đếm được → **a great deal of**; *many* và *a large number of* chỉ dùng với số nhiều đếm được."
     },
     {
       "id": "ex2",
       "type": "mcq",
       "question": "There are ___ applicants this year than last year.",
-      "options": ["less", "fewer", "little", "much"],
-      "answerIndex": 1,
+      "options": [
+        "less",
+        "little",
+        "fewer",
+        "much"
+      ],
+      "answerIndex": 2,
       "explanation": "*applicants* đếm được số nhiều → **fewer**."
     },
     {
       "id": "ex3",
       "type": "mcq",
       "question": "Could you give me ___ information about the course?",
-      "options": ["an", "some", "many", "a few"],
-      "answerIndex": 1,
+      "options": [
+        "a few",
+        "many",
+        "an",
+        "some"
+      ],
+      "answerIndex": 3,
       "explanation": "*information* không đếm được → **some** (không dùng *an* hay *many*)."
     },
     {
@@ -157,18 +268,23 @@
       "question": "Which sentence is correct?",
       "options": [
         "The equipments were delivered yesterday.",
-        "The equipment was delivered yesterday.",
         "The equipment were delivered yesterday.",
+        "The equipment was delivered yesterday.",
         "An equipment was delivered yesterday."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "*equipment* không đếm được → không có *-s*, động từ số ít, không dùng *an*."
     },
     {
       "id": "ex5",
       "type": "mcq",
       "question": "___ people attended the meeting, so it was cancelled.",
-      "options": ["A few", "Few", "A little", "Little"],
+      "options": [
+        "Little",
+        "Few",
+        "A little",
+        "A few"
+      ],
       "answerIndex": 1,
       "explanation": "**Few** (không có *a*) nghĩa là *rất ít, gần như không có* — phù hợp với việc phải hủy buổi họp."
     },
@@ -176,7 +292,9 @@
       "id": "ex6",
       "type": "gap",
       "question": "She gave me two ___ of advice before the interview.",
-      "answers": ["pieces"],
+      "answers": [
+        "pieces"
+      ],
       "hint": "partitive for advice",
       "explanation": "**a piece of advice** → số nhiều *two pieces of advice*."
     },
@@ -184,7 +302,10 @@
       "id": "ex7",
       "type": "gap",
       "question": "The news ___ (be) better than we expected.",
-      "answers": ["is", "was"],
+      "answers": [
+        "is",
+        "was"
+      ],
       "hint": "news + verb",
       "explanation": "**news** chia số ít: *The news is/was better...*"
     },
@@ -192,7 +313,10 @@
       "id": "ex8",
       "type": "gap",
       "question": "We don't have ___ time left before the deadline.",
-      "answers": ["much", "any"],
+      "answers": [
+        "much",
+        "any"
+      ],
       "hint": "negative + uncountable",
       "explanation": "*time* không đếm được, câu phủ định → **much** hoặc **any**."
     },
@@ -200,7 +324,9 @@
       "id": "ex9",
       "type": "gap",
       "question": "There is ___ hope of finding a cheap flat in the centre.",
-      "answers": ["little"],
+      "answers": [
+        "little"
+      ],
       "hint": "almost none",
       "explanation": "**little** (không có *a*) = gần như không có."
     },
@@ -208,7 +334,9 @@
       "id": "ex10",
       "type": "gap",
       "question": "The government has invested a great ___ in public transport.",
-      "answers": ["deal"],
+      "answers": [
+        "deal"
+      ],
       "hint": "a great ___ of + uncountable",
       "explanation": "**a great deal of** + danh từ không đếm được."
     }

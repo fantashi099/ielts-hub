@@ -185,11 +185,11 @@
       "question": "The proportion of remote workers ___ sharply since the pandemic began.",
       "options": [
         "rose",
-        "has risen",
+        "was rising",
         "had risen",
-        "was rising"
+        "has risen"
       ],
-      "answerIndex": 1,
+      "answerIndex": 3,
       "explanation": "**since the pandemic began** opens a period that continues to now → present perfect **has risen**."
     },
     {
@@ -197,12 +197,12 @@
       "type": "mcq",
       "question": "In 2019, the government ___ a new tax on single-use plastics.",
       "options": [
-        "has introduced",
-        "introduced",
+        "introduces",
         "has been introducing",
-        "introduces"
+        "has introduced",
+        "introduced"
       ],
-      "answerIndex": 1,
+      "answerIndex": 3,
       "explanation": "**In 2019** is finished time → past simple."
     },
     {
@@ -210,10 +210,10 @@
       "type": "mcq",
       "question": "This is the highest level of air pollution the city ___ in a decade.",
       "options": [
-        "recorded",
+        "had recorded",
         "has recorded",
         "records",
-        "had recorded"
+        "recorded"
       ],
       "answerIndex": 1,
       "explanation": "After **This is the highest level ...**, the experience up to now takes the present perfect."
@@ -223,12 +223,12 @@
       "type": "mcq",
       "question": "Which sentence is correct?",
       "options": [
+        "I have been visiting Da Nang last summer.",
         "I have visited Da Nang last summer.",
         "I visited Da Nang last summer.",
-        "I have been visiting Da Nang last summer.",
         "I visit Da Nang last summer."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "**last summer** is finished, so the past simple is the only correct choice."
     },
     {
@@ -287,12 +287,12 @@
       "type": "mcq",
       "question": "Choose the sentence that describes an open-ended trend.",
       "options": [
-        "Sales fell between 2010 and 2020.",
         "Sales have fallen since 2020.",
-        "Sales fell in 2020.",
-        "Sales were falling in 2020."
+        "Sales were falling in 2020.",
+        "Sales fell between 2010 and 2020.",
+        "Sales fell in 2020."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "Only **since 2020** leaves the period open, so only the present perfect is appropriate."
     }
   ]

@@ -4,7 +4,11 @@
   "titleVi": "Trạng từ và vị trí trạng từ",
   "level": "B2",
   "topic": "adjectives-adverbs",
-  "bookUnits": [100, 101, 110],
+  "bookUnits": [
+    100,
+    101,
+    110
+  ],
   "bandFocus": "7.5",
   "summary": "Đặt trạng từ đúng chỗ — giữa trợ động từ và động từ chính, không chen giữa động từ và tân ngữ.",
   "whyItMatters": "Trạng từ sai vị trí là lỗi band 6 điển hình vì câu vẫn hiểu được nhưng nghe *lệch*: *I like very much this book*, *She speaks very well English*. Trong Writing Task 1, trạng từ chỉ mức độ (`sharply`, `steadily`, `marginally`) quyết định độ chính xác của mô tả xu hướng; đặt sai chỗ, câu mất tự nhiên và mất điểm Lexical Resource lẫn Grammar.",
@@ -17,9 +21,20 @@
         "So the same idea takes two shapes: *a **serious** problem* (adjective + noun) versus *the problem **seriously** affects rural schools* (adverb + verb)."
       ],
       "examples": [
-        { "right": "The number of cyclists rose sharply after the lane opened.", "wrong": "The number of cyclists rose sharp after the lane opened.", "note": "*Rose* is a verb, so it needs the adverb **sharply**." },
-        { "right": "The scheme looks promising.", "wrong": "The scheme looks promisingly.", "note": "**look** is a linking verb here → adjective." },
-        { "right": "Researchers measured the decline accurately.", "note": "Adverb modifies the verb *measured*." }
+        {
+          "right": "The number of cyclists rose sharply after the lane opened.",
+          "wrong": "The number of cyclists rose sharp after the lane opened.",
+          "note": "*Rose* is a verb, so it needs the adverb **sharply**."
+        },
+        {
+          "right": "The scheme looks promising.",
+          "wrong": "The scheme looks promisingly.",
+          "note": "**look** is a linking verb here → adjective."
+        },
+        {
+          "right": "Researchers measured the decline accurately.",
+          "note": "Adverb modifies the verb *measured*."
+        }
       ]
     },
     {
@@ -30,14 +45,42 @@
         "Notice how much the meaning shifts: *He works hard* (he is diligent) versus *He hardly works* (he does almost nothing). One letter changes the claim entirely."
       ],
       "table": {
-        "headers": ["Adverb", "Meaning", "Example"],
+        "headers": [
+          "Adverb",
+          "Meaning",
+          "Example"
+        ],
         "rows": [
-          ["hard", "with effort", "Rural teachers work hard for low pay."],
-          ["hardly", "almost not", "The two groups hardly differ in income."],
-          ["late", "not on time", "The train arrived late again."],
-          ["lately", "recently", "Lately, the city has focused on cycling."],
-          ["nearly", "almost", "Nearly half of respondents supported the tax."],
-          ["well", "in a good way", "The policy has worked well in small towns."]
+          [
+            "hard",
+            "with effort",
+            "Rural teachers work hard for low pay."
+          ],
+          [
+            "hardly",
+            "almost not",
+            "The two groups hardly differ in income."
+          ],
+          [
+            "late",
+            "not on time",
+            "The train arrived late again."
+          ],
+          [
+            "lately",
+            "recently",
+            "Lately, the city has focused on cycling."
+          ],
+          [
+            "nearly",
+            "almost",
+            "Nearly half of respondents supported the tax."
+          ],
+          [
+            "well",
+            "in a good way",
+            "The policy has worked well in small towns."
+          ]
         ]
       }
     },
@@ -49,9 +92,21 @@
         "Mid-position adverbs never split a verb from its object. *I like very much this book* fails because *very much* sits between *like* and *this book*; write *I like this book very much*."
       ],
       "examples": [
-        { "right": "The government has consistently underestimated demand for housing.", "wrong": "The government has underestimated consistently demand for housing.", "note": "After the first auxiliary **has**." },
-        { "right": "We are usually charged for extra baggage.", "wrong": "We usually are charged for extra baggage.", "note": "After **be**." },
-        { "right": "She reads the report carefully every morning.", "wrong": "She reads carefully the report every morning.", "note": "Never put an adverb between verb and object." }
+        {
+          "right": "The government has consistently underestimated demand for housing.",
+          "wrong": "The government has underestimated consistently demand for housing.",
+          "note": "After the first auxiliary **has**."
+        },
+        {
+          "right": "We are usually charged for extra baggage.",
+          "wrong": "We usually are charged for extra baggage.",
+          "note": "After **be**."
+        },
+        {
+          "right": "She reads the report carefully every morning.",
+          "wrong": "She reads carefully the report every morning.",
+          "note": "Never put an adverb between verb and object."
+        }
       ]
     },
     {
@@ -62,9 +117,19 @@
         "Keep long phrases out of the middle of the sentence. A short adverb can sit mid-sentence; a five-word prepositional phrase cannot: *The council, **in response to mounting criticism**, revised the plan* is fine, but *The council revised in response to mounting criticism the plan* is not."
       ],
       "examples": [
-        { "right": "The proportion of graduates working abroad rose steadily between 2010 and 2020.", "note": "manner (*steadily*) → time (*between…*)." },
-        { "right": "In coastal cities, property prices have doubled since 2015.", "note": "Fronted place phrase for topic emphasis." },
-        { "right": "She explained the method clearly at the start of the seminar.", "wrong": "She explained clearly the method at the start of the seminar.", "note": "Verb and object stay together." }
+        {
+          "right": "The proportion of graduates working abroad rose steadily between 2010 and 2020.",
+          "note": "manner (*steadily*) → time (*between…*)."
+        },
+        {
+          "right": "In coastal cities, property prices have doubled since 2015.",
+          "note": "Fronted place phrase for topic emphasis."
+        },
+        {
+          "right": "She explained the method clearly at the start of the seminar.",
+          "wrong": "She explained clearly the method at the start of the seminar.",
+          "note": "Verb and object stay together."
+        }
       ]
     },
     {
@@ -75,9 +140,18 @@
         "In academic writing, place hedges mid-sentence for a measured tone: *This **arguably** reflects a deeper skills mismatch*, rather than the blunt *This reflects a skills mismatch*."
       ],
       "examples": [
-        { "right": "Only two of the ten regions met the target.", "note": "**only** limits *two of the ten regions*." },
-        { "right": "The region only met two of the ten targets.", "note": "Different claim: it met two and no more." },
-        { "right": "Arguably, the policy has done more harm than good.", "note": "Comment adverb + comma frames the whole sentence as a judgement." }
+        {
+          "right": "Only two of the ten regions met the target.",
+          "note": "**only** limits *two of the ten regions*."
+        },
+        {
+          "right": "The region only met two of the ten targets.",
+          "note": "Different claim: it met two and no more."
+        },
+        {
+          "right": "Arguably, the policy has done more harm than good.",
+          "note": "Comment adverb + comma frames the whole sentence as a judgement."
+        }
       ]
     }
   ],
@@ -119,16 +193,26 @@
       "id": "ex1",
       "type": "mcq",
       "question": "The proportion of households renting privately rose ___ between 2005 and 2015.",
-      "options": ["sharp", "sharply", "sharpness", "sharpen"],
-      "answerIndex": 1,
+      "options": [
+        "sharpness",
+        "sharpen",
+        "sharply",
+        "sharp"
+      ],
+      "answerIndex": 2,
       "explanation": "*Rose* is a verb → adverb **sharply**."
     },
     {
       "id": "ex2",
       "type": "mcq",
       "question": "The new measures look ___ on paper.",
-      "options": ["reasonably", "reasonable", "reason", "reasoned"],
-      "answerIndex": 1,
+      "options": [
+        "reasoned",
+        "reason",
+        "reasonably",
+        "reasonable"
+      ],
+      "answerIndex": 3,
       "explanation": "**look** is a linking verb → adjective **reasonable**."
     },
     {
@@ -136,27 +220,37 @@
       "type": "mcq",
       "question": "Which sentence is correct?",
       "options": [
-        "I like very much this policy.",
         "I like this policy very much.",
+        "I like very much this policy.",
         "I very much like this policy much.",
         "I like this very much policy."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "The object stays next to the verb; *very much* goes at the end."
     },
     {
       "id": "ex4",
       "type": "mcq",
       "question": "He ___ works; he spends most of the day on his phone.",
-      "options": ["hard", "hardly", "harder", "hardly ever"],
-      "answerIndex": 1,
+      "options": [
+        "hardly ever",
+        "hard",
+        "harder",
+        "hardly"
+      ],
+      "answerIndex": 3,
       "explanation": "The second clause shows he does almost nothing → **hardly**."
     },
     {
       "id": "ex5",
       "type": "mcq",
       "question": "The committee has ___ reached a decision.",
-      "options": ["yet", "already", "still", "ever"],
+      "options": [
+        "ever",
+        "already",
+        "still",
+        "yet"
+      ],
       "answerIndex": 1,
       "explanation": "Positive statement with *has* → **already** (sooner than expected). *Yet* is for negatives and questions."
     },
@@ -164,7 +258,9 @@
       "id": "ex6",
       "type": "gap",
       "question": "The team has ___ (probable) finished the fieldwork by now.",
-      "answers": ["probably"],
+      "answers": [
+        "probably"
+      ],
       "hint": "adverb form",
       "explanation": "After the first auxiliary **has** → **probably**."
     },
@@ -172,7 +268,9 @@
       "id": "ex7",
       "type": "gap",
       "question": "She explained the procedure ___ (clear) to the new staff.",
-      "answers": ["clearly"],
+      "answers": [
+        "clearly"
+      ],
       "hint": "how she explained",
       "explanation": "Adverb of manner modifying *explained* → **clearly**."
     },
@@ -180,7 +278,9 @@
       "id": "ex8",
       "type": "gap",
       "question": "___ (fortunate), the storm passed before the evacuation began.",
-      "answers": ["fortunately"],
+      "answers": [
+        "fortunately"
+      ],
       "hint": "comment adverb at the front",
       "explanation": "A comment adverb opening the sentence → **Fortunately**."
     },
@@ -188,7 +288,9 @@
       "id": "ex9",
       "type": "gap",
       "question": "The two cohorts ___ (hard / differ) in average income.",
-      "answers": ["hardly differ"],
+      "answers": [
+        "hardly differ"
+      ],
       "hint": "almost not",
       "explanation": "Meaning *almost not* → **hardly differ**."
     },
@@ -196,7 +298,9 @@
       "id": "ex10",
       "type": "gap",
       "question": "Only two regions ___ (meet) the target last year.",
-      "answers": ["met"],
+      "answers": [
+        "met"
+      ],
       "hint": "past simple",
       "explanation": "**only** limits the subject; the verb stays past simple **met**."
     }

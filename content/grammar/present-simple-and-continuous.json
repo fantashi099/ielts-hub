@@ -4,7 +4,12 @@
   "titleVi": "Thì hiện tại đơn và hiện tại tiếp diễn",
   "level": "B1",
   "topic": "tenses",
-  "bookUnits": [1, 2, 3, 4],
+  "bookUnits": [
+    1,
+    2,
+    3,
+    4
+  ],
   "bandFocus": "7.0",
   "summary": "Phân biệt thói quen, sự thật với hành động đang diễn ra — nền tảng để mô tả số liệu và xu hướng trong Task 1.",
   "whyItMatters": "Hai thì này xuất hiện trong gần như mọi câu bạn viết. Trong Writing Task 1, bạn cần `present simple` cho số liệu cố định và quy luật, `present continuous` cho xu hướng đang tiếp diễn; trong Task 2, `present simple` là thì mặc định cho quan điểm và bằng chứng chung. Nhầm lẫn hai thì khiến câu văn nghe 'lơ lửng' và làm giảm điểm Grammatical Range & Accuracy.",
@@ -17,10 +22,23 @@
         "Because the present simple describes permanent or repeated situations, it is the natural tense for definitions, general claims and stable statistics — the backbone of academic writing."
       ],
       "examples": [
-        { "right": "The survey shows that 62% of graduates prefer hybrid work.", "note": "A finding that is generally true — present simple." },
-        { "right": "The train to Hue leaves at 6.40 every morning.", "note": "Timetables use the present simple, not the continuous." },
-        { "right": "Most households in the city recycle paper at least once a week.", "note": "Repeated habit with a frequency expression." },
-        { "right": "Does the policy apply to part-time employees?", "wrong": "Does the policy applies to part-time employees?", "note": "After **does**, the main verb stays in the base form." }
+        {
+          "right": "The survey shows that 62% of graduates prefer hybrid work.",
+          "note": "A finding that is generally true — present simple."
+        },
+        {
+          "right": "The train to Hue leaves at 6.40 every morning.",
+          "note": "Timetables use the present simple, not the continuous."
+        },
+        {
+          "right": "Most households in the city recycle paper at least once a week.",
+          "note": "Repeated habit with a frequency expression."
+        },
+        {
+          "right": "Does the policy apply to part-time employees?",
+          "wrong": "Does the policy applies to part-time employees?",
+          "note": "After **does**, the main verb stays in the base form."
+        }
       ]
     },
     {
@@ -31,10 +49,23 @@
         "This is also the tense of trends. When a figure is still moving, IELTS examiners expect *is rising*, *are increasingly choosing*, *is falling* rather than a bare past form."
       ],
       "examples": [
-        { "right": "The government is investing heavily in solar power this year.", "note": "A temporary, ongoing programme." },
-        { "right": "More and more students are choosing online courses.", "note": "A trend in progress — *are choosing*." },
-        { "right": "Sorry, I can't talk — I'm marking essays right now.", "note": "Action happening at this moment." },
-        { "right": "The number of electric vehicles is rising sharply.", "wrong": "The number of electric vehicles rises sharply in 2024.", "note": "A live trend needs the continuous; the simple form reads as a fixed rule." }
+        {
+          "right": "The government is investing heavily in solar power this year.",
+          "note": "A temporary, ongoing programme."
+        },
+        {
+          "right": "More and more students are choosing online courses.",
+          "note": "A trend in progress — *are choosing*."
+        },
+        {
+          "right": "Sorry, I can't talk — I'm marking essays right now.",
+          "note": "Action happening at this moment."
+        },
+        {
+          "right": "The number of electric vehicles is rising sharply.",
+          "wrong": "The number of electric vehicles rises sharply in 2024.",
+          "note": "A live trend needs the continuous; the simple form reads as a fixed rule."
+        }
       ]
     },
     {
@@ -45,12 +76,32 @@
         "Watch *be*: it is almost never continuous in academic writing. *The results are significant* — never *are being significant*."
       ],
       "table": {
-        "headers": ["Verb group", "Simple form", "Continuous form (different meaning)"],
+        "headers": [
+          "Verb group",
+          "Simple form",
+          "Continuous form (different meaning)"
+        ],
         "rows": [
-          ["think = believe", "I think the policy is fair.", "I'm thinking about the proposal. (= considering)"],
-          ["have = possess", "The city has three hospitals.", "The city is having problems. (= experiencing)"],
-          ["see = understand", "I see your point.", "I'm seeing a specialist. (= meeting)"],
-          ["taste / smell = quality", "The water tastes salty.", "She's tasting the soup. (= sampling)"]
+          [
+            "think = believe",
+            "I think the policy is fair.",
+            "I'm thinking about the proposal. (= considering)"
+          ],
+          [
+            "have = possess",
+            "The city has three hospitals.",
+            "The city is having problems. (= experiencing)"
+          ],
+          [
+            "see = understand",
+            "I see your point.",
+            "I'm seeing a specialist. (= meeting)"
+          ],
+          [
+            "taste / smell = quality",
+            "The water tastes salty.",
+            "She's tasting the soup. (= sampling)"
+          ]
         ]
       }
     },
@@ -61,12 +112,32 @@
         "Longer expressions such as *every week*, *once a month*, *from time to time* go at the end of the clause, and they combine naturally with the present simple."
       ],
       "table": {
-        "headers": ["Adverb", "Position", "Example"],
+        "headers": [
+          "Adverb",
+          "Position",
+          "Example"
+        ],
         "rows": [
-          ["always / never", "before the main verb", "Commuters always complain about delays."],
-          ["usually / often", "after the verb be", "The data is often incomplete."],
-          ["sometimes / rarely", "either position in speech", "Sometimes the council ignores these reports."],
-          ["every day / once a week", "end of the clause", "The clinic opens every day at seven."]
+          [
+            "always / never",
+            "before the main verb",
+            "Commuters always complain about delays."
+          ],
+          [
+            "usually / often",
+            "after the verb be",
+            "The data is often incomplete."
+          ],
+          [
+            "sometimes / rarely",
+            "either position in speech",
+            "Sometimes the council ignores these reports."
+          ],
+          [
+            "every day / once a week",
+            "end of the clause",
+            "The clinic opens every day at seven."
+          ]
         ]
       }
     },
@@ -78,10 +149,23 @@
         "Never mix the two forms inside one clause (*is rise*, *are increases*). Pick the auxiliary and the participle, then check both."
       ],
       "examples": [
-        { "right": "While car ownership is falling, cycling is becoming the dominant mode in the city centre.", "note": "Two live trends in parallel." },
-        { "right": "The chart shows that households spend 30% of income on rent.", "note": "A stable fact framing the chart." },
-        { "right": "I'm sitting the IELTS test next Saturday.", "note": "A fixed arrangement with a time expression." },
-        { "right": "Air quality is deteriorating in most industrial zones.", "wrong": "Air quality deteriorates in most industrial zones at the moment.", "note": "**at the moment** forces the continuous." }
+        {
+          "right": "While car ownership is falling, cycling is becoming the dominant mode in the city centre.",
+          "note": "Two live trends in parallel."
+        },
+        {
+          "right": "The chart shows that households spend 30% of income on rent.",
+          "note": "A stable fact framing the chart."
+        },
+        {
+          "right": "I'm sitting the IELTS test next Saturday.",
+          "note": "A fixed arrangement with a time expression."
+        },
+        {
+          "right": "Air quality is deteriorating in most industrial zones.",
+          "wrong": "Air quality deteriorates in most industrial zones at the moment.",
+          "note": "**at the moment** forces the continuous."
+        }
       ]
     }
   ],
@@ -124,12 +208,12 @@
       "type": "mcq",
       "question": "Which sentence uses the present simple correctly for a fixed timetable?",
       "options": [
-        "The train leaves at 7.15 every morning.",
-        "The train is leaving at 7.15 every morning.",
         "The train leave at 7.15 every morning.",
+        "The train is leaving at 7.15 every morning.",
+        "The train leaves at 7.15 every morning.",
         "The train has left at 7.15 every morning."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "Lịch trình cố định (timetable) dùng **present simple**, không dùng **present continuous**."
     },
     {
@@ -137,12 +221,12 @@
       "type": "mcq",
       "question": "Which sentence is grammatically correct?",
       "options": [
-        "I am preferring the second option.",
         "I prefer the second option.",
         "I am prefer the second option.",
+        "I am preferring the second option.",
         "I preferring the second option."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "**prefer** là stative verb, luôn dùng dạng đơn. Không thêm **-ing**, không thêm **am** trước động từ nguyên mẫu."
     },
     {
@@ -150,12 +234,12 @@
       "type": "mcq",
       "question": "Which sentence describes a temporary situation?",
       "options": [
+        "She lived with her parents in Hue.",
         "She lives with her parents in Hue.",
         "She is living with her parents while her flat is being renovated.",
-        "She has lived with her parents in Hue.",
-        "She lived with her parents in Hue."
+        "She has lived with her parents in Hue."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "**is living** + mệnh đề thời gian tạm thời cho thấy tình huống có giới hạn, sẽ kết thúc."
     },
     {
@@ -163,12 +247,12 @@
       "type": "mcq",
       "question": "Which sentence puts the adverb of frequency in the correct position?",
       "options": [
-        "He always is late for lectures.",
-        "He is always late for lectures.",
         "He is late always for lectures.",
-        "Always he is late for lectures."
+        "He always is late for lectures.",
+        "Always he is late for lectures.",
+        "He is always late for lectures."
       ],
-      "answerIndex": 1,
+      "answerIndex": 3,
       "explanation": "Trạng từ tần suất đứng **sau** động từ **be**: *is always late*."
     },
     {
@@ -178,17 +262,19 @@
       "options": [
         "The number of cyclists rose steadily.",
         "The number of cyclists is rising steadily.",
-        "The number of cyclists rises steadily in 2019.",
-        "The number of cyclists has been risen steadily."
+        "The number of cyclists has been risen steadily.",
+        "The number of cyclists rises steadily in 2019."
       ],
       "answerIndex": 1,
-      "explanation": "Xu hướng đang tiếp diễn cần **present continuous**. Đáp án D sai vì **rise** là nội động từ, không có dạng bị động."
+      "explanation": "Xu hướng đang tiếp diễn cần **present continuous**. Dạng `has been risen` sai vì **rise** là nội động từ, không có dạng bị động."
     },
     {
       "id": "ex6",
       "type": "gap",
       "question": "The museum ___ (open) at 9 a.m. every day except Monday.",
-      "answers": ["opens"],
+      "answers": [
+        "opens"
+      ],
       "hint": "every day",
       "explanation": "**every day** chỉ thói quen lặp lại → present simple, thêm **-s** vì chủ ngữ số ít."
     },
@@ -196,7 +282,9 @@
       "id": "ex7",
       "type": "gap",
       "question": "Be quiet — the children ___ (take) their final test right now.",
-      "answers": ["are taking"],
+      "answers": [
+        "are taking"
+      ],
       "hint": "right now",
       "explanation": "**right now** chỉ hành động đang diễn ra tại thời điểm nói → present continuous."
     },
@@ -204,7 +292,9 @@
       "id": "ex8",
       "type": "gap",
       "question": "These days more and more graduates ___ (apply) for remote jobs.",
-      "answers": ["are applying"],
+      "answers": [
+        "are applying"
+      ],
       "hint": "These days + xu hướng",
       "explanation": "**These days** + xu hướng đang thay đổi → present continuous số nhiều."
     },
@@ -212,7 +302,9 @@
       "id": "ex9",
       "type": "gap",
       "question": "Water ___ (boil) at 100 degrees Celsius.",
-      "answers": ["boils"],
+      "answers": [
+        "boils"
+      ],
       "hint": "quy luật tự nhiên",
       "explanation": "Chân lý khoa học dùng present simple; chủ ngữ không đếm được số ít nên thêm **-s**."
     },
@@ -220,7 +312,9 @@
       "id": "ex10",
       "type": "gap",
       "question": "My sister ___ (stay) with us this week because her flat is being painted.",
-      "answers": ["is staying"],
+      "answers": [
+        "is staying"
+      ],
       "hint": "this week",
       "explanation": "**this week** là khoảng thời gian tạm thời → present continuous."
     }

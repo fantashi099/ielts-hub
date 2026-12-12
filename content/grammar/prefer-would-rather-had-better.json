@@ -4,7 +4,10 @@
   "titleVi": "prefer, would rather, had better",
   "level": "B2",
   "topic": "verb-patterns",
-  "bookUnits": [35, 59],
+  "bookUnits": [
+    35,
+    59
+  ],
   "bandFocus": "7.5",
   "summary": "Bốn cấu trúc diễn tả lựa chọn và lời khuyên, cùng quy tắc chia thì bất ngờ phía sau chúng.",
   "whyItMatters": "Đây là nhóm cấu trúc bạn dùng liên tục trong Speaking Part 3 để nêu quan điểm (*I'd rather see the money spent on schools*) và trong Task 2 để đề xuất giải pháp. Chúng có ba quy tắc dễ sai: không dùng *to* sau *would rather/had better*, dùng **-ing** sau *prefer* khi so sánh, và dùng **quá khứ** sau *I'd rather you...* dù nghĩa là hiện tại.",
@@ -17,13 +20,31 @@
         "The **rather than** pattern is the alternative: *I prefer to walk rather than take the bus* or *I prefer walking rather than taking the bus.* Keep the two sides parallel — do not mix *to walk* with *taking*."
       ],
       "table": {
-        "headers": ["Pattern", "Example"],
+        "headers": [
+          "Pattern",
+          "Example"
+        ],
         "rows": [
-          ["prefer to do / prefer doing", "I prefer to travel by train. / I prefer travelling by train."],
-          ["prefer X to Y", "Most commuters prefer the metro to the bus."],
-          ["prefer doing to doing", "She prefers cycling to driving."],
-          ["prefer to do rather than (do)", "I prefer to cook rather than order takeaway."],
-          ["prefer doing rather than doing", "They prefer renting rather than buying."]
+          [
+            "prefer to do / prefer doing",
+            "I prefer to travel by train. / I prefer travelling by train."
+          ],
+          [
+            "prefer X to Y",
+            "Most commuters prefer the metro to the bus."
+          ],
+          [
+            "prefer doing to doing",
+            "She prefers cycling to driving."
+          ],
+          [
+            "prefer to do rather than (do)",
+            "I prefer to cook rather than order takeaway."
+          ],
+          [
+            "prefer doing rather than doing",
+            "They prefer renting rather than buying."
+          ]
         ]
       }
     },
@@ -35,9 +56,19 @@
         "In comparisons, use **rather than** with the bare infinitive on both sides: *I'd prefer to walk rather than wait for a bus.* Never *would prefer ... than* without *rather*."
       ],
       "examples": [
-        { "right": "I'd prefer to discuss this in person.", "note": "Specific situation → **would prefer + to V**." },
-        { "right": "I'd prefer you not to mention it to anyone.", "wrong": "I'd prefer you don't mention it to anyone.", "note": "**would prefer + object + not to V**." },
-        { "right": "She'd prefer to reschedule rather than cancel.", "note": "**rather than + bare infinitive**." }
+        {
+          "right": "I'd prefer to discuss this in person.",
+          "note": "Specific situation → **would prefer + to V**."
+        },
+        {
+          "right": "I'd prefer you not to mention it to anyone.",
+          "wrong": "I'd prefer you don't mention it to anyone.",
+          "note": "**would prefer + object + not to V**."
+        },
+        {
+          "right": "She'd prefer to reschedule rather than cancel.",
+          "note": "**rather than + bare infinitive**."
+        }
       ]
     },
     {
@@ -48,13 +79,37 @@
         "When you want someone else to do something, English uses a **past form** with present meaning: *I'd rather you came at six* (not *come*), *I'd rather she didn't know.* This is the same ‘unreal past’ logic as *It's time we left* and conditionals."
       ],
       "table": {
-        "headers": ["Structure", "Example", "Meaning"],
+        "headers": [
+          "Structure",
+          "Example",
+          "Meaning"
+        ],
         "rows": [
-          ["I'd rather + bare inf", "I'd rather take the early train.", "my own preference"],
-          ["I'd rather not + bare inf", "I'd rather not discuss it now.", "polite refusal"],
-          ["I'd rather do A than do B", "I'd rather rent than buy.", "comparison"],
-          ["I'd rather somebody DID", "I'd rather you told me the truth.", "present/future wish about another person"],
-          ["I'd rather somebody didn't do", "I'd rather you didn't smoke here.", "polite request"]
+          [
+            "I'd rather + bare inf",
+            "I'd rather take the early train.",
+            "my own preference"
+          ],
+          [
+            "I'd rather not + bare inf",
+            "I'd rather not discuss it now.",
+            "polite refusal"
+          ],
+          [
+            "I'd rather do A than do B",
+            "I'd rather rent than buy.",
+            "comparison"
+          ],
+          [
+            "I'd rather somebody DID",
+            "I'd rather you told me the truth.",
+            "present/future wish about another person"
+          ],
+          [
+            "I'd rather somebody didn't do",
+            "I'd rather you didn't smoke here.",
+            "polite request"
+          ]
         ]
       }
     },
@@ -66,14 +121,35 @@
         "Do not use *had better* for general opinions. *People had better exercise more* sounds like a threat; use **should** for general advice and save *had better* for immediate, concrete situations."
       ],
       "table": {
-        "headers": ["Form", "Example"],
+        "headers": [
+          "Form",
+          "Example"
+        ],
         "rows": [
-          ["had better + bare inf", "You'd better book the tickets today."],
-          ["had better not + bare inf", "We'd better not mention the delay."],
-          ["vs should (general)", "People should drink more water."],
-          ["vs should (specific warning)", "You'd better drink something before the run."],
-          ["it's time + to do", "It's time to reconsider the policy."],
-          ["it's time + somebody DID", "It's time the government acted on housing."]
+          [
+            "had better + bare inf",
+            "You'd better book the tickets today."
+          ],
+          [
+            "had better not + bare inf",
+            "We'd better not mention the delay."
+          ],
+          [
+            "vs should (general)",
+            "People should drink more water."
+          ],
+          [
+            "vs should (specific warning)",
+            "You'd better drink something before the run."
+          ],
+          [
+            "it's time + to do",
+            "It's time to reconsider the policy."
+          ],
+          [
+            "it's time + somebody DID",
+            "It's time the government acted on housing."
+          ]
         ]
       }
     },
@@ -85,9 +161,19 @@
         "In Speaking, the contracted forms are an asset: *I'd rather*, *I'd sooner*, *you'd better*. Contracted auxiliaries signal natural fluency, and the examiner is listening for exactly that."
       ],
       "examples": [
-        { "right": "It is time that authorities treated this as a public health issue.", "wrong": "It is time that authorities treat this as a public health issue.", "note": "**it is time that + past form** for present meaning." },
-        { "right": "Governments would do better to fund prevention than treatment.", "note": "Formal impersonal version of *had better*." },
-        { "right": "I'd rather live in a smaller city than commute two hours a day.", "note": "Speaking register: bare infinitive after *rather*, bare after *than*." }
+        {
+          "right": "It is time that authorities treated this as a public health issue.",
+          "wrong": "It is time that authorities treat this as a public health issue.",
+          "note": "**it is time that + past form** for present meaning."
+        },
+        {
+          "right": "Governments would do better to fund prevention than treatment.",
+          "note": "Formal impersonal version of *had better*."
+        },
+        {
+          "right": "I'd rather live in a smaller city than commute two hours a day.",
+          "note": "Speaking register: bare infinitive after *rather*, bare after *than*."
+        }
       ]
     }
   ],
@@ -129,7 +215,12 @@
       "id": "ex1",
       "type": "mcq",
       "question": "I prefer cycling ___ taking the bus during rush hour.",
-      "options": ["than", "to", "over", "from"],
+      "options": [
+        "from",
+        "to",
+        "than",
+        "over"
+      ],
       "answerIndex": 1,
       "explanation": "**prefer X to Y** — giới từ cố định là *to*."
     },
@@ -137,7 +228,12 @@
       "id": "ex2",
       "type": "mcq",
       "question": "I'd rather ___ the early train than risk being late.",
-      "options": ["to take", "taking", "take", "took"],
+      "options": [
+        "took",
+        "to take",
+        "take",
+        "taking"
+      ],
       "answerIndex": 2,
       "explanation": "**would rather + động từ nguyên mẫu không to**."
     },
@@ -145,31 +241,48 @@
       "id": "ex3",
       "type": "mcq",
       "question": "I'd rather you ___ anything about the surprise party.",
-      "options": ["don't say", "didn't say", "not say", "won't say"],
-      "answerIndex": 1,
+      "options": [
+        "not say",
+        "don't say",
+        "won't say",
+        "didn't say"
+      ],
+      "answerIndex": 3,
       "explanation": "**I'd rather + somebody + quá khứ**: *didn't say*."
     },
     {
       "id": "ex4",
       "type": "mcq",
       "question": "You'd better ___ an umbrella — the forecast is terrible.",
-      "options": ["to take", "take", "taking", "took"],
-      "answerIndex": 1,
+      "options": [
+        "taking",
+        "to take",
+        "took",
+        "take"
+      ],
+      "answerIndex": 3,
       "explanation": "**had better + động từ nguyên mẫu không to**."
     },
     {
       "id": "ex5",
       "type": "mcq",
       "question": "It's time the city ___ its public transport network.",
-      "options": ["upgrades", "upgrade", "upgraded", "will upgrade"],
-      "answerIndex": 2,
+      "options": [
+        "upgraded",
+        "upgrades",
+        "will upgrade",
+        "upgrade"
+      ],
+      "answerIndex": 0,
       "explanation": "**It's time + chủ ngữ + quá khứ**: *upgraded*."
     },
     {
       "id": "ex6",
       "type": "gap",
       "question": "I'd prefer ___ (stay) in tonight rather than go out.",
-      "answers": ["to stay"],
+      "answers": [
+        "to stay"
+      ],
       "hint": "would prefer + ?",
       "explanation": "**would prefer + to-infinitive**."
     },
@@ -177,7 +290,9 @@
       "id": "ex7",
       "type": "gap",
       "question": "She prefers working from home ___ (prep) commuting every day.",
-      "answers": ["to"],
+      "answers": [
+        "to"
+      ],
       "hint": "prefer X ___ Y",
       "explanation": "**prefer X to Y**."
     },
@@ -185,7 +300,9 @@
       "id": "ex8",
       "type": "gap",
       "question": "We'd better ___ (not / tell) him the news until Monday.",
-      "answers": ["not tell"],
+      "answers": [
+        "not tell"
+      ],
       "hint": "had better + negative",
       "explanation": "**had better not + động từ nguyên mẫu**."
     },
@@ -193,7 +310,9 @@
       "id": "ex9",
       "type": "gap",
       "question": "I'd rather you ___ (come) a little earlier tomorrow.",
-      "answers": ["came"],
+      "answers": [
+        "came"
+      ],
       "hint": "I'd rather you + ?",
       "explanation": "Dùng quá khứ **came** với nghĩa hiện tại/tương lai."
     },
@@ -201,7 +320,9 @@
       "id": "ex10",
       "type": "gap",
       "question": "It's about time we ___ (start) thinking about the conclusion.",
-      "answers": ["started"],
+      "answers": [
+        "started"
+      ],
       "hint": "it's about time + subject + ?",
       "explanation": "**It's (about) time + chủ ngữ + quá khứ**: *started*."
     }

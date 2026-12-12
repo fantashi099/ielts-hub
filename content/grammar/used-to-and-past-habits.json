@@ -184,12 +184,12 @@
       "type": "mcq",
       "question": "There ___ a cinema on this street, but it closed in 2005.",
       "options": [
-        "used to be",
-        "used to being",
         "is used to be",
-        "would be"
+        "would be",
+        "used to being",
+        "used to be"
       ],
-      "answerIndex": 0,
+      "answerIndex": 3,
       "explanation": "Trạng thái trong quá khứ, nay không còn → **used to be**. **Would** không dùng cho trạng thái."
     },
     {
@@ -197,10 +197,10 @@
       "type": "mcq",
       "question": "Which sentence expresses a past habit correctly?",
       "options": [
-        "I am used to walk to school when I was a child.",
-        "I used to walk to school when I was a child.",
         "I used to walking to school when I was a child.",
-        "I would walked to school when I was a child."
+        "I used to walk to school when I was a child.",
+        "I would walked to school when I was a child.",
+        "I am used to walk to school when I was a child."
       ],
       "answerIndex": 1,
       "explanation": "Thói quen quá khứ đã chấm dứt → **used to + động từ nguyên mẫu**."
@@ -211,11 +211,11 @@
       "question": "After six months in Hanoi, she ___ the traffic.",
       "options": [
         "used to",
+        "would get used",
         "is used to",
-        "used to get",
-        "would get used"
+        "used to get"
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "Diễn tả trạng thái 'đã quen với' ở hiện tại → **be used to + noun**."
     },
     {
@@ -223,12 +223,12 @@
       "type": "mcq",
       "question": "Choose the correct negative form.",
       "options": [
-        "He didn't used to smoke.",
         "He didn't use to smoke.",
+        "He didn't used to smoke.",
         "He doesn't used to smoke.",
         "He not used to smoke."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "Sau **didn't** dùng **use to** (không có **-d**)."
     },
     {
@@ -236,12 +236,12 @@
       "type": "mcq",
       "question": "Which sentence is NOT correct?",
       "options": [
-        "My father used to own a small shop.",
         "My father would own a small shop.",
         "My father owned a small shop.",
-        "My father used to work in a small shop."
+        "My father used to work in a small shop.",
+        "My father used to own a small shop."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "**own** là trạng thái nên không dùng **would** cho thói quen quá khứ."
     },
     {

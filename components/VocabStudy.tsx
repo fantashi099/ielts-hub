@@ -76,7 +76,7 @@ export function VocabStudy({ set }: { set: VocabSet }) {
       ) : mode === 'flash' ? (
         <Flashcards set={set} statusOf={statusOf} toggle={toggle} />
       ) : (
-        <Quiz set={set} />
+        <Quiz key={set.slug} set={set} />
       )}
     </div>
   );
@@ -341,29 +341,71 @@ function Flashcards({
   );
 }
 
+function shuffle<T>(items: readonly T[]): T[] {
+  const arr = [...items];
+  for (let i = arr.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+interface QuizQuestion {
+  correct: VocabWord;
+  options: VocabWord[];
+}
+
+function buildQuizRound(
+  words: VocabWord[],
+  remainingQueue: VocabWord[],
+  count: number,
+): { questions: QuizQuestion[]; nextQueue: VocabWord[] } {
+  const targetCount = Math.min(count, words.length);
+  const picked: VocabWord[] = [];
+  const pickedKeys = new Set<string>();
+  let queue = [...remainingQueue];
+
+  while (picked.length < targetCount) {
+    if (queue.length === 0) {
+      const candidates = words.filter((w) => !pickedKeys.has(w.word));
+      queue = shuffle(candidates.length > 0 ? candidates : words);
+    }
+    const nextWord = queue.shift();
+    if (!nextWord || pickedKeys.has(nextWord.word)) continue;
+    picked.push(nextWord);
+    pickedKeys.add(nextWord.word);
+  }
+
+  const questions = picked.map((correct) => {
+    const distractorPool = shuffle(
+      words.filter((w) => w.word !== correct.word && w.vi !== correct.vi),
+    );
+    const distractors = distractorPool.slice(0, 3);
+    const options = shuffle([correct, ...distractors]);
+    return { correct, options };
+  });
+
+  return { questions, nextQueue: queue };
+}
+
 function Quiz({ set }: { set: VocabSet }) {
+  const totalRounds = Math.min(10, set.words.length);
+  const [quizState, setQuizState] = useState<{
+    questions: QuizQuestion[];
+    queue: VocabWord[];
+  }>(() => {
+    const { questions, nextQueue } = buildQuizRound(set.words, shuffle(set.words), totalRounds);
+    return { questions, queue: nextQueue };
+  });
   const [round, setRound] = useState(0);
   const [picked, setPicked] = useState<string | null>(null);
   const [score, setScore] = useState(0);
   const [done, setDone] = useState(false);
 
-  const question = useMemo(() => {
-    const pool = [...set.words];
-    for (let i = pool.length - 1; i > 0; i -= 1) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [pool[i], pool[j]] = [pool[j], pool[i]];
-    }
-    const correct = pool[0];
-    const distractors = pool.slice(1, 4);
-    const options = [correct, ...distractors].sort(() => Math.random() - 0.5);
-    return { correct, options };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [set, round]);
-
-  const totalRounds = 10;
+  const question = quizState.questions[round];
 
   const pick = (word: VocabWord) => {
-    if (picked) return;
+    if (picked || !question) return;
     setPicked(word.word);
     if (word.word === question.correct.word) setScore((s) => s + 1);
   };
@@ -377,7 +419,18 @@ function Quiz({ set }: { set: VocabSet }) {
     setPicked(null);
   };
 
-  if (done) {
+  const restart = () => {
+    setQuizState((prev) => {
+      const { questions, nextQueue } = buildQuizRound(set.words, prev.queue, totalRounds);
+      return { questions, queue: nextQueue };
+    });
+    setRound(0);
+    setScore(0);
+    setPicked(null);
+    setDone(false);
+  };
+
+  if (done || !question) {
     return (
       <div className="card mx-auto max-w-lg p-8 text-center">
         <p className="text-xs font-semibold uppercase tracking-[0.16em] text-ink-500 dark:text-ink-400">
@@ -395,12 +448,7 @@ function Quiz({ set }: { set: VocabSet }) {
         </p>
         <button
           type="button"
-          onClick={() => {
-            setRound(0);
-            setScore(0);
-            setPicked(null);
-            setDone(false);
-          }}
+          onClick={restart}
           className="btn-primary mt-5"
         >
           Làm lại

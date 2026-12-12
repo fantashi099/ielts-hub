@@ -4,7 +4,13 @@
   "titleVi": "Mạo từ a, an và the",
   "level": "B1",
   "topic": "articles-nouns",
-  "bookUnits": [69, 70, 71, 72, 73],
+  "bookUnits": [
+    69,
+    70,
+    71,
+    72,
+    73
+  ],
   "bandFocus": "7.0",
   "summary": "Khi nào dùng a/an, khi nào dùng the, và vì sao tiếng Việt khiến ta bỏ sót mạo từ.",
   "whyItMatters": "Tiếng Việt không có mạo từ, nên đây là lỗi khó sửa nhất và cũng dễ thấy nhất: *I am student*, *I like the dogs*. Giám khảo gặp lỗi mạo từ ở gần như mọi câu của thí sinh Việt Nam, và nó kéo điểm Grammatical Accuracy xuống đều đặn dù các cấu trúc khác đã tốt.",
@@ -17,13 +23,31 @@
         "Choose **a** or **an** by **sound**, not spelling: *a university* (y-sound), *an hour* (silent h), *a European country*, *an MBA*, *a one-way street*."
       ],
       "table": {
-        "headers": ["Use a/an", "Example"],
+        "headers": [
+          "Use a/an",
+          "Example"
+        ],
         "rows": [
-          ["first mention", "I bought a laptop yesterday."],
-          ["jobs and roles", "My sister is a pharmacist."],
-          ["one of a type", "Hanoi is a busy city."],
-          ["rates and frequency", "Take it twice a day. / 60 km an hour."],
-          ["singular countable after there is", "There is a problem with the data."]
+          [
+            "first mention",
+            "I bought a laptop yesterday."
+          ],
+          [
+            "jobs and roles",
+            "My sister is a pharmacist."
+          ],
+          [
+            "one of a type",
+            "Hanoi is a busy city."
+          ],
+          [
+            "rates and frequency",
+            "Take it twice a day. / 60 km an hour."
+          ],
+          [
+            "singular countable after there is",
+            "There is a problem with the data."
+          ]
         ]
       }
     },
@@ -35,13 +59,31 @@
         "**the** works with singular, plural and uncountable nouns: *the student, the students, the information.* This is the key difference from *a/an*, which only ever works with singular countable nouns."
       ],
       "table": {
-        "headers": ["Reason for the", "Example"],
+        "headers": [
+          "Reason for the",
+          "Example"
+        ],
         "rows": [
-          ["second mention", "She adopted a cat. The cat is enormous."],
-          ["only one exists", "The moon was bright last night."],
-          ["defined by a phrase", "The results of the survey were surprising."],
-          ["superlative / ordinal", "It was the worst year on record."],
-          ["shared situation", "Let's meet at the station."]
+          [
+            "second mention",
+            "She adopted a cat. The cat is enormous."
+          ],
+          [
+            "only one exists",
+            "The moon was bright last night."
+          ],
+          [
+            "defined by a phrase",
+            "The results of the survey were surprising."
+          ],
+          [
+            "superlative / ordinal",
+            "It was the worst year on record."
+          ],
+          [
+            "shared situation",
+            "Let's meet at the station."
+          ]
         ]
       }
     },
@@ -53,9 +95,20 @@
         "If you introduce a plural or uncountable noun, there is no *a/an* stage. *Researchers collected data from three schools. The data showed...* — the first mention has no article, the second takes *the*."
       ],
       "examples": [
-        { "right": "The government introduced a new tax. The tax was unpopular.", "wrong": "The government introduced new tax. Tax was unpopular.", "note": "*tax* is countable here, so the first mention needs *a*." },
-        { "right": "We interviewed a farmer and a shop owner. The farmer had lived there for 40 years.", "note": "Second mention of one specific member." },
-        { "right": "She wrote an essay on migration. The essay won a prize.", "wrong": "She wrote essay on migration. Essay won prize.", "note": "Singular countable nouns cannot stand alone." }
+        {
+          "right": "The government introduced a new tax. The tax was unpopular.",
+          "wrong": "The government introduced new tax. Tax was unpopular.",
+          "note": "*tax* is countable here, so the first mention needs *a*."
+        },
+        {
+          "right": "We interviewed a farmer and a shop owner. The farmer had lived there for 40 years.",
+          "note": "Second mention of one specific member."
+        },
+        {
+          "right": "She wrote an essay on migration. The essay won a prize.",
+          "wrong": "She wrote essay on migration. Essay won prize.",
+          "note": "Singular countable nouns cannot stand alone."
+        }
       ]
     },
     {
@@ -66,9 +119,21 @@
         "The reverse error also happens: learners add *the* to general plurals. *I like the dogs* means specific dogs you both know. For the species as a whole, English says *I like dogs.*"
       ],
       "examples": [
-        { "right": "My brother is a doctor at the city hospital.", "wrong": "My brother is doctor at city hospital.", "note": "Job → **a**; specific hospital → **the**." },
-        { "right": "Dogs make loyal companions.", "wrong": "The dogs make loyal companions.", "note": "General plural = no article." },
-        { "right": "Vietnam exports rice to the Philippines.", "wrong": "The Vietnam exports rice to Philippines.", "note": "Most country names take no article; *the Philippines* is a fixed exception." }
+        {
+          "right": "My brother is a doctor at the city hospital.",
+          "wrong": "My brother is doctor at city hospital.",
+          "note": "Job → **a**; specific hospital → **the**."
+        },
+        {
+          "right": "Dogs make loyal companions.",
+          "wrong": "The dogs make loyal companions.",
+          "note": "General plural = no article."
+        },
+        {
+          "right": "Vietnam exports rice to the Philippines.",
+          "wrong": "The Vietnam exports rice to Philippines.",
+          "note": "Most country names take no article; *the Philippines* is a fixed exception."
+        }
       ]
     },
     {
@@ -79,16 +144,43 @@
         "With no article: *at home, at work, by car, on foot, in fact, for example, at night, go to bed.* These are the ones that most often get an unwanted *the*."
       ],
       "table": {
-        "headers": ["Expression", "Article"],
+        "headers": [
+          "Expression",
+          "Article"
+        ],
         "rows": [
-          ["as a result", "a"],
-          ["in the long term", "the"],
-          ["at night / at noon", "none"],
-          ["go to bed / go to work", "none"],
-          ["by bus / by train / on foot", "none"],
-          ["in the end (= finally)", "the"],
-          ["for example / in fact", "none"],
-          ["the more, the better", "the"]
+          [
+            "as a result",
+            "a"
+          ],
+          [
+            "in the long term",
+            "the"
+          ],
+          [
+            "at night / at noon",
+            "none"
+          ],
+          [
+            "go to bed / go to work",
+            "none"
+          ],
+          [
+            "by bus / by train / on foot",
+            "none"
+          ],
+          [
+            "in the end (= finally)",
+            "the"
+          ],
+          [
+            "for example / in fact",
+            "none"
+          ],
+          [
+            "the more, the better",
+            "the"
+          ]
         ]
       }
     }
@@ -131,7 +223,12 @@
       "id": "ex1",
       "type": "mcq",
       "question": "My father is ___ engineer at a factory in Bac Ninh.",
-      "options": ["a", "an", "the", "no article"],
+      "options": [
+        "a",
+        "an",
+        "no article",
+        "the"
+      ],
       "answerIndex": 1,
       "explanation": "*engineer* bắt đầu bằng nguyên âm /e/ nên dùng **an**."
     },
@@ -139,7 +236,12 @@
       "id": "ex2",
       "type": "mcq",
       "question": "I bought a phone last week, but ___ phone keeps freezing.",
-      "options": ["a", "an", "the", "no article"],
+      "options": [
+        "a",
+        "no article",
+        "the",
+        "an"
+      ],
       "answerIndex": 2,
       "explanation": "Lần nhắc thứ hai, người nghe đã biết chiếc điện thoại nào → **the**."
     },
@@ -147,7 +249,12 @@
       "id": "ex3",
       "type": "mcq",
       "question": "___ unemployment in the north has fallen slightly.",
-      "options": ["A", "An", "The", "No article"],
+      "options": [
+        "An",
+        "A",
+        "The",
+        "No article"
+      ],
       "answerIndex": 3,
       "explanation": "*unemployment* là danh từ không đếm được, dùng khái quát nên **không có mạo từ**."
     },
@@ -155,8 +262,13 @@
       "id": "ex4",
       "type": "mcq",
       "question": "It took me ___ hour to finish the test.",
-      "options": ["a", "an", "the", "no article"],
-      "answerIndex": 1,
+      "options": [
+        "an",
+        "a",
+        "the",
+        "no article"
+      ],
+      "answerIndex": 0,
       "explanation": "*hour* có âm /aʊ/ bắt đầu bằng nguyên âm (h câm) nên dùng **an**."
     },
     {
@@ -164,10 +276,10 @@
       "type": "mcq",
       "question": "Which sentence is correct?",
       "options": [
-        "Children need the stability and the routine.",
+        "A children need stability and a routine.",
         "Children need stability and routine.",
-        "The children need the stability and routine.",
-        "A children need stability and a routine."
+        "Children need the stability and the routine.",
+        "The children need the stability and routine."
       ],
       "answerIndex": 1,
       "explanation": "Hai danh từ không đếm được dùng khái quát → không mạo từ."
@@ -176,7 +288,9 @@
       "id": "ex6",
       "type": "gap",
       "question": "She wants to become ___ pilot after she graduates.",
-      "answers": ["a"],
+      "answers": [
+        "a"
+      ],
       "hint": "job + consonant sound",
       "explanation": "*pilot* bắt đầu bằng phụ âm → **a**."
     },
@@ -184,7 +298,9 @@
       "id": "ex7",
       "type": "gap",
       "question": "Could you pass me ___ salt, please?",
-      "answers": ["the"],
+      "answers": [
+        "the"
+      ],
       "hint": "shared situation, unique on the table",
       "explanation": "Người nghe biết lọ muối nào → **the**."
     },
@@ -192,7 +308,9 @@
       "id": "ex8",
       "type": "gap",
       "question": "He goes to work ___ bus every morning.",
-      "answers": ["by"],
+      "answers": [
+        "by"
+      ],
       "hint": "transport expression, no article",
       "explanation": "Cụm cố định **by bus** — không dùng mạo từ."
     },
@@ -200,7 +318,9 @@
       "id": "ex9",
       "type": "gap",
       "question": "This is ___ most interesting book I have read this year.",
-      "answers": ["the"],
+      "answers": [
+        "the"
+      ],
       "hint": "superlative",
       "explanation": "So sánh nhất **the most interesting**."
     },
@@ -208,7 +328,9 @@
       "id": "ex10",
       "type": "gap",
       "question": "He is ___ only person who knows the password.",
-      "answers": ["the"],
+      "answers": [
+        "the"
+      ],
       "hint": "only + noun",
       "explanation": "*the only* là cụm cố định — *only* luôn đi với **the**."
     }

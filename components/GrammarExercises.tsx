@@ -5,14 +5,51 @@ import { useProgress } from '@/components/ProgressProvider';
 import { RichText } from '@/components/RichText';
 import type { GrammarExercise } from '@/lib/types';
 
-const normalise = (value: string) =>
-  value
+const CONTRACTIONS: readonly [RegExp, string][] = [
+  [/\bcan't\b/g, 'can not'],
+  [/\bcannot\b/g, 'can not'],
+  [/\bwon't\b/g, 'will not'],
+  [/\bshan't\b/g, 'shall not'],
+  [
+    /\b(do|does|did|is|are|was|were|have|has|had|would|could|should|must|might|need|ought)n't\b/g,
+    '$1 not',
+  ],
+  [/(^|\s)'m\b/g, '$1am'],
+  [/(^|\s)'re\b/g, '$1are'],
+  [/(^|\s)'ve\b/g, '$1have'],
+  [/(^|\s)'ll\b/g, '$1will'],
+];
+
+const normalise = (value: string) => {
+  let text = value
     .toLowerCase()
     .replace(/[’‘]/g, "'")
     .replace(/[“”]/g, '"')
     .replace(/\s+/g, ' ')
     .trim()
     .replace(/[.!?,;:]+$/, '');
+  for (const [pattern, replacement] of CONTRACTIONS) {
+    text = text.replace(pattern, replacement);
+  }
+  return text.replace(/\s+/g, ' ').trim();
+};
+
+function isExerciseCorrect(exercise: GrammarExercise, given: string): boolean {
+  if (exercise.type === 'mcq') {
+    return given !== '' && Number(given) === exercise.answerIndex;
+  }
+  const accepted = (exercise.answers ?? []).map(normalise);
+  return accepted.includes(normalise(given));
+}
+
+function shuffleIndices(length: number): number[] {
+  const indices = Array.from({ length }, (_, i) => i);
+  for (let i = indices.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [indices[i], indices[j]] = [indices[j], indices[i]];
+  }
+  return indices;
+}
 
 export function GrammarExercises({
   slug,
@@ -26,6 +63,7 @@ export function GrammarExercises({
   const [checked, setChecked] = useState<Record<string, boolean>>({});
   const [submitted, setSubmitted] = useState(false);
   const [showHint, setShowHint] = useState<Record<string, boolean>>({});
+  const [optionOrders, setOptionOrders] = useState<Record<string, number[]>>({});
 
   const previous = state.lessons[slug];
 
@@ -33,13 +71,7 @@ export function GrammarExercises({
     const map: Record<string, boolean> = {};
     for (const exercise of exercises) {
       if (!checked[exercise.id]) continue;
-      const given = answers[exercise.id] ?? '';
-      if (exercise.type === 'mcq') {
-        map[exercise.id] = Number(given) === exercise.answerIndex;
-      } else {
-        const accepted = (exercise.answers ?? []).map(normalise);
-        map[exercise.id] = accepted.includes(normalise(given));
-      }
+      map[exercise.id] = isExerciseCorrect(exercise, answers[exercise.id] ?? '');
     }
     return map;
   }, [answers, checked, exercises]);
@@ -69,10 +101,7 @@ export function GrammarExercises({
 
     let correct = 0;
     for (const exercise of exercises) {
-      const given = answers[exercise.id] ?? '';
-      if (exercise.type === 'mcq') {
-        if (Number(given) === exercise.answerIndex) correct += 1;
-      } else if ((exercise.answers ?? []).map(normalise).includes(normalise(given))) {
+      if (isExerciseCorrect(exercise, answers[exercise.id] ?? '')) {
         correct += 1;
       }
     }
@@ -97,6 +126,13 @@ export function GrammarExercises({
   };
 
   const resetAll = () => {
+    const nextOrders: Record<string, number[]> = {};
+    for (const exercise of exercises) {
+      if (exercise.type === 'mcq' && exercise.options?.length) {
+        nextOrders[exercise.id] = shuffleIndices(exercise.options.length);
+      }
+    }
+    setOptionOrders(nextOrders);
     setAnswers({});
     setChecked({});
     setSubmitted(false);
@@ -150,9 +186,13 @@ export function GrammarExercises({
 
                   {exercise.type === 'mcq' ? (
                     <div className="mt-3 grid gap-2 sm:grid-cols-2">
-                      {(exercise.options ?? []).map((option, optionIndex) => {
-                        const selected = given === String(optionIndex);
-                        const isRight = exercise.answerIndex === optionIndex;
+                      {(
+                        optionOrders[exercise.id] ??
+                        (exercise.options ?? []).map((_, idx) => idx)
+                      ).map((origIndex, displayIndex) => {
+                        const option = (exercise.options ?? [])[origIndex];
+                        const selected = given === String(origIndex);
+                        const isRight = exercise.answerIndex === origIndex;
                         let tone =
                           'border-ink-200 bg-white hover:border-brand-300 dark:border-white/15 dark:bg-white/[0.03]';
                         if (isChecked && isRight) {
@@ -170,11 +210,11 @@ export function GrammarExercises({
                             key={option}
                             type="button"
                             disabled={isChecked}
-                            onClick={() => setAnswer(exercise.id, String(optionIndex))}
+                            onClick={() => setAnswer(exercise.id, String(origIndex))}
                             className={`flex items-center gap-2.5 rounded-xl border px-3.5 py-2.5 text-left text-sm transition ${tone} disabled:cursor-default`}
                           >
                             <span className="grid h-5 w-5 shrink-0 place-items-center rounded-full border border-current text-[10px] font-bold opacity-70">
-                              {String.fromCharCode(65 + optionIndex)}
+                              {String.fromCharCode(65 + displayIndex)}
                             </span>
                             <span className="text-ink-800 dark:text-ink-100">{option}</span>
                             {isChecked && isRight ? <CheckIcon className="ml-auto text-emerald-600 dark:text-emerald-400" /> : null}

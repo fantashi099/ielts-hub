@@ -4,7 +4,16 @@
   "titleVi": "Giới từ đi kèm danh từ, tính từ, động từ",
   "level": "B2",
   "topic": "prepositions",
-  "bookUnits": [129, 130, 131, 132, 133, 134, 135, 136],
+  "bookUnits": [
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136
+  ],
   "bandFocus": "7.5",
   "summary": "reason for, aware of, depend on, result in — giới từ cố định đi kèm từ, không suy luận được, phải học theo cụm.",
   "whyItMatters": "Đây là lỗi khó tự nhận ra nhất vì câu vẫn hiểu được: *the reason of*, *depend of*, *interested on*. Giám khảo coi giới từ sai là lỗi **Lexical Resource** chứ không chỉ ngữ pháp, vì nó cho thấy bạn học từ đơn lẻ mà không học cụm. Tin tốt: danh sách cần học không dài, và các cụm này lặp lại trong mọi bài Task 2.",
@@ -17,15 +26,39 @@
         "Note **solution to** and **access to** — not *solution of* or *access for*. These two appear constantly in Task 2 and are worth memorising first."
       ],
       "table": {
-        "headers": ["Noun + preposition", "Example"],
+        "headers": [
+          "Noun + preposition",
+          "Example"
+        ],
         "rows": [
-          ["reason for", "There is no clear reason for the delay."],
-          ["cause of", "Traffic is the main cause of urban air pollution."],
-          ["increase in", "The increase in tuition fees deterred applicants."],
-          ["solution to", "There is no simple solution to the housing crisis."],
-          ["impact on", "The policy had a modest impact on employment."],
-          ["demand for", "Demand for skilled labour has grown."],
-          ["access to", "Access to clean water remains unequal."]
+          [
+            "reason for",
+            "There is no clear reason for the delay."
+          ],
+          [
+            "cause of",
+            "Traffic is the main cause of urban air pollution."
+          ],
+          [
+            "increase in",
+            "The increase in tuition fees deterred applicants."
+          ],
+          [
+            "solution to",
+            "There is no simple solution to the housing crisis."
+          ],
+          [
+            "impact on",
+            "The policy had a modest impact on employment."
+          ],
+          [
+            "demand for",
+            "Demand for skilled labour has grown."
+          ],
+          [
+            "access to",
+            "Access to clean water remains unequal."
+          ]
         ]
       }
     },
@@ -37,13 +70,37 @@
         "A small set takes **for**: *responsible for*, *famous for*, *suitable for*, *essential for*. Group them by preposition rather than by meaning — that is how memory works."
       ],
       "table": {
-        "headers": ["Preposition", "Adjectives", "Example"],
+        "headers": [
+          "Preposition",
+          "Adjectives",
+          "Example"
+        ],
         "rows": [
-          ["of", "aware, capable, typical, critical, afraid", "Aware of the risks, the council acted."],
-          ["to", "similar, opposed, vulnerable, prone, due", "Young workers are vulnerable to exploitation."],
-          ["for", "responsible, famous, suitable, essential", "Employers are responsible for safety."],
-          ["with", "consistent, satisfied, associated, familiar", "The results are consistent with earlier studies."],
-          ["in", "interested, involved, engaged", "Few students are interested in engineering."]
+          [
+            "of",
+            "aware, capable, typical, critical, afraid",
+            "Aware of the risks, the council acted."
+          ],
+          [
+            "to",
+            "similar, opposed, vulnerable, prone, due",
+            "Young workers are vulnerable to exploitation."
+          ],
+          [
+            "for",
+            "responsible, famous, suitable, essential",
+            "Employers are responsible for safety."
+          ],
+          [
+            "with",
+            "consistent, satisfied, associated, familiar",
+            "The results are consistent with earlier studies."
+          ],
+          [
+            "in",
+            "interested, involved, engaged",
+            "Few students are interested in engineering."
+          ]
         ]
       }
     },
@@ -55,9 +112,18 @@
         "Watch verbs whose preposition changes the meaning: *result in* = cause; *result from* = be caused by. *Agree with* a person; *agree to* a proposal; *agree on* a price."
       ],
       "examples": [
-        { "right": "Poor planning resulted in significant delays.", "note": "**result in** = cause." },
-        { "right": "The delays resulted from poor planning.", "note": "**result from** = be caused by." },
-        { "right": "The report accounts for regional variation.", "note": "**account for** = explain / represent." }
+        {
+          "right": "Poor planning resulted in significant delays.",
+          "note": "**result in** = cause."
+        },
+        {
+          "right": "The delays resulted from poor planning.",
+          "note": "**result from** = be caused by."
+        },
+        {
+          "right": "The report accounts for regional variation.",
+          "note": "**account for** = explain / represent."
+        }
       ]
     },
     {
@@ -68,9 +134,20 @@
         "**Congratulate on**, **apologise for**, **thank for**, **criticise for**, **praise for** — all follow the same shape: verb + person + **for** + reason."
       ],
       "examples": [
-        { "right": "The chapter discusses the causes of migration.", "wrong": "The chapter discusses about the causes of migration.", "note": "**discuss** is transitive — no preposition." },
-        { "right": "Please explain the procedure to the new staff.", "wrong": "Please explain me the procedure.", "note": "**explain + object + to + person**." },
-        { "right": "Critics blamed the council for the delay.", "note": "**blame X for Y**." }
+        {
+          "right": "The chapter discusses the causes of migration.",
+          "wrong": "The chapter discusses about the causes of migration.",
+          "note": "**discuss** is transitive — no preposition."
+        },
+        {
+          "right": "Please explain the procedure to the new staff.",
+          "wrong": "Please explain me the procedure.",
+          "note": "**explain + object + to + person**."
+        },
+        {
+          "right": "Critics blamed the council for the delay.",
+          "note": "**blame X for Y**."
+        }
       ]
     },
     {
@@ -81,9 +158,19 @@
         "Keep a personal list of the ten pairs you get wrong most often. Ten is enough; the same ten recur in every essay."
       ],
       "examples": [
-        { "right": "There was a 12% increase in enrolment.", "note": "**increase in** + what changed." },
-        { "right": "Enrolment increased by 12%.", "note": "**by** + the size of the change." },
-        { "right": "The rise in rents has affected young workers most.", "wrong": "The rise of rents has affected young workers most.", "note": "**rise in** + what is rising; *rise of* is used for a movement or a person's ascent." }
+        {
+          "right": "There was a 12% increase in enrolment.",
+          "note": "**increase in** + what changed."
+        },
+        {
+          "right": "Enrolment increased by 12%.",
+          "note": "**by** + the size of the change."
+        },
+        {
+          "right": "The rise in rents has affected young workers most.",
+          "wrong": "The rise of rents has affected young workers most.",
+          "note": "**rise in** + what is rising; *rise of* is used for a movement or a person's ascent."
+        }
       ]
     }
   ],
@@ -125,7 +212,12 @@
       "id": "ex1",
       "type": "mcq",
       "question": "There is no simple solution ___ the housing crisis.",
-      "options": ["of", "for", "to", "with"],
+      "options": [
+        "of",
+        "with",
+        "to",
+        "for"
+      ],
       "answerIndex": 2,
       "explanation": "**solution to** + problem."
     },
@@ -133,23 +225,38 @@
       "id": "ex2",
       "type": "mcq",
       "question": "The outcome depends ___ several factors.",
-      "options": ["of", "on", "to", "in"],
-      "answerIndex": 1,
+      "options": [
+        "on",
+        "of",
+        "to",
+        "in"
+      ],
+      "answerIndex": 0,
       "explanation": "**depend on** is a fixed pair."
     },
     {
       "id": "ex3",
       "type": "mcq",
       "question": "The council is responsible ___ waste collection.",
-      "options": ["of", "to", "for", "with"],
-      "answerIndex": 2,
+      "options": [
+        "to",
+        "with",
+        "of",
+        "for"
+      ],
+      "answerIndex": 3,
       "explanation": "**responsible for** + task."
     },
     {
       "id": "ex4",
       "type": "mcq",
       "question": "Young workers are vulnerable ___ exploitation.",
-      "options": ["of", "to", "for", "about"],
+      "options": [
+        "about",
+        "to",
+        "for",
+        "of"
+      ],
       "answerIndex": 1,
       "explanation": "**vulnerable to** + risk."
     },
@@ -158,10 +265,10 @@
       "type": "mcq",
       "question": "Which sentence is correct?",
       "options": [
-        "The chapter discusses about migration.",
-        "The chapter discusses migration.",
         "The chapter discusses on migration.",
-        "The chapter discusses for migration."
+        "The chapter discusses migration.",
+        "The chapter discusses for migration.",
+        "The chapter discusses about migration."
       ],
       "answerIndex": 1,
       "explanation": "**discuss** takes a direct object, no preposition."
@@ -170,7 +277,9 @@
       "id": "ex6",
       "type": "gap",
       "question": "There has been a sharp rise ___ rents since 2015.",
-      "answers": ["in"],
+      "answers": [
+        "in"
+      ],
       "hint": "rise ___ what",
       "explanation": "**a rise in** + what is rising."
     },
@@ -178,7 +287,9 @@
       "id": "ex7",
       "type": "gap",
       "question": "Poor planning resulted ___ significant delays.",
-      "answers": ["in"],
+      "answers": [
+        "in"
+      ],
       "hint": "cause",
       "explanation": "**result in** = cause."
     },
@@ -186,7 +297,9 @@
       "id": "ex8",
       "type": "gap",
       "question": "The delays resulted ___ poor planning.",
-      "answers": ["from"],
+      "answers": [
+        "from"
+      ],
       "hint": "be caused by",
       "explanation": "**result from** = be caused by."
     },
@@ -194,7 +307,9 @@
       "id": "ex9",
       "type": "gap",
       "question": "Please explain the procedure ___ the new staff.",
-      "answers": ["to"],
+      "answers": [
+        "to"
+      ],
       "hint": "explain + object + ___ + person",
       "explanation": "**explain something to someone**."
     },
@@ -202,7 +317,9 @@
       "id": "ex10",
       "type": "gap",
       "question": "Critics blamed the council ___ the delay.",
-      "answers": ["for"],
+      "answers": [
+        "for"
+      ],
       "hint": "blame X ___ Y",
       "explanation": "**blame X for Y**."
     }

@@ -4,7 +4,14 @@
   "titleVi": "Giới từ chỉ thời gian và nơi chốn",
   "level": "B1",
   "topic": "prepositions",
-  "bookUnits": [119, 120, 121, 123, 124, 125],
+  "bookUnits": [
+    119,
+    120,
+    121,
+    123,
+    124,
+    125
+  ],
   "bandFocus": "7.0",
   "summary": "at/on/in cho thời gian, during/for/while, by/until, và in/on/at cho nơi chốn — nền tảng của mọi mô tả Task 1.",
   "whyItMatters": "Task 1 là bài mô tả thời gian và vị trí, nên giới từ sai làm câu mô tả sai: *in 2010* đúng, *on 2010* sai; *during three years* sai, *for three years* đúng. Ở band 6, lỗi giới từ xuất hiện vài lần mỗi đoạn và khiến người đọc phải dừng lại. Sửa nhóm này là cách nhanh nhất để câu văn trôi.",
@@ -17,13 +24,37 @@
         "Fixed phrases to memorise: *in the morning / afternoon / evening*, **but** *at night*; *on Monday morning*; *in time* (early enough) versus *on time* (punctual)."
       ],
       "table": {
-        "headers": ["Preposition", "Use", "Examples"],
+        "headers": [
+          "Preposition",
+          "Use",
+          "Examples"
+        ],
         "rows": [
-          ["at", "clock time, night, weekend, festivals", "at 6.30, at night, at the weekend, at Tet"],
-          ["on", "days, dates, day + part of day", "on Tuesday, on 1 July, on Friday evening"],
-          ["in", "month, year, season, decade, part of day", "in March, in 2024, in autumn, in the morning"],
-          ["by", "not later than a deadline", "by 2030, by the end of the year"],
-          ["until", "continuing up to a point", "until 2015, until midnight"]
+          [
+            "at",
+            "clock time, night, weekend, festivals",
+            "at 6.30, at night, at the weekend, at Tet"
+          ],
+          [
+            "on",
+            "days, dates, day + part of day",
+            "on Tuesday, on 1 July, on Friday evening"
+          ],
+          [
+            "in",
+            "month, year, season, decade, part of day",
+            "in March, in 2024, in autumn, in the morning"
+          ],
+          [
+            "by",
+            "not later than a deadline",
+            "by 2030, by the end of the year"
+          ],
+          [
+            "until",
+            "continuing up to a point",
+            "until 2015, until midnight"
+          ]
         ]
       }
     },
@@ -35,9 +66,20 @@
         "**By** = not later than (a deadline): *The target should be met by 2030.* **Until** = continuing up to (a stop): *The scheme ran until 2015.* So *by 2015* means at some point before 2015; *until 2015* means it continued and then stopped."
       ],
       "examples": [
-        { "right": "House prices doubled during the pandemic.", "wrong": "House prices doubled for the pandemic.", "note": "**during** + noun naming a period." },
-        { "right": "The programme ran for six years.", "note": "**for** + length of time." },
-        { "right": "The figure is projected to reach 40% by 2030.", "wrong": "The figure is projected to reach 40% until 2030.", "note": "**by** = deadline; *until* would mean it stays at 40% up to 2030." }
+        {
+          "right": "House prices doubled during the pandemic.",
+          "wrong": "House prices doubled for the pandemic.",
+          "note": "**during** + noun naming a period."
+        },
+        {
+          "right": "The programme ran for six years.",
+          "note": "**for** + length of time."
+        },
+        {
+          "right": "The figure is projected to reach 40% by 2030.",
+          "wrong": "The figure is projected to reach 40% until 2030.",
+          "note": "**by** = deadline; *until* would mean it stays at 40% up to 2030."
+        }
       ]
     },
     {
@@ -48,13 +90,37 @@
         "For cities, countries and regions use **in**; for a precise address use **at**: *at 25 Tran Hung Dao Street*. For transport, **on** a bus/train/plane, **in** a car/taxi."
       ],
       "table": {
-        "headers": ["Preposition", "Meaning", "Examples"],
+        "headers": [
+          "Preposition",
+          "Meaning",
+          "Examples"
+        ],
         "rows": [
-          ["in", "enclosed space, city, country, region", "in the office, in Da Nang, in Asia"],
-          ["on", "surface, floor, line, coast, left/right", "on the wall, on the third floor, on the coast"],
-          ["at", "point, public place, activity", "at the bus stop, at university, at work"],
-          ["to", "movement towards", "to the station, to Hanoi"],
-          ["into", "movement inside", "into the building, into the water"]
+          [
+            "in",
+            "enclosed space, city, country, region",
+            "in the office, in Da Nang, in Asia"
+          ],
+          [
+            "on",
+            "surface, floor, line, coast, left/right",
+            "on the wall, on the third floor, on the coast"
+          ],
+          [
+            "at",
+            "point, public place, activity",
+            "at the bus stop, at university, at work"
+          ],
+          [
+            "to",
+            "movement towards",
+            "to the station, to Hanoi"
+          ],
+          [
+            "into",
+            "movement inside",
+            "into the building, into the water"
+          ]
         ]
       }
     },
@@ -66,9 +132,19 @@
         "For change over time on a map, combine place and time: *In 1990, the site to the west of the station was farmland; by 2020 it had become a car park.*"
       ],
       "examples": [
-        { "right": "The new housing estate lies to the south of the river.", "note": "**to the south of** = outside but on that side." },
-        { "right": "The factory is on the eastern edge of the town.", "note": "**on the edge** — surface/boundary." },
-        { "right": "In 2005, the area at the junction of the two roads was undeveloped.", "wrong": "In 2005, the area in the junction of the two roads was undeveloped.", "note": "A junction is a point → **at**." }
+        {
+          "right": "The new housing estate lies to the south of the river.",
+          "note": "**to the south of** = outside but on that side."
+        },
+        {
+          "right": "The factory is on the eastern edge of the town.",
+          "note": "**on the edge** — surface/boundary."
+        },
+        {
+          "right": "In 2005, the area at the junction of the two roads was undeveloped.",
+          "wrong": "In 2005, the area in the junction of the two roads was undeveloped.",
+          "note": "A junction is a point → **at**."
+        }
       ]
     },
     {
@@ -79,9 +155,19 @@
         "When you are unsure in the exam, choose the simpler structure: *in 2019* rather than *in the year of 2019*, *for ten years* rather than *during ten years*."
       ],
       "examples": [
-        { "right": "In the end, the council approved the plan.", "wrong": "At the end, the council approved the plan.", "note": "**in the end** = finally; *at the end* needs *of + noun*." },
-        { "right": "The train arrived on time.", "note": "**on time** = punctual." },
-        { "right": "We arrived in time to catch the last bus.", "note": "**in time** = early enough." }
+        {
+          "right": "In the end, the council approved the plan.",
+          "wrong": "At the end, the council approved the plan.",
+          "note": "**in the end** = finally; *at the end* needs *of + noun*."
+        },
+        {
+          "right": "The train arrived on time.",
+          "note": "**on time** = punctual."
+        },
+        {
+          "right": "We arrived in time to catch the last bus.",
+          "note": "**in time** = early enough."
+        }
       ]
     }
   ],
@@ -123,7 +209,12 @@
       "id": "ex1",
       "type": "mcq",
       "question": "The number of visitors peaked ___ 2018.",
-      "options": ["on", "at", "in", "by"],
+      "options": [
+        "on",
+        "at",
+        "in",
+        "by"
+      ],
       "answerIndex": 2,
       "explanation": "Years take **in**."
     },
@@ -131,39 +222,61 @@
       "id": "ex2",
       "type": "mcq",
       "question": "The scheme ran ___ six years.",
-      "options": ["during", "for", "since", "by"],
-      "answerIndex": 1,
+      "options": [
+        "during",
+        "since",
+        "by",
+        "for"
+      ],
+      "answerIndex": 3,
       "explanation": "A length of time → **for**."
     },
     {
       "id": "ex3",
       "type": "mcq",
       "question": "The report must be submitted ___ Friday.",
-      "options": ["until", "by", "during", "for"],
-      "answerIndex": 1,
+      "options": [
+        "until",
+        "for",
+        "by",
+        "during"
+      ],
+      "answerIndex": 2,
       "explanation": "A deadline → **by**."
     },
     {
       "id": "ex4",
       "type": "mcq",
       "question": "She is studying ___ university in Melbourne.",
-      "options": ["in", "on", "at", "to"],
-      "answerIndex": 2,
+      "options": [
+        "in",
+        "at",
+        "to",
+        "on"
+      ],
+      "answerIndex": 1,
       "explanation": "**at university** = attending it."
     },
     {
       "id": "ex5",
       "type": "mcq",
       "question": "The village lies ___ the south of the river.",
-      "options": ["in", "on", "at", "to"],
-      "answerIndex": 3,
+      "options": [
+        "to",
+        "on",
+        "in",
+        "at"
+      ],
+      "answerIndex": 0,
       "explanation": "Outside the area, on that side → **to the south of**."
     },
     {
       "id": "ex6",
       "type": "gap",
       "question": "House prices doubled ___ the pandemic.",
-      "answers": ["during"],
+      "answers": [
+        "during"
+      ],
       "hint": "when? + noun",
       "explanation": "**during** + noun naming a period."
     },
@@ -171,7 +284,9 @@
       "id": "ex7",
       "type": "gap",
       "question": "The factory is ___ the eastern edge of the town.",
-      "answers": ["on"],
+      "answers": [
+        "on"
+      ],
       "hint": "surface / boundary",
       "explanation": "**on the edge** — a boundary is treated as a line."
     },
@@ -179,7 +294,9 @@
       "id": "ex8",
       "type": "gap",
       "question": "We arrived just ___ time to catch the last bus.",
-      "answers": ["in"],
+      "answers": [
+        "in"
+      ],
       "hint": "early enough",
       "explanation": "**in time** = early enough; *on time* = punctual."
     },
@@ -187,7 +304,9 @@
       "id": "ex9",
       "type": "gap",
       "question": "The temperature is highest ___ noon.",
-      "answers": ["at"],
+      "answers": [
+        "at"
+      ],
       "hint": "point in time",
       "explanation": "**at noon** — a point in time."
     },
@@ -195,7 +314,9 @@
       "id": "ex10",
       "type": "gap",
       "question": "___ the end, the council approved the plan.",
-      "answers": ["in"],
+      "answers": [
+        "in"
+      ],
       "hint": "finally",
       "explanation": "**in the end** = finally."
     }

@@ -4,7 +4,11 @@
   "titleVi": "Tính từ và giới từ đi kèm",
   "level": "B2",
   "topic": "verb-patterns",
-  "bookUnits": [62, 65, 66],
+  "bookUnits": [
+    62,
+    65,
+    66
+  ],
   "bandFocus": "7.5",
   "summary": "Cặp tính từ + giới từ cố định, khung It is ... to ..., và sự khác biệt afraid to do / afraid of doing.",
   "whyItMatters": "Giới từ không theo quy luật nào — nó thuộc về từng tính từ, nên giám khảo coi đây là thước đo chính xác từ vựng. *Interested on*, *good in*, *married with* là những lỗi nhỏ nhưng xuất hiện dày đặc, và mỗi lỗi đều làm giảm điểm Lexical Resource vì người đọc thấy bạn chưa kiểm soát được cụm từ.",
@@ -17,13 +21,31 @@
         "The pattern also works with a noun in the middle: *a difficult question to answer*, *an easy mistake to make*, *a good place to start*. This compresses a relative clause and sounds noticeably more advanced."
       ],
       "table": {
-        "headers": ["Pattern", "Example"],
+        "headers": [
+          "Pattern",
+          "Example"
+        ],
         "rows": [
-          ["It is + adj + to do", "It is unrealistic to expect immediate results."],
-          ["Subject + be + adj + to do", "The data is hard to interpret."],
-          ["adj + noun + to do", "This is a difficult trend to reverse."],
-          ["the first/last/only + to do", "She was the first to question the figures."],
-          ["sure/likely/bound + to do", "Prices are likely to rise again."]
+          [
+            "It is + adj + to do",
+            "It is unrealistic to expect immediate results."
+          ],
+          [
+            "Subject + be + adj + to do",
+            "The data is hard to interpret."
+          ],
+          [
+            "adj + noun + to do",
+            "This is a difficult trend to reverse."
+          ],
+          [
+            "the first/last/only + to do",
+            "She was the first to question the figures."
+          ],
+          [
+            "sure/likely/bound + to do",
+            "Prices are likely to rise again."
+          ]
         ]
       }
     },
@@ -35,9 +57,20 @@
         "The test is simple: if you can say \"that was a kind/careless act\", use **of**. If the adjective would describe a situation, use **for**."
       ],
       "examples": [
-        { "right": "It was generous of them to fund the whole project.", "wrong": "It was generous for them to fund the whole project.", "note": "*generous* describes character → **of**." },
-        { "right": "It is essential for governments to act before 2030.", "wrong": "It is essential of governments to act before 2030.", "note": "*essential* describes the situation → **for**." },
-        { "right": "It was stupid of me to leave the passport at home.", "note": "Self-criticism with **of** is the natural idiom." }
+        {
+          "right": "It was generous of them to fund the whole project.",
+          "wrong": "It was generous for them to fund the whole project.",
+          "note": "*generous* describes character → **of**."
+        },
+        {
+          "right": "It is essential for governments to act before 2030.",
+          "wrong": "It is essential of governments to act before 2030.",
+          "note": "*essential* describes the situation → **for**."
+        },
+        {
+          "right": "It was stupid of me to leave the passport at home.",
+          "note": "Self-criticism with **of** is the natural idiom."
+        }
       ]
     },
     {
@@ -48,17 +81,47 @@
         "Some adjectives take both a preposition and a to-infinitive with a change of meaning: *sorry for doing* (apologising) against *sorry to hear* (reacting to news); *interested in doing* against *interested to hear/see/know* (curiosity about a fact)."
       ],
       "table": {
-        "headers": ["Pair", "Example"],
+        "headers": [
+          "Pair",
+          "Example"
+        ],
         "rows": [
-          ["interested in + -ing", "She is interested in studying abroad."],
-          ["good / bad at + -ing", "He is good at explaining complex ideas."],
-          ["afraid of + -ing", "Many people are afraid of flying."],
-          ["capable of + -ing", "The system is capable of processing thousands of forms."],
-          ["responsible for + -ing", "The ministry is responsible for enforcing the rules."],
-          ["aware of / opposed to", "Voters are aware of the costs and opposed to the tax."],
-          ["dependent on / familiar with", "The region is dependent on tourism."],
-          ["committed to + -ing", "The company is committed to cutting waste."],
-          ["married to / similar to / different from", "Her approach is similar to mine."]
+          [
+            "interested in + -ing",
+            "She is interested in studying abroad."
+          ],
+          [
+            "good / bad at + -ing",
+            "He is good at explaining complex ideas."
+          ],
+          [
+            "afraid of + -ing",
+            "Many people are afraid of flying."
+          ],
+          [
+            "capable of + -ing",
+            "The system is capable of processing thousands of forms."
+          ],
+          [
+            "responsible for + -ing",
+            "The ministry is responsible for enforcing the rules."
+          ],
+          [
+            "aware of / opposed to",
+            "Voters are aware of the costs and opposed to the tax."
+          ],
+          [
+            "dependent on / familiar with",
+            "The region is dependent on tourism."
+          ],
+          [
+            "committed to + -ing",
+            "The company is committed to cutting waste."
+          ],
+          [
+            "married to / similar to / different from",
+            "Her approach is similar to mine."
+          ]
         ]
       }
     },
@@ -70,9 +133,19 @@
         "**interested to hear/see/know** reports a reaction to information: *I was interested to learn that the scheme had failed.* **interested in -ing** reports a lasting interest: *I'm interested in learning Portuguese.*"
       ],
       "examples": [
-        { "right": "I'm sorry for arriving late.", "note": "Apology for my own action → **for + -ing**." },
-        { "right": "I'm sorry to hear about your father.", "note": "Reaction to news → **sorry to**." },
-        { "right": "He was afraid of being rejected, so he never applied.", "wrong": "He was afraid to being rejected, so he never applied.", "note": "Fear of a consequence → **afraid of + -ing**." }
+        {
+          "right": "I'm sorry for arriving late.",
+          "note": "Apology for my own action → **for + -ing**."
+        },
+        {
+          "right": "I'm sorry to hear about your father.",
+          "note": "Reaction to news → **sorry to**."
+        },
+        {
+          "right": "He was afraid of being rejected, so he never applied.",
+          "wrong": "He was afraid to being rejected, so he never applied.",
+          "note": "Fear of a consequence → **afraid of + -ing**."
+        }
       ]
     },
     {
@@ -83,9 +156,20 @@
         "One verb deserves special attention: **apologise to somebody for something**. It needs both prepositions, in that order — *She apologised to the class for the delay.* Learners frequently drop the first one."
       ],
       "examples": [
-        { "right": "I look forward to hearing from you.", "wrong": "I look forward to hear from you.", "note": "*look forward to* + **-ing** (to is a preposition)." },
-        { "right": "They accused the firm of misleading customers.", "note": "**accuse somebody of + -ing**." },
-        { "right": "She apologised to the committee for submitting the report late.", "wrong": "She apologised the committee for submitting the report late.", "note": "**apologise TO somebody FOR something**." }
+        {
+          "right": "I look forward to hearing from you.",
+          "wrong": "I look forward to hear from you.",
+          "note": "*look forward to* + **-ing** (to is a preposition)."
+        },
+        {
+          "right": "They accused the firm of misleading customers.",
+          "note": "**accuse somebody of + -ing**."
+        },
+        {
+          "right": "She apologised to the committee for submitting the report late.",
+          "wrong": "She apologised the committee for submitting the report late.",
+          "note": "**apologise TO somebody FOR something**."
+        }
       ]
     }
   ],
@@ -127,15 +211,25 @@
       "id": "ex1",
       "type": "mcq",
       "question": "The region is heavily dependent ___ tourism.",
-      "options": ["of", "on", "in", "to"],
-      "answerIndex": 1,
+      "options": [
+        "on",
+        "in",
+        "to",
+        "of"
+      ],
+      "answerIndex": 0,
       "explanation": "Cụm cố định **dependent on**."
     },
     {
       "id": "ex2",
       "type": "mcq",
       "question": "It was careless ___ me to leave the document unsigned.",
-      "options": ["for", "of", "to", "with"],
+      "options": [
+        "with",
+        "of",
+        "to",
+        "for"
+      ],
       "answerIndex": 1,
       "explanation": "**careless** mô tả phẩm chất người → **of me**."
     },
@@ -143,16 +237,26 @@
       "id": "ex3",
       "type": "mcq",
       "question": "The company is committed ___ its carbon emissions by 40%.",
-      "options": ["to reduce", "to reducing", "reducing", "for reducing"],
-      "answerIndex": 1,
+      "options": [
+        "reducing",
+        "for reducing",
+        "to reducing",
+        "to reduce"
+      ],
+      "answerIndex": 2,
       "explanation": "**committed to + -ing**: *to* là giới từ."
     },
     {
       "id": "ex4",
       "type": "mcq",
       "question": "Many graduates are afraid ___ their first interview.",
-      "options": ["to fail", "of failing", "to failing", "for failing"],
-      "answerIndex": 1,
+      "options": [
+        "of failing",
+        "to fail",
+        "for failing",
+        "to failing"
+      ],
+      "answerIndex": 0,
       "explanation": "Sợ hậu quả → **afraid of + -ing**; *afraid to fail* cũng tồn tại nhưng ít tự nhiên ở đây."
     },
     {
@@ -160,19 +264,21 @@
       "type": "mcq",
       "question": "Which sentence is correct?",
       "options": [
+        "It is important that us to act now.",
         "It is important of us to act now.",
-        "It is important for us to act now.",
         "It is important to us acting now.",
-        "It is important that us to act now."
+        "It is important for us to act now."
       ],
-      "answerIndex": 1,
+      "answerIndex": 3,
       "explanation": "Tính từ mô tả tình huống dùng **for + tân ngữ + to V**."
     },
     {
       "id": "ex6",
       "type": "gap",
       "question": "She is very good ___ (prep) managing large teams.",
-      "answers": ["at"],
+      "answers": [
+        "at"
+      ],
       "hint": "good ___ something",
       "explanation": "**good at + -ing**."
     },
@@ -180,7 +286,9 @@
       "id": "ex7",
       "type": "gap",
       "question": "I am looking forward to ___ (hear) from you.",
-      "answers": ["hearing"],
+      "answers": [
+        "hearing"
+      ],
       "hint": "preposition + ?",
       "explanation": "Sau giới từ *to* phải là **-ing**."
     },
@@ -188,7 +296,9 @@
       "id": "ex8",
       "type": "gap",
       "question": "The storm prevented the team from ___ (complete) the survey.",
-      "answers": ["completing"],
+      "answers": [
+        "completing"
+      ],
       "hint": "prevent somebody from + ?",
       "explanation": "**prevent somebody from + -ing**."
     },
@@ -196,7 +306,9 @@
       "id": "ex9",
       "type": "gap",
       "question": "This is a difficult problem ___ (solve) without more data.",
-      "answers": ["to solve"],
+      "answers": [
+        "to solve"
+      ],
       "hint": "adjective + noun + ?",
       "explanation": "**adj + noun + to-infinitive**: *a difficult problem to solve*."
     },
@@ -204,7 +316,9 @@
       "id": "ex10",
       "type": "gap",
       "question": "He apologised ___ (prep) the class for arriving late.",
-      "answers": ["to"],
+      "answers": [
+        "to"
+      ],
       "hint": "apologise ___ somebody ___ something",
       "explanation": "**apologise to somebody for something**."
     }

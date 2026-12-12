@@ -4,7 +4,10 @@
   "titleVi": "Mệnh đề quan hệ xác định",
   "level": "B2",
   "topic": "relative-clauses",
-  "bookUnits": [92, 93],
+  "bookUnits": [
+    92,
+    93
+  ],
   "bandFocus": "7.5",
   "summary": "who/which/that, khi nào bỏ được đại từ quan hệ, và cách rút gọn mệnh đề thành cụm -ing/-ed.",
   "whyItMatters": "Mệnh đề quan hệ là công cụ chính để viết câu phức — điều kiện bắt buộc để đạt band 7 ở tiêu chí Grammatical Range. Nhưng người Việt thường mắc hai lỗi hệ thống: dùng *which* cho người và giữ lại đại từ tân ngữ (*the book which I bought it*). Cả hai đều rất dễ thấy và xuất hiện ở mọi đoạn văn.",
@@ -17,16 +20,52 @@
         "**whose** shows possession and works for people and things: *a researcher whose work changed the field*, *a city whose population is falling*."
       ],
       "table": {
-        "headers": ["Referring to", "Pronoun", "Example"],
+        "headers": [
+          "Referring to",
+          "Pronoun",
+          "Example"
+        ],
         "rows": [
-          ["person (subject)", "who / that", "The tutor who marked my essay was strict."],
-          ["person (object)", "who / whom / that / —", "The tutor (who) I asked was helpful."],
-          ["thing (subject)", "which / that", "The scheme that failed was expensive."],
-          ["thing (object)", "which / that / —", "The scheme (which) they cancelled was costly."],
-          ["possession", "whose", "Students whose fees are unpaid cannot enrol."],
-          ["place", "where", "The district where I grew up has changed."],
-          ["time", "when", "The year when the ban started was 2019."],
-          ["reason", "why", "The reason why people move is housing costs."]
+          [
+            "person (subject)",
+            "who / that",
+            "The tutor who marked my essay was strict."
+          ],
+          [
+            "person (object)",
+            "who / whom / that / —",
+            "The tutor (who) I asked was helpful."
+          ],
+          [
+            "thing (subject)",
+            "which / that",
+            "The scheme that failed was expensive."
+          ],
+          [
+            "thing (object)",
+            "which / that / —",
+            "The scheme (which) they cancelled was costly."
+          ],
+          [
+            "possession",
+            "whose",
+            "Students whose fees are unpaid cannot enrol."
+          ],
+          [
+            "place",
+            "where",
+            "The district where I grew up has changed."
+          ],
+          [
+            "time",
+            "when",
+            "The year when the ban started was 2019."
+          ],
+          [
+            "reason",
+            "why",
+            "The reason why people move is housing costs."
+          ]
         ]
       }
     },
@@ -38,9 +77,20 @@
         "The test: look at what follows the noun. If a verb follows immediately, you need a subject pronoun. If a subject follows, the pronoun is optional."
       ],
       "examples": [
-        { "right": "The article I read yesterday was convincing.", "note": "Object pronoun omitted — correct and natural." },
-        { "right": "The article which appeared yesterday was convincing.", "wrong": "The article appeared yesterday was convincing.", "note": "Subject pronoun is obligatory." },
-        { "right": "The people who were surveyed came from five provinces.", "wrong": "The people were surveyed came from five provinces.", "note": "Bị động: *who were surveyed* — không bỏ được *who*." }
+        {
+          "right": "The article I read yesterday was convincing.",
+          "note": "Object pronoun omitted — correct and natural."
+        },
+        {
+          "right": "The article which appeared yesterday was convincing.",
+          "wrong": "The article appeared yesterday was convincing.",
+          "note": "Subject pronoun is obligatory."
+        },
+        {
+          "right": "The people who were surveyed came from five provinces.",
+          "wrong": "The people were surveyed came from five provinces.",
+          "note": "Bị động: *who were surveyed* — không bỏ được *who*."
+        }
       ]
     },
     {
@@ -51,12 +101,27 @@
         "**whom** is obligatory only after a preposition in formal style. Elsewhere it is optional and increasingly rare: *the candidate whom we interviewed* is correct but *who* is also accepted."
       ],
       "table": {
-        "headers": ["Formal", "Neutral"],
+        "headers": [
+          "Formal",
+          "Neutral"
+        ],
         "rows": [
-          ["the person to whom I spoke", "the person I spoke to"],
-          ["the report on which the decision was based", "the report the decision was based on"],
-          ["the extent to which costs matter", "how far costs matter"],
-          ["the committee by whom the rules were drafted", "the committee that drafted the rules"]
+          [
+            "the person to whom I spoke",
+            "the person I spoke to"
+          ],
+          [
+            "the report on which the decision was based",
+            "the report the decision was based on"
+          ],
+          [
+            "the extent to which costs matter",
+            "how far costs matter"
+          ],
+          [
+            "the committee by whom the rules were drafted",
+            "the committee that drafted the rules"
+          ]
         ]
       }
     },
@@ -68,9 +133,19 @@
         "Note the fixed pairs: *the day when*, *the year when*, *the moment when*, *the place where*, *the reason why*. Using *that* in place of *where* is acceptable in informal English (*the place that I grew up*) but *where* is clearer."
       ],
       "examples": [
-        { "right": "This is the town where my parents met.", "note": "*where* = *in which*." },
-        { "right": "This is the town which I visited last summer.", "wrong": "This is the town where I visited last summer.", "note": "*visit* cần tân ngữ, nên dùng **which**, không dùng *where*." },
-        { "right": "The reason why enrolment fell is unclear.", "note": "**the reason why**." }
+        {
+          "right": "This is the town where my parents met.",
+          "note": "*where* = *in which*."
+        },
+        {
+          "right": "This is the town which I visited last summer.",
+          "wrong": "This is the town where I visited last summer.",
+          "note": "*visit* cần tân ngữ, nên dùng **which**, không dùng *where*."
+        },
+        {
+          "right": "The reason why enrolment fell is unclear.",
+          "note": "**the reason why**."
+        }
       ]
     },
     {
@@ -81,13 +156,31 @@
         "These reductions are what make band-8 sentences compact. Compare: *The survey, which was conducted in 2021, involved 400 households* with *The 2021 survey involved 400 households* — the second is shorter and stronger, and the shortening comes from exactly this machinery."
       ],
       "table": {
-        "headers": ["Full clause", "Reduced"],
+        "headers": [
+          "Full clause",
+          "Reduced"
+        ],
         "rows": [
-          ["people who live in cities", "people living in cities"],
-          ["the workers who were made redundant", "the workers made redundant"],
-          ["a law that prohibits smoking", "a law prohibiting smoking"],
-          ["the first country that banned the practice", "the first country to ban the practice"],
-          ["the only option that remains", "the only option remaining"]
+          [
+            "people who live in cities",
+            "people living in cities"
+          ],
+          [
+            "the workers who were made redundant",
+            "the workers made redundant"
+          ],
+          [
+            "a law that prohibits smoking",
+            "a law prohibiting smoking"
+          ],
+          [
+            "the first country that banned the practice",
+            "the first country to ban the practice"
+          ],
+          [
+            "the only option that remains",
+            "the only option remaining"
+          ]
         ]
       }
     }
@@ -130,23 +223,38 @@
       "id": "ex1",
       "type": "mcq",
       "question": "The scientist ___ discovered the vaccine received the prize.",
-      "options": ["which", "who", "whose", "where"],
-      "answerIndex": 1,
+      "options": [
+        "who",
+        "whose",
+        "where",
+        "which"
+      ],
+      "answerIndex": 0,
       "explanation": "Chủ ngữ chỉ người → **who**."
     },
     {
       "id": "ex2",
       "type": "mcq",
       "question": "The report ___ was leaked to the press caused a scandal.",
-      "options": ["who", "whose", "which", "where"],
-      "answerIndex": 2,
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "where"
+      ],
+      "answerIndex": 1,
       "explanation": "Chủ ngữ chỉ vật → **which** (hoặc *that*)."
     },
     {
       "id": "ex3",
       "type": "mcq",
       "question": "The students ___ fees are unpaid cannot sit the exam.",
-      "options": ["who", "which", "whose", "whom"],
+      "options": [
+        "which",
+        "whom",
+        "whose",
+        "who"
+      ],
       "answerIndex": 2,
       "explanation": "Sở hữu → **whose**."
     },
@@ -154,8 +262,13 @@
       "id": "ex4",
       "type": "mcq",
       "question": "This is the village ___ my grandparents were born.",
-      "options": ["which", "that", "where", "when"],
-      "answerIndex": 2,
+      "options": [
+        "when",
+        "that",
+        "which",
+        "where"
+      ],
+      "answerIndex": 3,
       "explanation": "Nơi chốn, động từ *be born* không cần tân ngữ → **where**."
     },
     {
@@ -164,18 +277,21 @@
       "question": "Which sentence is correct?",
       "options": [
         "The film which I watched it was boring.",
-        "The film which I watched was boring.",
         "The film who I watched was boring.",
+        "The film which I watched was boring.",
         "The film where I watched was boring."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "Đại từ quan hệ thay tân ngữ nên không lặp *it*; vật dùng **which**."
     },
     {
       "id": "ex6",
       "type": "gap",
       "question": "The people ___ were interviewed came from five provinces.",
-      "answers": ["who", "that"],
+      "answers": [
+        "who",
+        "that"
+      ],
       "hint": "person + subject",
       "explanation": "Chủ ngữ chỉ người → **who** hoặc **that**."
     },
@@ -183,7 +299,9 @@
       "id": "ex7",
       "type": "gap",
       "question": "The data ___ (collect) in 2020 showed a clear decline.",
-      "answers": ["collected"],
+      "answers": [
+        "collected"
+      ],
       "hint": "reduced passive clause",
       "explanation": "Mệnh đề bị động rút gọn: *the data collected in 2020*."
     },
@@ -191,7 +309,9 @@
       "id": "ex8",
       "type": "gap",
       "question": "She was the first person ___ (arrive) at the venue.",
-      "answers": ["to arrive"],
+      "answers": [
+        "to arrive"
+      ],
       "hint": "the first + ?",
       "explanation": "**the first/last/only + to-infinitive**."
     },
@@ -199,7 +319,9 @@
       "id": "ex9",
       "type": "gap",
       "question": "The reason ___ so many graduates emigrate is unclear.",
-      "answers": ["why"],
+      "answers": [
+        "why"
+      ],
       "hint": "reason + ?",
       "explanation": "**the reason why**."
     },
@@ -207,7 +329,9 @@
       "id": "ex10",
       "type": "gap",
       "question": "This is the method ___ which the samples were tested.",
-      "answers": ["by"],
+      "answers": [
+        "by"
+      ],
       "hint": "preposition + which",
       "explanation": "Cấu trúc trang trọng **by which** (tested by a method)."
     }

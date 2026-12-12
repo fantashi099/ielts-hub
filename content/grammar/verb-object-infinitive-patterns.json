@@ -4,7 +4,10 @@
   "titleVi": "Cấu trúc động từ + tân ngữ + nguyên mẫu",
   "level": "B2",
   "topic": "verb-patterns",
-  "bookUnits": [55, 67],
+  "bookUnits": [
+    55,
+    67
+  ],
   "bandFocus": "7.5",
   "summary": "tell/advise/persuade somebody to do, make/let + động từ nguyên mẫu, và see somebody do/doing.",
   "whyItMatters": "Cấu trúc *động từ + tân ngữ + to V* là xương sống của câu học thuật: *The policy encourages firms to invest*, *Students are required to attend*. Nhưng chỉ một nhóm động từ dùng được cấu trúc này; nhóm khác cần mệnh đề *that*. Nhầm nhóm là lỗi ngữ pháp nặng, và lỗi *suggest me to do* xuất hiện trong phần lớn bài Writing band 6.5.",
@@ -17,16 +20,43 @@
         "**get** works in the same slot with a more informal flavour: *I got my brother to check the figures.* **enable** and **allow** sound formal and are ideal for describing policy effects: *Flexible hours enable parents to combine work and childcare.*"
       ],
       "table": {
-        "headers": ["Verb", "Example"],
+        "headers": [
+          "Verb",
+          "Example"
+        ],
         "rows": [
-          ["tell / ask", "The editor asked me to cut 200 words."],
-          ["advise / recommend (that)", "My tutor advised me to narrow the topic."],
-          ["remind / warn", "The sign warns visitors not to feed the animals."],
-          ["encourage / persuade", "The scheme encourages households to insulate their homes."],
-          ["force / get", "Rising rents forced many families to move out."],
-          ["allow / enable", "Online portals enable citizens to track applications."],
-          ["expect / want / would like", "Voters expect the government to act quickly."],
-          ["teach / show", "The course teaches students how to read critically."]
+          [
+            "tell / ask",
+            "The editor asked me to cut 200 words."
+          ],
+          [
+            "advise / recommend (that)",
+            "My tutor advised me to narrow the topic."
+          ],
+          [
+            "remind / warn",
+            "The sign warns visitors not to feed the animals."
+          ],
+          [
+            "encourage / persuade",
+            "The scheme encourages households to insulate their homes."
+          ],
+          [
+            "force / get",
+            "Rising rents forced many families to move out."
+          ],
+          [
+            "allow / enable",
+            "Online portals enable citizens to track applications."
+          ],
+          [
+            "expect / want / would like",
+            "Voters expect the government to act quickly."
+          ],
+          [
+            "teach / show",
+            "The course teaches students how to read critically."
+          ]
         ]
       }
     },
@@ -38,9 +68,20 @@
         "This is a lexical fact, not a logic problem: *advise* and *suggest* mean similar things but belong to different pattern groups. Learn them with their pattern attached."
       ],
       "examples": [
-        { "right": "The report recommends that the city invest in cycle lanes.", "wrong": "The report recommends the city to invest in cycle lanes.", "note": "**recommend + that-clause** or **recommend + -ing**." },
-        { "right": "She explained the procedure to the new staff.", "wrong": "She explained the new staff the procedure.", "note": "**explain something to somebody**, never two objects." },
-        { "right": "They insisted on checking every document.", "note": "**insist on + -ing**." }
+        {
+          "right": "The report recommends that the city invest in cycle lanes.",
+          "wrong": "The report recommends the city to invest in cycle lanes.",
+          "note": "**recommend + that-clause** or **recommend + -ing**."
+        },
+        {
+          "right": "She explained the procedure to the new staff.",
+          "wrong": "She explained the new staff the procedure.",
+          "note": "**explain something to somebody**, never two objects."
+        },
+        {
+          "right": "They insisted on checking every document.",
+          "note": "**insist on + -ing**."
+        }
       ]
     },
     {
@@ -51,12 +92,27 @@
         "**had better**, **would rather** and **why not** also take the bare infinitive, which is why *We'd better to leave* is wrong."
       ],
       "table": {
-        "headers": ["Active", "Passive"],
+        "headers": [
+          "Active",
+          "Passive"
+        ],
         "rows": [
-          ["The law makes employers provide safety training.", "Employers are made to provide safety training."],
-          ["They let visitors park for free.", "Visitors are allowed to park for free."],
-          ["The scheme helped residents (to) reduce bills.", "Residents were helped to reduce their bills."],
-          ["Nothing made him change his mind.", "He could not be made to change his mind."]
+          [
+            "The law makes employers provide safety training.",
+            "Employers are made to provide safety training."
+          ],
+          [
+            "They let visitors park for free.",
+            "Visitors are allowed to park for free."
+          ],
+          [
+            "The scheme helped residents (to) reduce bills.",
+            "Residents were helped to reduce their bills."
+          ],
+          [
+            "Nothing made him change his mind.",
+            "He could not be made to change his mind."
+          ]
         ]
       }
     },
@@ -68,9 +124,19 @@
         "In the passive, the bare infinitive becomes a to-infinitive: *He was seen to leave the building at midnight.* *She was heard singing in the corridor.* Academic writing about observation and evidence uses exactly these forms."
       ],
       "examples": [
-        { "right": "Researchers observed the children share toys more readily.", "note": "Completed action, bare infinitive." },
-        { "right": "Researchers observed the children sharing toys.", "note": "Ongoing behaviour, -ing form — the more natural choice for describing a pattern." },
-        { "right": "The suspect was seen entering the car park.", "wrong": "The suspect was seen enter the car park.", "note": "Passive needs **to**: *was seen to enter*; *was seen entering* is also correct." }
+        {
+          "right": "Researchers observed the children share toys more readily.",
+          "note": "Completed action, bare infinitive."
+        },
+        {
+          "right": "Researchers observed the children sharing toys.",
+          "note": "Ongoing behaviour, -ing form — the more natural choice for describing a pattern."
+        },
+        {
+          "right": "The suspect was seen entering the car park.",
+          "wrong": "The suspect was seen enter the car park.",
+          "note": "Passive needs **to**: *was seen to enter*; *was seen entering* is also correct."
+        }
       ]
     },
     {
@@ -81,9 +147,19 @@
         "One caution: do not stack two *to* patterns. *The government encouraged people to try to reduce to use cars* collapses. Keep one infinitive chain per clause and start a new sentence."
       ],
       "examples": [
-        { "right": "The regulation requires airlines to offset their emissions.", "note": "Formal passive-friendly pattern: *are required to*." },
-        { "right": "Higher fees may deter students from applying.", "wrong": "Higher fees may deter students to apply.", "note": "*deter* belongs to the preposition group: **deter somebody from -ing**." },
-        { "right": "The campaign urged residents to report faulty streetlights.", "note": "**urge somebody to do** — a strong reporting verb for Task 2." }
+        {
+          "right": "The regulation requires airlines to offset their emissions.",
+          "note": "Formal passive-friendly pattern: *are required to*."
+        },
+        {
+          "right": "Higher fees may deter students from applying.",
+          "wrong": "Higher fees may deter students to apply.",
+          "note": "*deter* belongs to the preposition group: **deter somebody from -ing**."
+        },
+        {
+          "right": "The campaign urged residents to report faulty streetlights.",
+          "note": "**urge somebody to do** — a strong reporting verb for Task 2."
+        }
       ]
     }
   ],
@@ -125,32 +201,52 @@
       "id": "ex1",
       "type": "mcq",
       "question": "The campaign encourages households ___ less water in summer.",
-      "options": ["using", "to use", "use", "for using"],
-      "answerIndex": 1,
+      "options": [
+        "use",
+        "using",
+        "to use",
+        "for using"
+      ],
+      "answerIndex": 2,
       "explanation": "**encourage + tân ngữ + to-infinitive**."
     },
     {
       "id": "ex2",
       "type": "mcq",
       "question": "The committee recommended that the building ___ immediately.",
-      "options": ["is renovated", "be renovated", "to be renovated", "renovating"],
-      "answerIndex": 1,
+      "options": [
+        "be renovated",
+        "renovating",
+        "to be renovated",
+        "is renovated"
+      ],
+      "answerIndex": 0,
       "explanation": "Sau **recommend that** dùng dạng nguyên mẫu không *to* (subjunctive): *that the building be renovated*."
     },
     {
       "id": "ex3",
       "type": "mcq",
       "question": "Passengers are not ___ to carry liquids over 100 ml.",
-      "options": ["allowed", "let", "made", "suggested"],
-      "answerIndex": 0,
+      "options": [
+        "made",
+        "suggested",
+        "allowed",
+        "let"
+      ],
+      "answerIndex": 2,
       "explanation": "**be allowed to do** là dạng bị động tương ứng với *let*."
     },
     {
       "id": "ex4",
       "type": "mcq",
       "question": "I watched the technician ___ the machine twice before signing the form.",
-      "options": ["to check", "checking", "check", "to checking"],
-      "answerIndex": 2,
+      "options": [
+        "checking",
+        "check",
+        "to check",
+        "to checking"
+      ],
+      "answerIndex": 1,
       "explanation": "Hành động trọn vẹn, có kết thúc rõ ràng → động từ nguyên mẫu **check** (dạng *checking* cũng đúng ngữ pháp nhưng đổi nghĩa sang đang diễn ra)."
     },
     {
@@ -158,19 +254,21 @@
       "type": "mcq",
       "question": "Which sentence is correct?",
       "options": [
-        "They forced us to wait outside.",
+        "They forced to us wait outside.",
         "They forced us wait outside.",
         "They forced that we wait outside.",
-        "They forced to us wait outside."
+        "They forced us to wait outside."
       ],
-      "answerIndex": 0,
+      "answerIndex": 3,
       "explanation": "**force + tân ngữ + to-infinitive**."
     },
     {
       "id": "ex6",
       "type": "gap",
       "question": "The sign warns visitors ___ (not / touch) the exhibits.",
-      "answers": ["not to touch"],
+      "answers": [
+        "not to touch"
+      ],
       "hint": "warn + object + negative infinitive",
       "explanation": "**warn somebody not to do**."
     },
@@ -178,7 +276,9 @@
       "id": "ex7",
       "type": "gap",
       "question": "Online systems enable applicants ___ (submit) documents from home.",
-      "answers": ["to submit"],
+      "answers": [
+        "to submit"
+      ],
       "hint": "enable + object + ?",
       "explanation": "**enable + tân ngữ + to-infinitive**."
     },
@@ -186,7 +286,9 @@
       "id": "ex8",
       "type": "gap",
       "question": "The teacher let the class ___ (leave) ten minutes early.",
-      "answers": ["leave"],
+      "answers": [
+        "leave"
+      ],
       "hint": "let + object + bare infinitive",
       "explanation": "**let + tân ngữ + động từ nguyên mẫu không to**."
     },
@@ -194,7 +296,9 @@
       "id": "ex9",
       "type": "gap",
       "question": "She was made ___ (redo) the entire experiment.",
-      "answers": ["to redo"],
+      "answers": [
+        "to redo"
+      ],
       "hint": "passive of make",
       "explanation": "Bị động của **make** cần *to*: *was made to redo*."
     },
@@ -202,7 +306,9 @@
       "id": "ex10",
       "type": "gap",
       "question": "He explained the procedure ___ (prep) the new interns.",
-      "answers": ["to"],
+      "answers": [
+        "to"
+      ],
       "hint": "explain something ___ somebody",
       "explanation": "**explain something to somebody**."
     }

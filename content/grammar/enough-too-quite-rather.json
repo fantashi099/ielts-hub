@@ -4,7 +4,10 @@
   "titleVi": "enough, too, quite và rather",
   "level": "B2",
   "topic": "adjectives-adverbs",
-  "bookUnits": [103, 104],
+  "bookUnits": [
+    103,
+    104
+  ],
   "bandFocus": "7.5",
   "summary": "Đặt enough/too đúng vị trí và dùng quite/rather để nói mức độ chính xác như người bản xứ.",
   "whyItMatters": "*enough old* thay vì *old enough*, hay *too much easy* thay vì *too easy* — những lỗi này khiến câu nghe rất *Việt*. Ở band 7.5, bạn cần diễn đạt mức độ một cách tinh tế: *not strict enough*, *too costly to implement*, *quite a significant shift*, *rather limited*. Đây là nhóm từ nhỏ nhưng xuất hiện dày đặc trong cả Task 1 và Task 2.",
@@ -17,9 +20,19 @@
         "With a person, add **for**: *The room is big enough **for** four people.* Do not use *enough* with *very*: *very enough* is not English."
       ],
       "examples": [
-        { "right": "The sample was large enough to support a firm conclusion.", "wrong": "The sample was enough large to support a firm conclusion.", "note": "**enough** follows the adjective." },
-        { "right": "There is not enough affordable housing in the capital.", "note": "**enough** precedes the noun." },
-        { "right": "The evidence is not strong enough to justify a ban.", "note": "Negative shortfall: **not + adj + enough + to**." }
+        {
+          "right": "The sample was large enough to support a firm conclusion.",
+          "wrong": "The sample was enough large to support a firm conclusion.",
+          "note": "**enough** follows the adjective."
+        },
+        {
+          "right": "There is not enough affordable housing in the capital.",
+          "note": "**enough** precedes the noun."
+        },
+        {
+          "right": "The evidence is not strong enough to justify a ban.",
+          "note": "Negative shortfall: **not + adj + enough + to**."
+        }
       ]
     },
     {
@@ -30,13 +43,37 @@
         "**Too … to** and **so … that … not** express the same logic from opposite directions: *The rent was too high to afford* = *The rent was so high that they could not afford it.* The first is tighter; use the second when you need a full clause."
       ],
       "table": {
-        "headers": ["Pattern", "Example", "Meaning"],
+        "headers": [
+          "Pattern",
+          "Example",
+          "Meaning"
+        ],
         "rows": [
-          ["too + adj + to do", "too expensive to maintain", "impossible because of excess"],
-          ["too much + uncountable", "too much congestion", "excess quantity"],
-          ["too many + plural", "too many applications", "excess number"],
-          ["adj + enough + to do", "affordable enough to rent", "sufficient"],
-          ["not + adj + enough", "not strict enough", "insufficient"]
+          [
+            "too + adj + to do",
+            "too expensive to maintain",
+            "impossible because of excess"
+          ],
+          [
+            "too much + uncountable",
+            "too much congestion",
+            "excess quantity"
+          ],
+          [
+            "too many + plural",
+            "too many applications",
+            "excess number"
+          ],
+          [
+            "adj + enough + to do",
+            "affordable enough to rent",
+            "sufficient"
+          ],
+          [
+            "not + adj + enough",
+            "not strict enough",
+            "insufficient"
+          ]
         ]
       }
     },
@@ -48,9 +85,19 @@
         "**Quite a lot (of)** works as a quantity phrase: *Quite a lot of respondents disagreed.* **Quite + verb** is common with *like* and *enjoy*: *I quite like the proposal* — measured approval, not enthusiasm."
       ],
       "examples": [
-        { "right": "The two cohorts were quite different in income.", "wrong": "The two cohorts were fairly different in income.", "note": "With *different*, **quite** means completely; *fairly* would weaken it to *somewhat*." },
-        { "right": "It was quite a controversial decision.", "note": "**quite + a + adjective + noun**." },
-        { "right": "I quite agree with the second argument.", "note": "**quite** with *agree* = completely." }
+        {
+          "right": "The two cohorts were quite different in income.",
+          "wrong": "The two cohorts were fairly different in income.",
+          "note": "With *different*, **quite** means completely; *fairly* would weaken it to *somewhat*."
+        },
+        {
+          "right": "It was quite a controversial decision.",
+          "note": "**quite + a + adjective + noun**."
+        },
+        {
+          "right": "I quite agree with the second argument.",
+          "note": "**quite** with *agree* = completely."
+        }
       ]
     },
     {
@@ -61,13 +108,43 @@
         "**Fairly** is the weakest: *fairly good* means acceptable but not impressive. **Pretty** is its informal twin and belongs in speaking, not in an essay: *pretty good*. In Writing, prefer *fairly*, *relatively*, *somewhat* or *moderately*."
       ],
       "table": {
-        "headers": ["Word", "Strength", "Register", "Example"],
+        "headers": [
+          "Word",
+          "Strength",
+          "Register",
+          "Example"
+        ],
         "rows": [
-          ["fairly", "weakest — acceptable", "neutral", "fairly effective"],
-          ["quite", "moderate — fairly", "neutral/formal", "quite effective"],
-          ["rather", "moderate, often negative", "formal", "rather disappointing"],
-          ["pretty", "moderate", "informal — speaking", "pretty good"],
-          ["extremely", "very strong", "formal", "extremely costly"]
+          [
+            "fairly",
+            "weakest — acceptable",
+            "neutral",
+            "fairly effective"
+          ],
+          [
+            "quite",
+            "moderate — fairly",
+            "neutral/formal",
+            "quite effective"
+          ],
+          [
+            "rather",
+            "moderate, often negative",
+            "formal",
+            "rather disappointing"
+          ],
+          [
+            "pretty",
+            "moderate",
+            "informal — speaking",
+            "pretty good"
+          ],
+          [
+            "extremely",
+            "very strong",
+            "formal",
+            "extremely costly"
+          ]
         ]
       }
     },
@@ -79,9 +156,19 @@
         "In Task 1, **quite/rather/fairly** are less useful than precise trend adverbs. Keep them for evaluation in Task 2 and for your own commentary, not for describing data."
       ],
       "examples": [
-        { "right": "Regulations are not strict enough to deter illegal dumping.", "note": "Gap in provision — a classic problem-solution sentence." },
-        { "right": "The scheme was too expensive to sustain without subsidies.", "note": "Excess → consequence." },
-        { "right": "The decline was rather sharper in the north than in the south.", "wrong": "The decline was rather sharp in the north than in the south.", "note": "**rather + comparative**: *rather sharper*, never *rather sharp than*." }
+        {
+          "right": "Regulations are not strict enough to deter illegal dumping.",
+          "note": "Gap in provision — a classic problem-solution sentence."
+        },
+        {
+          "right": "The scheme was too expensive to sustain without subsidies.",
+          "note": "Excess → consequence."
+        },
+        {
+          "right": "The decline was rather sharper in the north than in the south.",
+          "wrong": "The decline was rather sharp in the north than in the south.",
+          "note": "**rather + comparative**: *rather sharper*, never *rather sharp than*."
+        }
       ]
     }
   ],
@@ -123,32 +210,52 @@
       "id": "ex1",
       "type": "mcq",
       "question": "The sample was not ___ to support a firm conclusion.",
-      "options": ["enough large", "large enough", "too large", "larger enough"],
-      "answerIndex": 1,
+      "options": [
+        "large enough",
+        "enough large",
+        "too large",
+        "larger enough"
+      ],
+      "answerIndex": 0,
       "explanation": "**adjective + enough + to-infinitive** → *large enough*."
     },
     {
       "id": "ex2",
       "type": "mcq",
       "question": "There is ___ affordable housing in the capital.",
-      "options": ["not enough", "not enough of", "enough not", "no enough"],
-      "answerIndex": 0,
+      "options": [
+        "no enough",
+        "not enough",
+        "enough not",
+        "not enough of"
+      ],
+      "answerIndex": 1,
       "explanation": "**enough** precedes the noun: *not enough affordable housing*."
     },
     {
       "id": "ex3",
       "type": "mcq",
       "question": "The scheme was ___ to implement without subsidies.",
-      "options": ["too costly", "too much costly", "costly too", "enough costly"],
-      "answerIndex": 0,
+      "options": [
+        "costly too",
+        "too much costly",
+        "enough costly",
+        "too costly"
+      ],
+      "answerIndex": 3,
       "explanation": "**too + adjective + to-infinitive** → *too costly to implement*."
     },
     {
       "id": "ex4",
       "type": "mcq",
       "question": "It was ___ opportunity to study abroad.",
-      "options": ["quite a good", "a quite good", "quite good a", "good quite a"],
-      "answerIndex": 0,
+      "options": [
+        "quite good a",
+        "good quite a",
+        "quite a good",
+        "a quite good"
+      ],
+      "answerIndex": 2,
       "explanation": "**quite a + adjective + noun**."
     },
     {
@@ -156,10 +263,10 @@
       "type": "mcq",
       "question": "Which sentence means *completely different*?",
       "options": [
-        "The two approaches are fairly different.",
+        "The two approaches are pretty different.",
         "The two approaches are quite different.",
-        "The two approaches are rather different.",
-        "The two approaches are pretty different."
+        "The two approaches are fairly different.",
+        "The two approaches are rather different."
       ],
       "answerIndex": 1,
       "explanation": "With absolute adjectives, **quite** = completely; *rather/pretty* keep the *somewhat* reading."
@@ -168,7 +275,9 @@
       "id": "ex6",
       "type": "gap",
       "question": "The room is not big ___ for four people.",
-      "answers": ["enough"],
+      "answers": [
+        "enough"
+      ],
       "hint": "after the adjective",
       "explanation": "**big enough for** + person."
     },
@@ -176,7 +285,9 @@
       "id": "ex7",
       "type": "gap",
       "question": "There are ___ (too / many) applications for the scheme.",
-      "answers": ["too many"],
+      "answers": [
+        "too many"
+      ],
       "hint": "countable plural",
       "explanation": "**too many + plural noun**."
     },
@@ -184,7 +295,9 @@
       "id": "ex8",
       "type": "gap",
       "question": "The decline was ___ (rather / sharp) in the north than in the south.",
-      "answers": ["rather sharper"],
+      "answers": [
+        "rather sharper"
+      ],
       "hint": "rather + comparative",
       "explanation": "**rather** can modify a comparative: *rather sharper*."
     },
@@ -192,7 +305,9 @@
       "id": "ex9",
       "type": "gap",
       "question": "Regulations are not strict ___ to deter illegal dumping.",
-      "answers": ["enough"],
+      "answers": [
+        "enough"
+      ],
       "hint": "not + adj + ___ + to",
       "explanation": "**not strict enough to** + verb."
     },
@@ -200,7 +315,9 @@
       "id": "ex10",
       "type": "gap",
       "question": "I ___ (quite / agree) with the second argument.",
-      "answers": ["quite agree"],
+      "answers": [
+        "quite agree"
+      ],
       "hint": "quite + verb = completely",
       "explanation": "**quite agree** = completely agree."
     }

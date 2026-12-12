@@ -4,7 +4,9 @@
   "titleVi": "still, yet, already và anymore",
   "level": "B2",
   "topic": "adjectives-adverbs",
-  "bookUnits": [111],
+  "bookUnits": [
+    111
+  ],
   "bandFocus": "7.5",
   "summary": "Bốn từ nhỏ quyết định sắc thái thời gian: tiếp diễn, đã đổi, chưa xảy ra, sớm hơn dự kiến.",
   "whyItMatters": "Đây là nhóm từ band 7 hay dùng sai vì tiếng Việt gộp chúng vào *vẫn*, *đã*, *chưa*. *Still* không phải *yet*, *already* không phải *just*. Trong Task 2, câu như *The gap **still** persists despite a decade of funding* hay *Governments have **yet** to address the cause* thể hiện chính xác mức độ và thời gian — đúng thì rất band 8, sai thì người đọc hiểu ngược ý.",
@@ -17,9 +19,19 @@
         "**Still + negative** expresses surprise or impatience, stronger than *yet*: *I sent the invitation weeks ago and he **still** hasn't replied.*"
       ],
       "examples": [
-        { "right": "The city is still short of affordable housing.", "wrong": "Still the city is short of affordable housing.", "note": "**still** goes mid-sentence, after *be*." },
-        { "right": "Despite repeated warnings, the practice still continues.", "note": "*In spite of that* meaning — contrast, not duration." },
-        { "right": "She still hasn't answered my email.", "note": "**still + negative** = impatience; compare *She hasn't answered yet* (neutral)." }
+        {
+          "right": "The city is still short of affordable housing.",
+          "wrong": "Still the city is short of affordable housing.",
+          "note": "**still** goes mid-sentence, after *be*."
+        },
+        {
+          "right": "Despite repeated warnings, the practice still continues.",
+          "note": "*In spite of that* meaning — contrast, not duration."
+        },
+        {
+          "right": "She still hasn't answered my email.",
+          "note": "**still + negative** = impatience; compare *She hasn't answered yet* (neutral)."
+        }
       ]
     },
     {
@@ -30,12 +42,37 @@
         "Do not use **no more** in this sense: *We are no more friends* is wrong; write *We are no longer friends*. **Any more** is usually two words; *anymore* is accepted, especially in American English."
       ],
       "table": {
-        "headers": ["Form", "Position", "Example", "Register"],
+        "headers": [
+          "Form",
+          "Position",
+          "Example",
+          "Register"
+        ],
         "rows": [
-          ["not … any more", "end", "The shop doesn't open on Sundays any more.", "neutral"],
-          ["not … any longer", "end", "The scheme is not funded any longer.", "neutral/formal"],
-          ["no longer", "mid", "The scheme is no longer funded.", "formal — best for Writing"],
-          ["no more", "—", "not used in this sense", "avoid"]
+          [
+            "not … any more",
+            "end",
+            "The shop doesn't open on Sundays any more.",
+            "neutral"
+          ],
+          [
+            "not … any longer",
+            "end",
+            "The scheme is not funded any longer.",
+            "neutral/formal"
+          ],
+          [
+            "no longer",
+            "mid",
+            "The scheme is no longer funded.",
+            "formal — best for Writing"
+          ],
+          [
+            "no more",
+            "—",
+            "not used in this sense",
+            "avoid"
+          ]
         ]
       }
     },
@@ -47,9 +84,19 @@
         "Two formal patterns are worth learning. **have yet to + verb** = have not yet done: *The government has yet to publish the figures.* **as yet** = so far: *As yet, no study has tested the claim.*"
       ],
       "examples": [
-        { "right": "The council has not published the figures yet.", "wrong": "The council has not published the figures already.", "note": "Negative + expectation → **yet**; *already* belongs to positive statements." },
-        { "right": "The government has yet to explain the delay.", "note": "Formal **have yet to + verb**." },
-        { "right": "As yet, there is no evidence of a link.", "note": "**as yet** = so far, used in academic prose." }
+        {
+          "right": "The council has not published the figures yet.",
+          "wrong": "The council has not published the figures already.",
+          "note": "Negative + expectation → **yet**; *already* belongs to positive statements."
+        },
+        {
+          "right": "The government has yet to explain the delay.",
+          "note": "Formal **have yet to + verb**."
+        },
+        {
+          "right": "As yet, there is no evidence of a link.",
+          "note": "**as yet** = so far, used in academic prose."
+        }
       ]
     },
     {
@@ -60,9 +107,19 @@
         "Do not use *already* with a finished past time: *I already saw him yesterday* is acceptable in informal American English, but in IELTS Writing prefer *I had already seen him* or *I saw him yesterday*."
       ],
       "examples": [
-        { "right": "By 2010, the city had already met its emissions target.", "wrong": "By 2010, the city has already met its emissions target.", "note": "A past deadline needs the past perfect **had already met**." },
-        { "right": "Have you already read the report?", "note": "Surprise: sooner than expected." },
-        { "right": "The technology is already cheaper than coal in most markets.", "note": "Present situation — *already* marks unexpected speed." }
+        {
+          "right": "By 2010, the city had already met its emissions target.",
+          "wrong": "By 2010, the city has already met its emissions target.",
+          "note": "A past deadline needs the past perfect **had already met**."
+        },
+        {
+          "right": "Have you already read the report?",
+          "note": "Surprise: sooner than expected."
+        },
+        {
+          "right": "The technology is already cheaper than coal in most markets.",
+          "note": "Present situation — *already* marks unexpected speed."
+        }
       ]
     },
     {
@@ -73,9 +130,18 @@
         "Note how the paragraph moves through time without a single explicit date. That is the kind of grammatical control that reads as band 8."
       ],
       "examples": [
-        { "right": "The problem still exists, and no government has yet found a solution.", "note": "**still** (continues) contrasted with **yet** (not achieved)." },
-        { "right": "By the time the policy was reviewed, it had already been overtaken by events.", "note": "**already** with past perfect for an earlier-than-expected event." },
-        { "right": "Coal is no longer the cheapest source of electricity in most countries.", "note": "**no longer** mid-position — formal and compact." }
+        {
+          "right": "The problem still exists, and no government has yet found a solution.",
+          "note": "**still** (continues) contrasted with **yet** (not achieved)."
+        },
+        {
+          "right": "By the time the policy was reviewed, it had already been overtaken by events.",
+          "note": "**already** with past perfect for an earlier-than-expected event."
+        },
+        {
+          "right": "Coal is no longer the cheapest source of electricity in most countries.",
+          "note": "**no longer** mid-position — formal and compact."
+        }
       ]
     }
   ],
@@ -117,31 +183,51 @@
       "id": "ex1",
       "type": "mcq",
       "question": "The waiting list ___ growing, despite extra funding.",
-      "options": ["still is", "is still", "still", "yet is"],
-      "answerIndex": 1,
+      "options": [
+        "still is",
+        "yet is",
+        "still",
+        "is still"
+      ],
+      "answerIndex": 3,
       "explanation": "**still** goes after *be*: *is still growing*."
     },
     {
       "id": "ex2",
       "type": "mcq",
       "question": "The council has not published the figures ___.",
-      "options": ["already", "yet", "still", "any more"],
-      "answerIndex": 1,
+      "options": [
+        "any more",
+        "still",
+        "yet",
+        "already"
+      ],
+      "answerIndex": 2,
       "explanation": "Negative + expectation → **yet** at the end."
     },
     {
       "id": "ex3",
       "type": "mcq",
       "question": "Coal is ___ the cheapest source of electricity.",
-      "options": ["no more", "no longer", "not longer", "any more"],
-      "answerIndex": 1,
+      "options": [
+        "any more",
+        "not longer",
+        "no longer",
+        "no more"
+      ],
+      "answerIndex": 2,
       "explanation": "**no longer** in mid position = it has stopped being the cheapest."
     },
     {
       "id": "ex4",
       "type": "mcq",
       "question": "By 2010, the city ___ its emissions target.",
-      "options": ["has already met", "had already met", "already met", "was already meeting"],
+      "options": [
+        "has already met",
+        "had already met",
+        "was already meeting",
+        "already met"
+      ],
       "answerIndex": 1,
       "explanation": "**By 2010** is a past deadline → past perfect **had already met**."
     },
@@ -150,19 +236,21 @@
       "type": "mcq",
       "question": "Which sentence expresses impatience?",
       "options": [
-        "He hasn't replied yet.",
         "He still hasn't replied.",
         "He hasn't already replied.",
+        "He hasn't replied yet.",
         "He doesn't reply any more."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "**still + negative** adds surprise/impatience; *yet* is neutral."
     },
     {
       "id": "ex6",
       "type": "gap",
       "question": "The shop doesn't open on Sundays ___ more.",
-      "answers": ["any"],
+      "answers": [
+        "any"
+      ],
       "hint": "not ... ___ more",
       "explanation": "**not … any more** — two words, end position."
     },
@@ -170,7 +258,9 @@
       "id": "ex7",
       "type": "gap",
       "question": "The government has ___ to explain the delay.",
-      "answers": ["yet"],
+      "answers": [
+        "yet"
+      ],
       "hint": "have ___ to + verb",
       "explanation": "**have yet to + verb** = have not yet done."
     },
@@ -178,7 +268,9 @@
       "id": "ex8",
       "type": "gap",
       "question": "She has ___ left — you just missed her.",
-      "answers": ["already"],
+      "answers": [
+        "already"
+      ],
       "hint": "sooner than expected",
       "explanation": "**already** in mid position after the auxiliary."
     },
@@ -186,7 +278,9 @@
       "id": "ex9",
       "type": "gap",
       "question": "The factory is ___ operating; it closed last month.",
-      "answers": ["no longer"],
+      "answers": [
+        "no longer"
+      ],
       "hint": "formal mid-position form",
       "explanation": "**no longer** + -ing = it has stopped."
     },
@@ -194,7 +288,9 @@
       "id": "ex10",
       "type": "gap",
       "question": "___ yet, no study has tested the claim.",
-      "answers": ["as"],
+      "answers": [
+        "as"
+      ],
       "hint": "___ yet = so far",
       "explanation": "**As yet** = so far, formal academic phrase."
     }

@@ -4,7 +4,10 @@
   "titleVi": "Mệnh đề quan hệ không xác định",
   "level": "C1",
   "topic": "relative-clauses",
-  "bookUnits": [95, 96],
+  "bookUnits": [
+    95,
+    96
+  ],
   "bandFocus": "8.0",
   "summary": "Dấu phẩy đổi nghĩa câu, which thay cho cả mệnh đề, và cấu trúc many of whom.",
   "whyItMatters": "Ở band 8, câu của bạn cần thêm thông tin mà không chia thành câu mới — đó chính là việc của mệnh đề không xác định. Nhưng đặt thiếu dấu phẩy sẽ đổi nghĩa hoàn toàn: *The students who failed* là một nhóm, *The students, who failed,* là tất cả. Dùng *that* trong mệnh đề này là lỗi ngữ pháp rõ ràng, và dùng *which* để thay cho cả một ý là cấu trúc đặc trưng của văn học thuật.",
@@ -17,12 +20,27 @@
         "The same logic applies to proper nouns, which are already identified: *Hanoi, which is the capital, has a housing shortage* — never *Hanoi which is the capital*."
       ],
       "table": {
-        "headers": ["Defining (no commas)", "Non-defining (commas)"],
+        "headers": [
+          "Defining (no commas)",
+          "Non-defining (commas)"
+        ],
         "rows": [
-          ["The employees who work remotely save money.", "The employees, who work remotely, save money."],
-          ["My sister who lives in Da Nang is a nurse.", "My sister, who lives in Da Nang, is a nurse."],
-          ["The report which was leaked caused a scandal.", "The report, which was leaked, caused a scandal."],
-          ["People who drive to work face higher costs.", "Commuting, which many people do daily, is expensive."]
+          [
+            "The employees who work remotely save money.",
+            "The employees, who work remotely, save money."
+          ],
+          [
+            "My sister who lives in Da Nang is a nurse.",
+            "My sister, who lives in Da Nang, is a nurse."
+          ],
+          [
+            "The report which was leaked caused a scandal.",
+            "The report, which was leaked, caused a scandal."
+          ],
+          [
+            "People who drive to work face higher costs.",
+            "Commuting, which many people do daily, is expensive."
+          ]
         ]
       }
     },
@@ -34,9 +52,19 @@
         "The clause sits between two commas (or a comma and a full stop) and can be removed without breaking the sentence. Test it: if the sentence still works after deleting the clause, the commas belong there."
       ],
       "examples": [
-        { "right": "The minister, who resigned last week, denied the allegations.", "wrong": "The minister, that resigned last week, denied the allegations.", "note": "Không dùng **that** trong mệnh đề không xác định." },
-        { "right": "The scheme, which cost £2 million, was abandoned.", "note": "Có thể bỏ cả mệnh đề mà câu vẫn hoàn chỉnh." },
-        { "right": "Researchers, whose funding was cut, had to scale back the trial.", "note": "**whose** hoạt động bình thường trong mệnh đề không xác định." }
+        {
+          "right": "The minister, who resigned last week, denied the allegations.",
+          "wrong": "The minister, that resigned last week, denied the allegations.",
+          "note": "Không dùng **that** trong mệnh đề không xác định."
+        },
+        {
+          "right": "The scheme, which cost £2 million, was abandoned.",
+          "note": "Có thể bỏ cả mệnh đề mà câu vẫn hoàn chỉnh."
+        },
+        {
+          "right": "Researchers, whose funding was cut, had to scale back the trial.",
+          "note": "**whose** hoạt động bình thường trong mệnh đề không xác định."
+        }
       ]
     },
     {
@@ -47,12 +75,27 @@
         "Use this device sparingly — two or three times in an essay. Overused, it produces the loose, trailing sentences that examiners describe as under-controlled."
       ],
       "table": {
-        "headers": ["Structure", "Example"],
+        "headers": [
+          "Structure",
+          "Example"
+        ],
         "rows": [
-          ["..., which + verb", "Enrolment fell by half, which forced the college to close."],
-          ["..., which is why", "The data were incomplete, which is why the report was delayed."],
-          ["..., in which case", "The grant may be renewed, in which case we can expand."],
-          ["..., a fact that", "Fewer than 10% responded, a fact that weakens the conclusion."]
+          [
+            "..., which + verb",
+            "Enrolment fell by half, which forced the college to close."
+          ],
+          [
+            "..., which is why",
+            "The data were incomplete, which is why the report was delayed."
+          ],
+          [
+            "..., in which case",
+            "The grant may be renewed, in which case we can expand."
+          ],
+          [
+            "..., a fact that",
+            "Fewer than 10% responded, a fact that weakens the conclusion."
+          ]
         ]
       }
     },
@@ -64,9 +107,19 @@
         "Note that the pronoun is obligatory: *most of them are* becomes *most of which are*. Dropping it — *ten districts, most are overcrowded* — produces a comma splice."
       ],
       "examples": [
-        { "right": "The survey covered 400 households, half of whom lived in rented flats.", "wrong": "The survey covered 400 households, half of them lived in rented flats.", "note": "Cần **of whom** để nối thành mệnh đề quan hệ." },
-        { "right": "The library holds 200,000 volumes, many of which are out of print.", "note": "*many of which* — vật." },
-        { "right": "Several factors, none of which is decisive, explain the trend.", "note": "Số ít sau *none of which* trong văn trang trọng." }
+        {
+          "right": "The survey covered 400 households, half of whom lived in rented flats.",
+          "wrong": "The survey covered 400 households, half of them lived in rented flats.",
+          "note": "Cần **of whom** để nối thành mệnh đề quan hệ."
+        },
+        {
+          "right": "The library holds 200,000 volumes, many of which are out of print.",
+          "note": "*many of which* — vật."
+        },
+        {
+          "right": "Several factors, none of which is decisive, explain the trend.",
+          "note": "Số ít sau *none of which* trong văn trang trọng."
+        }
       ]
     },
     {
@@ -77,9 +130,18 @@
         "In Task 1, prefer appositives and reduced clauses; in Task 2, one full non-defining clause per paragraph is enough to demonstrate the structure without bloating sentences."
       ],
       "examples": [
-        { "right": "The bridge, completed in 2010, carries 40,000 vehicles a day.", "note": "Rút gọn bị động — gọn hơn *which was completed*." },
-        { "right": "Da Nang, Vietnam's third-largest city, relies heavily on tourism.", "note": "Appositive thay cho *which is the third-largest city*." },
-        { "right": "The policy failed, which undermined public trust in the ministry.", "note": "Một mệnh đề *which* đủ mạnh; không cần thêm mệnh đề thứ hai." }
+        {
+          "right": "The bridge, completed in 2010, carries 40,000 vehicles a day.",
+          "note": "Rút gọn bị động — gọn hơn *which was completed*."
+        },
+        {
+          "right": "Da Nang, Vietnam's third-largest city, relies heavily on tourism.",
+          "note": "Appositive thay cho *which is the third-largest city*."
+        },
+        {
+          "right": "The policy failed, which undermined public trust in the ministry.",
+          "note": "Một mệnh đề *which* đủ mạnh; không cần thêm mệnh đề thứ hai."
+        }
       ]
     }
   ],
@@ -121,7 +183,12 @@
       "id": "ex1",
       "type": "mcq",
       "question": "The minister, ___ resigned last week, has denied the allegations.",
-      "options": ["that", "who", "which", "whom"],
+      "options": [
+        "that",
+        "who",
+        "which",
+        "whom"
+      ],
       "answerIndex": 1,
       "explanation": "Mệnh đề không xác định, chỉ người → **who** (không dùng *that*)."
     },
@@ -129,24 +196,39 @@
       "id": "ex2",
       "type": "mcq",
       "question": "The bridge, ___ was completed in 2010, carries 40,000 vehicles a day.",
-      "options": ["that", "who", "which", "where"],
-      "answerIndex": 2,
+      "options": [
+        "which",
+        "who",
+        "where",
+        "that"
+      ],
+      "answerIndex": 0,
       "explanation": "Chỉ vật trong mệnh đề không xác định → **which**."
     },
     {
       "id": "ex3",
       "type": "mcq",
       "question": "Fares rose by 40%, ___ made commuting unaffordable for many.",
-      "options": ["that", "what", "which", "it"],
-      "answerIndex": 2,
+      "options": [
+        "that",
+        "what",
+        "it",
+        "which"
+      ],
+      "answerIndex": 3,
       "explanation": "**which** thay cho cả mệnh đề phía trước."
     },
     {
       "id": "ex4",
       "type": "mcq",
       "question": "Twenty candidates applied, only three of ___ were shortlisted.",
-      "options": ["them", "whom", "which", "who"],
-      "answerIndex": 1,
+      "options": [
+        "them",
+        "who",
+        "whom",
+        "which"
+      ],
+      "answerIndex": 2,
       "explanation": "Người + giới từ *of* → **whom**: *three of whom*."
     },
     {
@@ -155,18 +237,20 @@
       "question": "Which sentence is punctuated correctly?",
       "options": [
         "My sister who lives in Da Nang is a nurse.",
-        "My sister, who lives in Da Nang, is a nurse.",
         "My sister, who lives in Da Nang is a nurse.",
+        "My sister, who lives in Da Nang, is a nurse.",
         "My sister who lives in Da Nang, is a nurse."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "Mệnh đề bổ sung thông tin cần **cặp dấu phẩy** đầy đủ."
     },
     {
       "id": "ex6",
       "type": "gap",
       "question": "The library holds 200,000 volumes, many of ___ are out of print.",
-      "answers": ["which"],
+      "answers": [
+        "which"
+      ],
       "hint": "thing + of + ?",
       "explanation": "Vật → **many of which**."
     },
@@ -174,7 +258,9 @@
       "id": "ex7",
       "type": "gap",
       "question": "The deadline may be extended, in ___ case we should revise the schedule.",
-      "answers": ["which"],
+      "answers": [
+        "which"
+      ],
       "hint": "in ___ case",
       "explanation": "Cấu trúc **in which case**."
     },
@@ -182,7 +268,9 @@
       "id": "ex8",
       "type": "gap",
       "question": "The study, ___ (conduct) in 2021, surveyed 400 households.",
-      "answers": ["conducted"],
+      "answers": [
+        "conducted"
+      ],
       "hint": "reduced passive clause",
       "explanation": "Rút gọn bị động: *conducted in 2021*."
     },
@@ -190,7 +278,9 @@
       "id": "ex9",
       "type": "gap",
       "question": "Da Nang, ___ is Vietnam's third-largest city, relies on tourism.",
-      "answers": ["which"],
+      "answers": [
+        "which"
+      ],
       "hint": "thing, non-defining",
       "explanation": "**which** — không dùng *that* trong mệnh đề không xác định."
     },
@@ -198,7 +288,9 @@
       "id": "ex10",
       "type": "gap",
       "question": "Few households recycle, ___ is why landfill sites are filling up.",
-      "answers": ["which"],
+      "answers": [
+        "which"
+      ],
       "hint": "sentence-relative",
       "explanation": "**which is why** nối hệ quả với cả mệnh đề trước."
     }

@@ -4,7 +4,12 @@
   "titleVi": "Danh động từ và động từ nguyên mẫu",
   "level": "B2",
   "topic": "verb-patterns",
-  "bookUnits": [53, 54, 56, 57],
+  "bookUnits": [
+    53,
+    54,
+    56,
+    57
+  ],
   "bandFocus": "7.5",
   "summary": "Hai danh sách động từ, ba cặp đổi nghĩa, và cách dùng danh động từ làm chủ ngữ trong văn học thuật.",
   "whyItMatters": "Đây là lỗi ngữ pháp phổ biến nhất của người Việt ở band 6.5–7.0: *I enjoy to read*, *She suggested to go*. Mỗi động từ tiếng Anh quyết định dạng theo sau nó, và tiếng Việt không có cơ chế này — *thích đọc* dùng cùng một động từ cho mọi trường hợp. Sai dạng động từ xuất hiện ở hầu như mọi câu, nên nó ảnh hưởng tới điểm Grammatical Range nhiều hơn bất kỳ lỗi đơn lẻ nào khác.",
@@ -17,17 +22,47 @@
         "The -ing form here is a **gerund**: it behaves like a noun, so it can be the subject, the object of a preposition, or the object of the verb. That noun quality is why it appears after prepositions: *I'm tired of waiting*, *She's good at solving problems*."
       ],
       "table": {
-        "headers": ["Verb + -ing", "Example"],
+        "headers": [
+          "Verb + -ing",
+          "Example"
+        ],
         "rows": [
-          ["enjoy", "I enjoy working with data."],
-          ["avoid", "We should avoid making vague claims."],
-          ["suggest / recommend", "She suggested postponing the deadline."],
-          ["admit / deny", "He admitted copying the paragraph."],
-          ["consider", "They are considering raising the fees."],
-          ["mind", "Do you mind waiting a few minutes?"],
-          ["risk", "Postponing now risks losing the funding."],
-          ["keep / keep on", "She kept asking the same question."],
-          ["give up / put off", "They put off announcing the results."]
+          [
+            "enjoy",
+            "I enjoy working with data."
+          ],
+          [
+            "avoid",
+            "We should avoid making vague claims."
+          ],
+          [
+            "suggest / recommend",
+            "She suggested postponing the deadline."
+          ],
+          [
+            "admit / deny",
+            "He admitted copying the paragraph."
+          ],
+          [
+            "consider",
+            "They are considering raising the fees."
+          ],
+          [
+            "mind",
+            "Do you mind waiting a few minutes?"
+          ],
+          [
+            "risk",
+            "Postponing now risks losing the funding."
+          ],
+          [
+            "keep / keep on",
+            "She kept asking the same question."
+          ],
+          [
+            "give up / put off",
+            "They put off announcing the results."
+          ]
         ]
       }
     },
@@ -39,15 +74,39 @@
         "After **seem, appear, pretend, claim** you can use *to be doing* or *to have done* to place the action in time: *The policy seems to be working*, *He claims to have visited forty countries*."
       ],
       "table": {
-        "headers": ["Pattern", "Example"],
+        "headers": [
+          "Pattern",
+          "Example"
+        ],
         "rows": [
-          ["decide / plan / arrange + to", "They arranged to meet the following week."],
-          ["manage / fail + to", "The campaign failed to change behaviour."],
-          ["refuse / agree / promise + to", "The council refused to publish the figures."],
-          ["afford / deserve + to", "Few families can afford to buy in the centre."],
-          ["seem / appear + to be doing", "The gap appears to be widening."],
-          ["claim / pretend + to have done", "The company claims to have cut emissions by half."],
-          ["negative", "He promised not to mention the incident."]
+          [
+            "decide / plan / arrange + to",
+            "They arranged to meet the following week."
+          ],
+          [
+            "manage / fail + to",
+            "The campaign failed to change behaviour."
+          ],
+          [
+            "refuse / agree / promise + to",
+            "The council refused to publish the figures."
+          ],
+          [
+            "afford / deserve + to",
+            "Few families can afford to buy in the centre."
+          ],
+          [
+            "seem / appear + to be doing",
+            "The gap appears to be widening."
+          ],
+          [
+            "claim / pretend + to have done",
+            "The company claims to have cut emissions by half."
+          ],
+          [
+            "negative",
+            "He promised not to mention the incident."
+          ]
         ]
       }
     },
@@ -59,18 +118,51 @@
         "**stop doing** = end the activity. **stop to do** = pause in order to do something else. **try to do** = attempt something difficult. **try doing** = experiment with a solution."
       ],
       "table": {
-        "headers": ["Form", "Meaning"],
+        "headers": [
+          "Form",
+          "Meaning"
+        ],
         "rows": [
-          ["I remembered locking the door.", "I recalled doing it — the memory came back."],
-          ["I remembered to lock the door.", "I did not forget the duty."],
-          ["She stopped smoking in 2020.", "She quit the habit."],
-          ["She stopped to smoke.", "She paused her journey in order to smoke."],
-          ["He went on talking for an hour.", "He continued talking."],
-          ["He went on to talk about costs.", "He moved to the next topic."],
-          ["I regret leaving school early.", "I am sorry about the past decision."],
-          ["We regret to inform you that...", "Formal bad news, said now."],
-          ["Try restarting the router.", "Experiment: maybe this works."],
-          ["Try to restart the router.", "Attempt it, though it may be difficult."]
+          [
+            "I remembered locking the door.",
+            "I recalled doing it — the memory came back."
+          ],
+          [
+            "I remembered to lock the door.",
+            "I did not forget the duty."
+          ],
+          [
+            "She stopped smoking in 2020.",
+            "She quit the habit."
+          ],
+          [
+            "She stopped to smoke.",
+            "She paused her journey in order to smoke."
+          ],
+          [
+            "He went on talking for an hour.",
+            "He continued talking."
+          ],
+          [
+            "He went on to talk about costs.",
+            "He moved to the next topic."
+          ],
+          [
+            "I regret leaving school early.",
+            "I am sorry about the past decision."
+          ],
+          [
+            "We regret to inform you that...",
+            "Formal bad news, said now."
+          ],
+          [
+            "Try restarting the router.",
+            "Experiment: maybe this works."
+          ],
+          [
+            "Try to restart the router.",
+            "Attempt it, though it may be difficult."
+          ]
         ]
       }
     },
@@ -82,9 +174,19 @@
         "The possessive is possible and slightly more formal: *I remember his saying that...* Most IELTS candidates can safely use the object form: *I remember him saying that...*"
       ],
       "examples": [
-        { "right": "The new rules stop companies dumping waste in the river.", "wrong": "The new rules stop companies to dump waste in the river.", "note": "**stop + object + -ing**, no *to*." },
-        { "right": "Nothing will prevent them from expanding the airport.", "note": "**prevent + object + from + -ing**." },
-        { "right": "I can't imagine living without a car.", "note": "No person needed when the meaning is general." }
+        {
+          "right": "The new rules stop companies dumping waste in the river.",
+          "wrong": "The new rules stop companies to dump waste in the river.",
+          "note": "**stop + object + -ing**, no *to*."
+        },
+        {
+          "right": "Nothing will prevent them from expanding the airport.",
+          "note": "**prevent + object + from + -ing**."
+        },
+        {
+          "right": "I can't imagine living without a car.",
+          "note": "No person needed when the meaning is general."
+        }
       ]
     },
     {
@@ -95,9 +197,19 @@
         "Gerunds also compress two clauses into one, which raises your score for grammatical range while shortening the sentence: *Many students work part-time, which leaves them little time for study* becomes *Working part-time leaves many students little time for study.*"
       ],
       "examples": [
-        { "right": "Raising the retirement age would ease pressure on the pension system.", "note": "Gerund subject plus conditional — compact and formal." },
-        { "right": "There is little point in banning cars without improving buses.", "note": "**there is little point in + -ing** is a band-7.5 evaluation frame." },
-        { "right": "Banning cars from the centre is easier said than done.", "wrong": "To ban cars from the centre is easier said than done.", "note": "Both are grammatical, but the gerund is the natural choice." }
+        {
+          "right": "Raising the retirement age would ease pressure on the pension system.",
+          "note": "Gerund subject plus conditional — compact and formal."
+        },
+        {
+          "right": "There is little point in banning cars without improving buses.",
+          "note": "**there is little point in + -ing** is a band-7.5 evaluation frame."
+        },
+        {
+          "right": "Banning cars from the centre is easier said than done.",
+          "wrong": "To ban cars from the centre is easier said than done.",
+          "note": "Both are grammatical, but the gerund is the natural choice."
+        }
       ]
     }
   ],
@@ -139,32 +251,52 @@
       "id": "ex1",
       "type": "mcq",
       "question": "The council is considering ___ the bus fare for students.",
-      "options": ["to reduce", "reducing", "reduce", "reduced"],
-      "answerIndex": 1,
+      "options": [
+        "reducing",
+        "reduced",
+        "to reduce",
+        "reduce"
+      ],
+      "answerIndex": 0,
       "explanation": "**consider + -ing**: *is considering reducing*."
     },
     {
       "id": "ex2",
       "type": "mcq",
       "question": "She managed ___ the report before the deadline.",
-      "options": ["finishing", "to finish", "finish", "to finishing"],
-      "answerIndex": 1,
+      "options": [
+        "finishing",
+        "finish",
+        "to finishing",
+        "to finish"
+      ],
+      "answerIndex": 3,
       "explanation": "**manage + to-infinitive**."
     },
     {
       "id": "ex3",
       "type": "mcq",
       "question": "I clearly remember ___ the letter, so it must be somewhere.",
-      "options": ["to post", "posting", "post", "to posting"],
-      "answerIndex": 1,
+      "options": [
+        "to posting",
+        "post",
+        "posting",
+        "to post"
+      ],
+      "answerIndex": 2,
       "explanation": "*Remember doing* = nhớ lại việc đã làm; câu này khẳng định ký ức nên dùng **posting**."
     },
     {
       "id": "ex4",
       "type": "mcq",
       "question": "The government failed ___ the promised reforms.",
-      "options": ["delivering", "to deliver", "deliver", "in delivering"],
-      "answerIndex": 1,
+      "options": [
+        "deliver",
+        "delivering",
+        "in delivering",
+        "to deliver"
+      ],
+      "answerIndex": 3,
       "explanation": "**fail + to-infinitive**: *failed to deliver*."
     },
     {
@@ -172,10 +304,10 @@
       "type": "mcq",
       "question": "Which sentence is correct?",
       "options": [
-        "They suggested us to take the train.",
+        "They suggested take the train.",
         "They suggested taking the train.",
         "They suggested to take the train.",
-        "They suggested take the train."
+        "They suggested us to take the train."
       ],
       "answerIndex": 1,
       "explanation": "**suggest + -ing** (hoặc *suggest that we take*). Không dùng *suggest + tân ngữ + to V*."
@@ -184,7 +316,9 @@
       "id": "ex6",
       "type": "gap",
       "question": "We should avoid ___ (use) informal language in Task 2.",
-      "answers": ["using"],
+      "answers": [
+        "using"
+      ],
       "hint": "avoid + ?",
       "explanation": "**avoid + -ing**."
     },
@@ -192,7 +326,9 @@
       "id": "ex7",
       "type": "gap",
       "question": "He admitted ___ (make) a serious error in the calculation.",
-      "answers": ["making"],
+      "answers": [
+        "making"
+      ],
       "hint": "admit + ?",
       "explanation": "**admit + -ing**; dạng *having made* cũng đúng nhưng ít dùng hơn."
     },
@@ -200,7 +336,9 @@
       "id": "ex8",
       "type": "gap",
       "question": "They decided ___ (postpone) the launch until the spring.",
-      "answers": ["to postpone"],
+      "answers": [
+        "to postpone"
+      ],
       "hint": "decide + ?",
       "explanation": "**decide + to-infinitive**."
     },
@@ -208,7 +346,9 @@
       "id": "ex9",
       "type": "gap",
       "question": "Please remember ___ (turn off) the lights when you leave.",
-      "answers": ["to turn off"],
+      "answers": [
+        "to turn off"
+      ],
       "hint": "a duty, not a memory",
       "explanation": "Bổn phận cần nhớ để làm → **remember to do**."
     },
@@ -216,7 +356,10 @@
       "id": "ex10",
       "type": "gap",
       "question": "The old bridge needs ___ (repair) before winter.",
-      "answers": ["repairing", "to be repaired"],
+      "answers": [
+        "repairing",
+        "to be repaired"
+      ],
       "hint": "need + ? (passive meaning)",
       "explanation": "**need + -ing** mang nghĩa bị động, hoặc **need to be + V3**."
     }

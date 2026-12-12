@@ -4,7 +4,10 @@
   "titleVi": "Từ nối chỉ điều kiện và nhượng bộ",
   "level": "C1",
   "topic": "conjunctions",
-  "bookUnits": [114, 115],
+  "bookUnits": [
+    114,
+    115
+  ],
   "bandFocus": "8.0",
   "summary": "unless, provided that, in case, even if, albeit — điều kiện và nhượng bộ ở mức C1, không dùng will sau các từ nối này.",
   "whyItMatters": "Đây là nhóm cấu trúc phân biệt band 7 với band 8 trong Task 2: **điều kiện có giới hạn** (*provided that*), **đề phòng** (*in case*), **nhượng bộ** (*albeit*, *notwithstanding*). Sai thì rất rõ: *unless you will*, *in case of you forget*, *even though* dùng cho giả định. Giám khảo coi đây là bằng chứng của *complex structures* — nhưng chỉ khi dùng đúng.",
@@ -17,9 +20,20 @@
         "*Unless* can be followed by a negative clause in formal writing, but the result is tricky; if in doubt, write *if … not*."
       ],
       "examples": [
-        { "right": "Unless the council acts soon, the shortage will worsen.", "wrong": "Unless the council will act soon, the shortage will worsen.", "note": "No **will** after *unless*." },
-        { "right": "The scheme cannot succeed unless local people are consulted.", "note": "*except if* — the only route to success." },
-        { "right": "I'll be disappointed if the report is not published this week.", "wrong": "I'll be disappointed unless the report is published this week.", "note": "The *unless* version means disappointment in every case except publication — too strong." }
+        {
+          "right": "Unless the council acts soon, the shortage will worsen.",
+          "wrong": "Unless the council will act soon, the shortage will worsen.",
+          "note": "No **will** after *unless*."
+        },
+        {
+          "right": "The scheme cannot succeed unless local people are consulted.",
+          "note": "*except if* — the only route to success."
+        },
+        {
+          "right": "I'll be disappointed if the report is not published this week.",
+          "wrong": "I'll be disappointed unless the report is published this week.",
+          "note": "The *unless* version means disappointment in every case except publication — too strong."
+        }
       ]
     },
     {
@@ -30,14 +44,49 @@
         "Again, no *will*: *Provided the weather is good, the event will go ahead.* The subordinate clause stays in the present even though the meaning is future."
       ],
       "table": {
-        "headers": ["Linker", "Meaning", "Register", "Example"],
+        "headers": [
+          "Linker",
+          "Meaning",
+          "Register",
+          "Example"
+        ],
         "rows": [
-          ["unless", "except if", "neutral", "unless the fee is waived"],
-          ["as long as", "if, but only if", "neutral", "as long as funding continues"],
-          ["so long as", "if, but only if", "slightly formal", "so long as funding continues"],
-          ["provided (that)", "on condition that", "formal", "provided that funding continues"],
-          ["on condition that", "only if this is agreed", "legalistic", "on condition that funding continues"],
-          ["in case", "as a precaution because something might happen", "neutral", "in case funding is cut"]
+          [
+            "unless",
+            "except if",
+            "neutral",
+            "unless the fee is waived"
+          ],
+          [
+            "as long as",
+            "if, but only if",
+            "neutral",
+            "as long as funding continues"
+          ],
+          [
+            "so long as",
+            "if, but only if",
+            "slightly formal",
+            "so long as funding continues"
+          ],
+          [
+            "provided (that)",
+            "on condition that",
+            "formal",
+            "provided that funding continues"
+          ],
+          [
+            "on condition that",
+            "only if this is agreed",
+            "legalistic",
+            "on condition that funding continues"
+          ],
+          [
+            "in case",
+            "as a precaution because something might happen",
+            "neutral",
+            "in case funding is cut"
+          ]
         ]
       }
     },
@@ -49,9 +98,20 @@
         "So *in case* is followed by a present tense (never *will*), and **in case of** takes a noun: *In case of fire, use the stairs.* The two forms are not interchangeable: *in case of it rains* is wrong."
       ],
       "examples": [
-        { "right": "I'll write down the password in case I forget it.", "wrong": "I'll write down the password in case I will forget it.", "note": "No **will** after *in case*." },
-        { "right": "In case of emergency, call this number.", "note": "**in case of + noun**." },
-        { "right": "Take a map if you get lost.", "wrong": "Take a map in case you get lost, otherwise you will be lost.", "note": "The *if* version makes the map conditional; *in case* makes it a precaution. Both are possible, but don't mix the logic." }
+        {
+          "right": "I'll write down the password in case I forget it.",
+          "wrong": "I'll write down the password in case I will forget it.",
+          "note": "No **will** after *in case*."
+        },
+        {
+          "right": "In case of emergency, call this number.",
+          "note": "**in case of + noun**."
+        },
+        {
+          "right": "Take a map if you get lost.",
+          "wrong": "Take a map in case you get lost, otherwise you will be lost.",
+          "note": "The *if* version makes the map conditional; *in case* makes it a precaution. Both are possible, but don't mix the logic."
+        }
       ]
     },
     {
@@ -62,9 +122,19 @@
         "For the most formal register, use **notwithstanding + noun** (*Notwithstanding these objections, the plan proceeded*) or **for all + noun** (*For all its faults, the system works*)."
       ],
       "examples": [
-        { "right": "Even if tuition were free, enrolment would still depend on transport costs.", "note": "Hypothetical → **even if** + past subjunctive." },
-        { "right": "Even though tuition is free, enrolment remains low in remote districts.", "note": "Factual → **even though** + present." },
-        { "right": "The reform, albeit controversial, has reduced waiting times.", "wrong": "The reform, albeit it is controversial, has reduced waiting times.", "note": "**albeit** takes a phrase, not a clause." }
+        {
+          "right": "Even if tuition were free, enrolment would still depend on transport costs.",
+          "note": "Hypothetical → **even if** + past subjunctive."
+        },
+        {
+          "right": "Even though tuition is free, enrolment remains low in remote districts.",
+          "note": "Factual → **even though** + present."
+        },
+        {
+          "right": "The reform, albeit controversial, has reduced waiting times.",
+          "wrong": "The reform, albeit it is controversial, has reduced waiting times.",
+          "note": "**albeit** takes a phrase, not a clause."
+        }
       ]
     },
     {
@@ -75,9 +145,18 @@
         "Use **otherwise** or **or else** to state the consequence of failing the condition: *The funding must be renewed; **otherwise**, the service will close.* **Otherwise** is neutral; **or else** is conversational and best avoided in Writing."
       ],
       "examples": [
-        { "right": "Should the pilot succeed, the scheme will be extended nationwide.", "note": "Inverted conditional — no *if*." },
-        { "right": "Were it not for remittances, many rural households would fall below the poverty line.", "note": "**Were it not for + noun**." },
-        { "right": "Had it not been for the 2008 crisis, the reform might have passed.", "note": "**Had it not been for** + past reference." }
+        {
+          "right": "Should the pilot succeed, the scheme will be extended nationwide.",
+          "note": "Inverted conditional — no *if*."
+        },
+        {
+          "right": "Were it not for remittances, many rural households would fall below the poverty line.",
+          "note": "**Were it not for + noun**."
+        },
+        {
+          "right": "Had it not been for the 2008 crisis, the reform might have passed.",
+          "note": "**Had it not been for** + past reference."
+        }
       ]
     }
   ],
@@ -119,31 +198,51 @@
       "id": "ex1",
       "type": "mcq",
       "question": "___ the council acts soon, the shortage will worsen.",
-      "options": ["Unless", "If", "In case", "Provided"],
-      "answerIndex": 0,
+      "options": [
+        "If",
+        "In case",
+        "Provided",
+        "Unless"
+      ],
+      "answerIndex": 3,
       "explanation": "*Except if* → **Unless**; note the present tense *acts*."
     },
     {
       "id": "ex2",
       "type": "mcq",
       "question": "You can borrow the car ___ you drive carefully.",
-      "options": ["unless", "as long as", "in case", "even if"],
-      "answerIndex": 1,
+      "options": [
+        "even if",
+        "unless",
+        "in case",
+        "as long as"
+      ],
+      "answerIndex": 3,
       "explanation": "A condition the borrower must meet → **as long as**."
     },
     {
       "id": "ex3",
       "type": "mcq",
       "question": "Take an umbrella ___ it rains.",
-      "options": ["in case", "in case of", "unless", "provided"],
-      "answerIndex": 0,
+      "options": [
+        "unless",
+        "provided",
+        "in case",
+        "in case of"
+      ],
+      "answerIndex": 2,
       "explanation": "A precaution + clause → **in case**. *In case of* needs a noun."
     },
     {
       "id": "ex4",
       "type": "mcq",
       "question": "___ the evidence were clear, the ministry would still delay the ban.",
-      "options": ["Even though", "Even if", "Because", "Unless"],
+      "options": [
+        "Because",
+        "Even if",
+        "Even though",
+        "Unless"
+      ],
       "answerIndex": 1,
       "explanation": "Hypothetical (*were*) → **Even if**."
     },
@@ -151,7 +250,12 @@
       "id": "ex5",
       "type": "mcq",
       "question": "___ the pilot succeed, the scheme will be extended.",
-      "options": ["Should", "If", "Were", "Had"],
+      "options": [
+        "Should",
+        "Were",
+        "If",
+        "Had"
+      ],
       "answerIndex": 0,
       "explanation": "Inverted conditional: **Should + subject + verb**."
     },
@@ -159,7 +263,10 @@
       "id": "ex6",
       "type": "gap",
       "question": "The data may be reused ___ that the source is cited.",
-      "answers": ["provided", "providing"],
+      "answers": [
+        "provided",
+        "providing"
+      ],
       "hint": "formal condition",
       "explanation": "**provided/providing that** + clause."
     },
@@ -167,7 +274,9 @@
       "id": "ex7",
       "type": "gap",
       "question": "___ case the system fails, keep a paper copy.",
-      "answers": ["in"],
+      "answers": [
+        "in"
+      ],
       "hint": "precaution",
       "explanation": "**in case** + clause."
     },
@@ -175,7 +284,9 @@
       "id": "ex8",
       "type": "gap",
       "question": "The reform, ___ controversial, has reduced waiting times.",
-      "answers": ["albeit"],
+      "answers": [
+        "albeit"
+      ],
       "hint": "concession + adjective",
       "explanation": "**albeit** + adjective phrase."
     },
@@ -183,7 +294,9 @@
       "id": "ex9",
       "type": "gap",
       "question": "___ it not been for the grant, the project would never have started.",
-      "answers": ["had"],
+      "answers": [
+        "had"
+      ],
       "hint": "inverted third conditional",
       "explanation": "**Had it not been for** + noun."
     },
@@ -191,7 +304,9 @@
       "id": "ex10",
       "type": "gap",
       "question": "The funding must be renewed; ___ , the service will close.",
-      "answers": ["otherwise"],
+      "answers": [
+        "otherwise"
+      ],
       "hint": "consequence of failing the condition",
       "explanation": "**otherwise** states what happens if the condition fails."
     }

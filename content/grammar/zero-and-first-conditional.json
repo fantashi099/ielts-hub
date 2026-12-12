@@ -4,7 +4,9 @@
   "titleVi": "Câu điều kiện loại 0 và loại 1",
   "level": "B1",
   "topic": "conditionals",
-  "bookUnits": [38],
+  "bookUnits": [
+    38
+  ],
   "bandFocus": "7.0",
   "summary": "Nói về quy luật tất yếu và khả năng thực tế trong tương lai — nền tảng để lập luận nguyên nhân - kết quả trong Task 2.",
   "whyItMatters": "Task 2 yêu cầu bạn nêu hệ quả: *If governments subsidise childcare, more parents can return to work.* Câu điều kiện loại 1 là cấu trúc gọn nhất để làm việc đó, còn loại 0 diễn tả quy luật. Lỗi `if ... will` là lỗi phổ biến nhất và dễ tránh nhất trong cả hai loại.",
@@ -17,9 +19,19 @@
         "In academic writing, this is the structure of definitions and mechanisms: *If demand exceeds supply, prices rise.*"
       ],
       "examples": [
-        { "right": "If you heat ice, it melts.", "note": "Scientific fact — both clauses in the present simple." },
-        { "right": "When public transport is reliable, car use tends to fall.", "note": "General social pattern." },
-        { "right": "If a country invests in education, productivity usually improves.", "wrong": "If a country will invest in education, productivity usually improves.", "note": "Mệnh đề **if** không dùng **will**." }
+        {
+          "right": "If you heat ice, it melts.",
+          "note": "Scientific fact — both clauses in the present simple."
+        },
+        {
+          "right": "When public transport is reliable, car use tends to fall.",
+          "note": "General social pattern."
+        },
+        {
+          "right": "If a country invests in education, productivity usually improves.",
+          "wrong": "If a country will invest in education, productivity usually improves.",
+          "note": "Mệnh đề **if** không dùng **will**."
+        }
       ]
     },
     {
@@ -30,10 +42,23 @@
         "The **if** clause keeps the present simple even though the meaning is future. This is the single most tested rule in the whole conditional system."
       ],
       "examples": [
-        { "right": "If the city builds more cycle lanes, traffic congestion will fall.", "note": "Real future possibility + likely result." },
-        { "right": "If you finish the survey today, you can submit it tomorrow.", "note": "**can** in the result clause." },
-        { "right": "If tuition fees rise again, many students may defer their studies.", "note": "**may** softens the prediction." },
-        { "right": "If the government raises the tax, small businesses will struggle.", "wrong": "If the government will raise the tax, small businesses will struggle.", "note": "Sau **if** dùng present simple, không dùng **will**." }
+        {
+          "right": "If the city builds more cycle lanes, traffic congestion will fall.",
+          "note": "Real future possibility + likely result."
+        },
+        {
+          "right": "If you finish the survey today, you can submit it tomorrow.",
+          "note": "**can** in the result clause."
+        },
+        {
+          "right": "If tuition fees rise again, many students may defer their studies.",
+          "note": "**may** softens the prediction."
+        },
+        {
+          "right": "If the government raises the tax, small businesses will struggle.",
+          "wrong": "If the government will raise the tax, small businesses will struggle.",
+          "note": "Sau **if** dùng present simple, không dùng **will**."
+        }
       ]
     },
     {
@@ -44,12 +69,32 @@
         "**in case** is not a condition — it means *because something might happen*: *Take a copy in case the file is lost.*"
       ],
       "table": {
-        "headers": ["Linker", "Meaning", "Example"],
+        "headers": [
+          "Linker",
+          "Meaning",
+          "Example"
+        ],
         "rows": [
-          ["if", "condition", "If it rains, the event moves indoors."],
-          ["unless", "if not", "Unless it rains, the event stays outside."],
-          ["provided that / as long as", "only if this condition holds", "The plan works provided that funding continues."],
-          ["in case", "because something might happen", "Take a copy in case the file is lost."]
+          [
+            "if",
+            "condition",
+            "If it rains, the event moves indoors."
+          ],
+          [
+            "unless",
+            "if not",
+            "Unless it rains, the event stays outside."
+          ],
+          [
+            "provided that / as long as",
+            "only if this condition holds",
+            "The plan works provided that funding continues."
+          ],
+          [
+            "in case",
+            "because something might happen",
+            "Take a copy in case the file is lost."
+          ]
         ]
       }
     },
@@ -61,9 +106,19 @@
         "The zero conditional never takes **will** in either clause, because it describes what always happens, not a prediction."
       ],
       "examples": [
-        { "right": "If you have completed the form, hand it to the officer at the desk.", "note": "Present perfect in the **if** clause for completion." },
-        { "right": "Traffic will fall if the city builds more cycle lanes.", "note": "No comma when the **if** clause comes second." },
-        { "right": "Unless the council acts, air quality will worsen.", "wrong": "Unless the council doesn't act, air quality will worsen.", "note": "**Unless** đã mang nghĩa phủ định — không thêm **not**." }
+        {
+          "right": "If you have completed the form, hand it to the officer at the desk.",
+          "note": "Present perfect in the **if** clause for completion."
+        },
+        {
+          "right": "Traffic will fall if the city builds more cycle lanes.",
+          "note": "No comma when the **if** clause comes second."
+        },
+        {
+          "right": "Unless the council acts, air quality will worsen.",
+          "wrong": "Unless the council doesn't act, air quality will worsen.",
+          "note": "**Unless** đã mang nghĩa phủ định — không thêm **not**."
+        }
       ]
     },
     {
@@ -74,9 +129,18 @@
         "Do not overuse conditionals. Two or three well-placed ones per essay create logical structure; eight make the argument sound hypothetical and weak."
       ],
       "examples": [
-        { "right": "If governments subsidise childcare, more parents will be able to return to full-time work.", "note": "Policy consequence in a Task 2 body paragraph." },
-        { "right": "If wages stagnate while prices rise, households inevitably cut spending.", "note": "General principle supporting a claim." },
-        { "right": "Provided that the funding is ring-fenced, the programme should succeed.", "note": "A condition that must hold for the proposal to work." }
+        {
+          "right": "If governments subsidise childcare, more parents will be able to return to full-time work.",
+          "note": "Policy consequence in a Task 2 body paragraph."
+        },
+        {
+          "right": "If wages stagnate while prices rise, households inevitably cut spending.",
+          "note": "General principle supporting a claim."
+        },
+        {
+          "right": "Provided that the funding is ring-fenced, the programme should succeed.",
+          "note": "A condition that must hold for the proposal to work."
+        }
       ]
     }
   ],
@@ -118,8 +182,13 @@
       "id": "ex1",
       "type": "mcq",
       "question": "If the city ___ more cycle lanes, congestion will fall.",
-      "options": ["will build", "builds", "built", "is building"],
-      "answerIndex": 1,
+      "options": [
+        "will build",
+        "is building",
+        "builds",
+        "built"
+      ],
+      "answerIndex": 2,
       "explanation": "Mệnh đề **if** của câu điều kiện loại 1 dùng **present simple**."
     },
     {
@@ -127,9 +196,9 @@
       "type": "mcq",
       "question": "Which sentence states a general truth correctly?",
       "options": [
-        "When you heat ice, it will melt.",
-        "When you heat ice, it melts.",
         "When you will heat ice, it melts.",
+        "When you heat ice, it melts.",
+        "When you heat ice, it will melt.",
         "When you heat ice, it melted."
       ],
       "answerIndex": 1,
@@ -139,8 +208,13 @@
       "id": "ex3",
       "type": "mcq",
       "question": "___ the council acts, air quality will continue to worsen.",
-      "options": ["Unless", "If", "Provided that", "In case"],
-      "answerIndex": 0,
+      "options": [
+        "If",
+        "Provided that",
+        "Unless",
+        "In case"
+      ],
+      "answerIndex": 2,
       "explanation": "**Unless** = nếu không; nghĩa câu cần 'trừ khi hội đồng hành động'."
     },
     {
@@ -148,12 +222,12 @@
       "type": "mcq",
       "question": "Which sentence uses 'unless' correctly?",
       "options": [
-        "Unless you don't study, you will fail.",
         "Unless you study, you will fail.",
         "If you don't study, you will not fail.",
+        "Unless you don't study, you will fail.",
         "Unless you study, you won't fail."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "**Unless** đã mang nghĩa phủ định nên không thêm **not**; nghĩa đúng là 'nếu bạn không học, bạn sẽ trượt'."
     },
     {
@@ -162,18 +236,20 @@
       "question": "Which sentence uses the correct conditional for a real future possibility?",
       "options": [
         "If governments will subsidise childcare, more parents return to work.",
-        "If governments subsidise childcare, more parents will return to work.",
         "If governments subsidised childcare, more parents will return to work.",
-        "If governments subsidise childcare, more parents would return to work."
+        "If governments subsidise childcare, more parents would return to work.",
+        "If governments subsidise childcare, more parents will return to work."
       ],
-      "answerIndex": 1,
+      "answerIndex": 3,
       "explanation": "Loại 1: **if + present simple, will + V**."
     },
     {
       "id": "ex6",
       "type": "gap",
       "question": "If tuition fees ___ (rise) again, many students may defer their studies.",
-      "answers": ["rise"],
+      "answers": [
+        "rise"
+      ],
       "hint": "if + present simple",
       "explanation": "Mệnh đề **if** dùng present simple dù nghĩa tương lai."
     },
@@ -181,7 +257,9 @@
       "id": "ex7",
       "type": "gap",
       "question": "Unless the government ___ (invest) in rural clinics, healthcare access will remain unequal.",
-      "answers": ["invests"],
+      "answers": [
+        "invests"
+      ],
       "hint": "unless + present simple",
       "explanation": "**Unless** + present simple, chủ ngữ số ít nên thêm **-s**."
     },
@@ -189,7 +267,9 @@
       "id": "ex8",
       "type": "gap",
       "question": "Take a copy of the form ___ the original is lost.",
-      "answers": ["in case"],
+      "answers": [
+        "in case"
+      ],
       "hint": "liên từ chỉ 'phòng khi'",
       "explanation": "**In case** diễn tả 'phòng khi điều gì xảy ra', khác với điều kiện thuần tuý."
     },
@@ -197,7 +277,10 @@
       "id": "ex9",
       "type": "gap",
       "question": "If you ___ (finish) the survey today, you can submit it tomorrow.",
-      "answers": ["finish", "have finished"],
+      "answers": [
+        "finish",
+        "have finished"
+      ],
       "hint": "if + present (perfect)",
       "explanation": "Có thể dùng present simple hoặc present perfect trong mệnh đề **if**; kết quả dùng **can**."
     },
@@ -205,7 +288,10 @@
       "id": "ex10",
       "type": "gap",
       "question": "The scheme will work ___ funding continues.",
-      "answers": ["provided that", "provided"],
+      "answers": [
+        "provided that",
+        "provided"
+      ],
       "hint": "liên từ chỉ 'với điều kiện là'",
       "explanation": "**Provided that** nêu điều kiện bắt buộc để kết quả xảy ra."
     }

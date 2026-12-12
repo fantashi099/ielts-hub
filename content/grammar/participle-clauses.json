@@ -4,7 +4,10 @@
   "titleVi": "Mệnh đề phân từ",
   "level": "C1",
   "topic": "clauses",
-  "bookUnits": [68, 97],
+  "bookUnits": [
+    68,
+    97
+  ],
   "bandFocus": "8.0",
   "summary": "Dùng -ing, -ed và having + V3 để nối hai ý trong một câu — mạch văn học thuật, ít liên từ.",
   "whyItMatters": "Band 7 dùng `because`, `when`, `and` để nối câu. Band 8 dùng mệnh đề phân từ để hai hành động nằm gọn trong một câu mà vẫn rõ quan hệ thời gian, nguyên nhân và kết quả: *Having reviewed the evidence, the committee rejected the proposal.* Đây là cấu trúc giúp Coherence and Cohesion tăng mà không cần thêm từ nối — nhưng chủ ngữ lệch là câu sai ngay.",
@@ -17,9 +20,18 @@
         "Do not confuse it with a reduced relative clause. A reduced relative clause describes a **noun** (*the students living on campus*); a participle clause describes the **main verb's subject and action** (*Living on campus, students save money on transport*)."
       ],
       "examples": [
-        { "right": "Faced with rising costs, many families have cut back on heating.", "note": "Front position → reason; *many families* is the hidden subject of *faced*." },
-        { "right": "The government raised fuel taxes, triggering widespread protests.", "note": "End position → result." },
-        { "right": "While studying in Melbourne, she worked two part-time jobs.", "note": "**while + -ing** makes the simultaneity explicit." }
+        {
+          "right": "Faced with rising costs, many families have cut back on heating.",
+          "note": "Front position → reason; *many families* is the hidden subject of *faced*."
+        },
+        {
+          "right": "The government raised fuel taxes, triggering widespread protests.",
+          "note": "End position → result."
+        },
+        {
+          "right": "While studying in Melbourne, she worked two part-time jobs.",
+          "note": "**while + -ing** makes the simultaneity explicit."
+        }
       ]
     },
     {
@@ -30,9 +42,19 @@
         "For an action completed **before** the main verb, use the perfect participle **having + past participle**: *Having consulted local residents, the council revised the plan.*"
       ],
       "examples": [
-        { "right": "Recognising that the data were incomplete, the authors added a caveat.", "wrong": "Recognising that the data were incomplete, a caveat was added by the authors.", "note": "The hidden subject must be the main subject — *a caveat* cannot recognise anything." },
-        { "right": "Having lived in the city for a decade, he knew which routes flooded.", "note": "**Having + V3** = the living happened first." },
-        { "right": "The company expanded rapidly, creating hundreds of jobs.", "note": "End position; the -ing clause states the result." }
+        {
+          "right": "Recognising that the data were incomplete, the authors added a caveat.",
+          "wrong": "Recognising that the data were incomplete, a caveat was added by the authors.",
+          "note": "The hidden subject must be the main subject — *a caveat* cannot recognise anything."
+        },
+        {
+          "right": "Having lived in the city for a decade, he knew which routes flooded.",
+          "note": "**Having + V3** = the living happened first."
+        },
+        {
+          "right": "The company expanded rapidly, creating hundreds of jobs.",
+          "note": "End position; the -ing clause states the result."
+        }
       ]
     },
     {
@@ -43,9 +65,19 @@
         "For a passive action completed earlier, use **having been + past participle**: *Having been rejected twice, the proposal was finally approved.* It is formal but precise, and examiners recognise it as C1 range."
       ],
       "examples": [
-        { "right": "Injured during the match, the striker missed the rest of the season.", "wrong": "Injuring during the match, the striker missed the rest of the season.", "note": "The striker was injured — passive, so V3." },
-        { "right": "Having been warned about the delays, most passengers rebooked in advance.", "note": "Passive action completed before the main verb." },
-        { "right": "Compared with nuclear power, solar generation creates far fewer long-term hazards.", "note": "A fixed participle frame for comparison — very common in Task 2." }
+        {
+          "right": "Injured during the match, the striker missed the rest of the season.",
+          "wrong": "Injuring during the match, the striker missed the rest of the season.",
+          "note": "The striker was injured — passive, so V3."
+        },
+        {
+          "right": "Having been warned about the delays, most passengers rebooked in advance.",
+          "note": "Passive action completed before the main verb."
+        },
+        {
+          "right": "Compared with nuclear power, solar generation creates far fewer long-term hazards.",
+          "note": "A fixed participle frame for comparison — very common in Task 2."
+        }
       ]
     },
     {
@@ -56,9 +88,21 @@
         "Watch the passive trap too. *Being expensive, few people bought the product* dangles because *few people* were not expensive; write *Because the product was expensive, few people bought it.*"
       ],
       "examples": [
-        { "right": "Walking through the old quarter, I noticed how quickly the shops had changed.", "wrong": "Walking through the old quarter, the shops had changed quickly.", "note": "The shops were not walking." },
-        { "right": "When the results were published, they surprised even the researchers.", "wrong": "Being published, the results surprised even the researchers.", "note": "*Being published* suggests the results published something — recast the clause." },
-        { "right": "Having been told the deadline, the team worked through the weekend.", "wrong": "Having been told the deadline, the weekend was spent working.", "note": "The weekend did not hear the deadline." }
+        {
+          "right": "Walking through the old quarter, I noticed how quickly the shops had changed.",
+          "wrong": "Walking through the old quarter, the shops had changed quickly.",
+          "note": "The shops were not walking."
+        },
+        {
+          "right": "When the results were published, they surprised even the researchers.",
+          "wrong": "Being published, the results surprised even the researchers.",
+          "note": "*Being published* suggests the results published something — recast the clause."
+        },
+        {
+          "right": "Having been told the deadline, the team worked through the weekend.",
+          "wrong": "Having been told the deadline, the weekend was spent working.",
+          "note": "The weekend did not hear the deadline."
+        }
       ]
     },
     {
@@ -69,9 +113,19 @@
         "Keep the density controlled. Two participle clauses in a three-sentence paragraph is plenty; four makes the prose breathless and the logic harder to follow."
       ],
       "examples": [
-        { "right": "Encouraged by lower accident rates, commuters are more willing to cycle.", "note": "Passive participle; the subject *commuters* is the receiver." },
-        { "right": "Having compared the two cohorts, the researchers adjusted for income.", "note": "Perfect participle marks the sequence clearly." },
-        { "right": "Faced with a shortage of teachers, rural schools have increased class sizes.", "wrong": "Facing with a shortage of teachers, rural schools have increased class sizes.", "note": "The fixed form is **faced with**, not *facing with*." }
+        {
+          "right": "Encouraged by lower accident rates, commuters are more willing to cycle.",
+          "note": "Passive participle; the subject *commuters* is the receiver."
+        },
+        {
+          "right": "Having compared the two cohorts, the researchers adjusted for income.",
+          "note": "Perfect participle marks the sequence clearly."
+        },
+        {
+          "right": "Faced with a shortage of teachers, rural schools have increased class sizes.",
+          "wrong": "Facing with a shortage of teachers, rural schools have increased class sizes.",
+          "note": "The fixed form is **faced with**, not *facing with*."
+        }
       ]
     }
   ],
@@ -113,16 +167,26 @@
       "id": "ex1",
       "type": "mcq",
       "question": "___ the evidence carefully, the committee rejected the proposal.",
-      "options": ["Having reviewed", "Reviewing it", "Reviewed", "Having reviewing"],
-      "answerIndex": 0,
+      "options": [
+        "Reviewing it",
+        "Reviewed",
+        "Having reviewed",
+        "Having reviewing"
+      ],
+      "answerIndex": 2,
       "explanation": "The review happened before the rejection → perfect participle **Having reviewed**."
     },
     {
       "id": "ex2",
       "type": "mcq",
       "question": "___ in 1890, the bridge is now structurally unsafe.",
-      "options": ["Building", "Built", "Having built", "To build"],
-      "answerIndex": 1,
+      "options": [
+        "Having built",
+        "To build",
+        "Building",
+        "Built"
+      ],
+      "answerIndex": 3,
       "explanation": "The bridge was built — passive → past participle **Built**."
     },
     {
@@ -130,19 +194,24 @@
       "type": "mcq",
       "question": "Which sentence has a dangling participle?",
       "options": [
-        "Having finished the survey, the team analysed the results.",
-        "Driving to work, she listens to podcasts.",
         "Walking through the market, the smells reminded me of my childhood.",
-        "Faced with budget cuts, the school reduced its staff."
+        "Faced with budget cuts, the school reduced its staff.",
+        "Having finished the survey, the team analysed the results.",
+        "Driving to work, she listens to podcasts."
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "explanation": "*Walking* would have to describe *the smells*, which cannot walk. Rewrite: *Walking through the market, I was reminded of my childhood.*"
     },
     {
       "id": "ex4",
       "type": "mcq",
       "question": "The factory closed in 2015, ___ about 400 jobs.",
-      "options": ["losing", "lost", "having lost", "to lose"],
+      "options": [
+        "losing",
+        "to lose",
+        "having lost",
+        "lost"
+      ],
       "answerIndex": 0,
       "explanation": "The -ing clause at the end expresses the **result**: it lost jobs as a consequence."
     },
@@ -151,19 +220,21 @@
       "type": "mcq",
       "question": "Choose the correct passive perfect participle.",
       "options": [
+        "Rejecting twice, the proposal was finally approved.",
         "Having been rejected twice, the proposal was finally approved.",
-        "Having rejected twice, the proposal was finally approved.",
         "Being rejected twice, the proposal was finally approved.",
-        "Rejecting twice, the proposal was finally approved."
+        "Having rejected twice, the proposal was finally approved."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "**Having been + V3** marks a passive action completed before the main verb."
     },
     {
       "id": "ex6",
       "type": "gap",
       "question": "___ (face) with rising costs, many families have cut back on heating.",
-      "answers": ["faced"],
+      "answers": [
+        "faced"
+      ],
       "hint": "be faced with",
       "explanation": "The fixed expression is **be faced with**, so the participle is *faced*."
     },
@@ -171,7 +242,9 @@
       "id": "ex7",
       "type": "gap",
       "question": "___ (live) in the city for a decade, he knew which routes flooded.",
-      "answers": ["having lived"],
+      "answers": [
+        "having lived"
+      ],
       "hint": "the living happened first",
       "explanation": "An earlier action → perfect participle **having lived**."
     },
@@ -179,7 +252,9 @@
       "id": "ex8",
       "type": "gap",
       "question": "___ (write) in plain language, the guidance reached a far wider audience.",
-      "answers": ["written"],
+      "answers": [
+        "written"
+      ],
       "hint": "passive",
       "explanation": "The guidance was written — passive → **written**."
     },
@@ -187,7 +262,9 @@
       "id": "ex9",
       "type": "gap",
       "question": "The company expanded rapidly, ___ (create) hundreds of jobs.",
-      "answers": ["creating"],
+      "answers": [
+        "creating"
+      ],
       "hint": "result at the end of the sentence",
       "explanation": "The -ing clause at the end states the result → **creating**."
     },
@@ -195,7 +272,9 @@
       "id": "ex10",
       "type": "gap",
       "question": "___ (compare) with nuclear power, solar generation creates fewer long-term hazards.",
-      "answers": ["compared"],
+      "answers": [
+        "compared"
+      ],
       "hint": "compared with",
       "explanation": "The fixed frame is **compared with**; the subject is the thing being compared."
     }

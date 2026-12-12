@@ -4,7 +4,9 @@
   "titleVi": "Tương lai hoàn thành và tương lai tiếp diễn",
   "level": "C1",
   "topic": "tenses",
-  "bookUnits": [24],
+  "bookUnits": [
+    24
+  ],
   "bandFocus": "8.0",
   "summary": "Diễn đạt việc sẽ hoàn tất trước một mốc tương lai và việc đang diễn ra tại mốc đó — cấu trúc ghi điểm ở band 8.",
   "whyItMatters": "Hai thì này cho phép bạn nói chính xác *trước* và *tại* một thời điểm tương lai, điều mà `will` không làm được. Trong Task 2 về chính sách dài hạn hay Task 1 có năm dự báo, chúng tạo ra sắc thái thời gian mà giám khảo coi là dấu hiệu của band 8.0.",
@@ -17,9 +19,18 @@
         "It also softens a request or an assumption: *You'll be needing a visa for that trip* sounds more considerate than *You will need a visa*."
       ],
       "examples": [
-        { "right": "At this time next year, I will be working in a research institute.", "note": "Activity in progress at a future moment." },
-        { "right": "Don't call me at eight — I'll be presenting at the conference.", "note": "Future arrangement in progress." },
-        { "right": "By 2035, most households will be using smart meters.", "note": "Expected future state of affairs." }
+        {
+          "right": "At this time next year, I will be working in a research institute.",
+          "note": "Activity in progress at a future moment."
+        },
+        {
+          "right": "Don't call me at eight — I'll be presenting at the conference.",
+          "note": "Future arrangement in progress."
+        },
+        {
+          "right": "By 2035, most households will be using smart meters.",
+          "note": "Expected future state of affairs."
+        }
       ]
     },
     {
@@ -30,9 +41,19 @@
         "The difference from the future continuous is completion. *At 8 p.m. I will be writing the report* (still in progress) versus *By 8 p.m. I will have written the report* (finished before then)."
       ],
       "examples": [
-        { "right": "By 2030, the city will have built three new metro lines.", "note": "Completed before a future deadline." },
-        { "right": "By the time you arrive, I will have finished the presentation.", "note": "**by the time** + present simple in the time clause." },
-        { "right": "The committee will have reviewed all applications by Friday.", "wrong": "The committee will review all applications by Friday.", "note": "**by Friday** + a completion focus needs the perfect form." }
+        {
+          "right": "By 2030, the city will have built three new metro lines.",
+          "note": "Completed before a future deadline."
+        },
+        {
+          "right": "By the time you arrive, I will have finished the presentation.",
+          "note": "**by the time** + present simple in the time clause."
+        },
+        {
+          "right": "The committee will have reviewed all applications by Friday.",
+          "wrong": "The committee will review all applications by Friday.",
+          "note": "**by Friday** + a completion focus needs the perfect form."
+        }
       ]
     },
     {
@@ -43,9 +64,18 @@
         "Use it when the duration is the point. If you only need to say the action is finished, the future perfect is enough."
       ],
       "examples": [
-        { "right": "By next June, I will have been studying English for ten years.", "note": "Duration measured up to a future point." },
-        { "right": "By 2040, the plant will have been operating for half a century.", "note": "Long duration before a future date." },
-        { "right": "When the project ends, the team will have been working together for eight years.", "note": "Duration at the end of a future period." }
+        {
+          "right": "By next June, I will have been studying English for ten years.",
+          "note": "Duration measured up to a future point."
+        },
+        {
+          "right": "By 2040, the plant will have been operating for half a century.",
+          "note": "Long duration before a future date."
+        },
+        {
+          "right": "When the project ends, the team will have been working together for eight years.",
+          "note": "Duration at the end of a future period."
+        }
       ]
     },
     {
@@ -56,12 +86,32 @@
         "This mirrors the rule for the first conditional and is tested constantly in advanced exams."
       ],
       "table": {
-        "headers": ["Form", "Focus", "Example"],
+        "headers": [
+          "Form",
+          "Focus",
+          "Example"
+        ],
         "rows": [
-          ["will be + V-ing", "in progress at a future moment", "At 9 a.m. I'll be teaching."],
-          ["will have + V3", "completed before a future point", "By 9 a.m. I'll have taught two classes."],
-          ["will have been + V-ing", "duration up to a future point", "By 9 a.m. I'll have been teaching for two hours."],
-          ["present simple in time clause", "the future reference point", "By the time you arrive, ..."]
+          [
+            "will be + V-ing",
+            "in progress at a future moment",
+            "At 9 a.m. I'll be teaching."
+          ],
+          [
+            "will have + V3",
+            "completed before a future point",
+            "By 9 a.m. I'll have taught two classes."
+          ],
+          [
+            "will have been + V-ing",
+            "duration up to a future point",
+            "By 9 a.m. I'll have been teaching for two hours."
+          ],
+          [
+            "present simple in time clause",
+            "the future reference point",
+            "By the time you arrive, ..."
+          ]
         ]
       }
     },
@@ -73,9 +123,19 @@
         "Keep the register formal: contract to *will* rather than *'ll*, and avoid combining these forms with vague adverbs like *soon*."
       ],
       "examples": [
-        { "right": "By 2050, the figure will have doubled to around 40%.", "note": "Completion by a projected year in Task 1." },
-        { "right": "By 2050, most of the workforce will be working remotely at least two days a week.", "note": "Ongoing state in a Task 2 projection." },
-        { "right": "By the time the policy is reviewed, the government will have spent over 5 billion dollars.", "wrong": "By the time the policy will be reviewed, the government will have spent over 5 billion dollars.", "note": "Mệnh đề **by the time** không dùng **will**." }
+        {
+          "right": "By 2050, the figure will have doubled to around 40%.",
+          "note": "Completion by a projected year in Task 1."
+        },
+        {
+          "right": "By 2050, most of the workforce will be working remotely at least two days a week.",
+          "note": "Ongoing state in a Task 2 projection."
+        },
+        {
+          "right": "By the time the policy is reviewed, the government will have spent over 5 billion dollars.",
+          "wrong": "By the time the policy will be reviewed, the government will have spent over 5 billion dollars.",
+          "note": "Mệnh đề **by the time** không dùng **will**."
+        }
       ]
     }
   ],
@@ -117,16 +177,26 @@
       "id": "ex1",
       "type": "mcq",
       "question": "By 2030, the government ___ the new rail network.",
-      "options": ["will complete", "will have completed", "will be completing", "completes"],
-      "answerIndex": 1,
+      "options": [
+        "will be completing",
+        "completes",
+        "will complete",
+        "will have completed"
+      ],
+      "answerIndex": 3,
       "explanation": "**By 2030** + hoàn tất trước mốc đó → **future perfect**."
     },
     {
       "id": "ex2",
       "type": "mcq",
       "question": "Don't phone at seven — I ___ dinner then.",
-      "options": ["will have", "will be having", "will have had", "have"],
-      "answerIndex": 1,
+      "options": [
+        "will have",
+        "will have had",
+        "have",
+        "will be having"
+      ],
+      "answerIndex": 3,
       "explanation": "Hành động đang diễn ra tại thời điểm tương lai → **future continuous**."
     },
     {
@@ -146,8 +216,13 @@
       "id": "ex4",
       "type": "mcq",
       "question": "By next June, she ___ English for ten years.",
-      "options": ["will study", "will have been studying", "will be studying", "studies"],
-      "answerIndex": 1,
+      "options": [
+        "will have been studying",
+        "will be studying",
+        "studies",
+        "will study"
+      ],
+      "answerIndex": 0,
       "explanation": "Thời lượng kéo dài tính đến một mốc tương lai → **future perfect continuous**."
     },
     {
@@ -156,18 +231,20 @@
       "question": "Which sentence describes a completed result by a future date?",
       "options": [
         "At 8 p.m. I will be writing the report.",
+        "By 8 p.m. I write the report.",
         "By 8 p.m. I will have written the report.",
-        "At 8 p.m. I will write the report.",
-        "By 8 p.m. I write the report."
+        "At 8 p.m. I will write the report."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "**By 8 p.m. + will have written** = hoàn tất trước mốc 8 giờ."
     },
     {
       "id": "ex6",
       "type": "gap",
       "question": "By 2050, the figure ___ (double) to around 40%.",
-      "answers": ["will have doubled"],
+      "answers": [
+        "will have doubled"
+      ],
       "hint": "By 2050",
       "explanation": "**By + năm tương lai** + kết quả hoàn tất → future perfect."
     },
@@ -175,7 +252,9 @@
       "id": "ex7",
       "type": "gap",
       "question": "At this time tomorrow, the delegates ___ (listen) to the opening speech.",
-      "answers": ["will be listening"],
+      "answers": [
+        "will be listening"
+      ],
       "hint": "At this time tomorrow",
       "explanation": "Hành động đang diễn ra tại thời điểm tương lai cụ thể → future continuous."
     },
@@ -183,7 +262,9 @@
       "id": "ex8",
       "type": "gap",
       "question": "By the time the project ends, the team ___ (work) together for eight years.",
-      "answers": ["will have been working"],
+      "answers": [
+        "will have been working"
+      ],
       "hint": "By the time ... for eight years",
       "explanation": "Thời lượng kéo dài đến mốc tương lai → future perfect continuous."
     },
@@ -191,7 +272,9 @@
       "id": "ex9",
       "type": "gap",
       "question": "The city ___ (invest) over 5 billion dollars in flood defences by 2040.",
-      "answers": ["will have invested"],
+      "answers": [
+        "will have invested"
+      ],
       "hint": "by 2040",
       "explanation": "Hoàn tất trước mốc **by 2040** → future perfect."
     },
@@ -199,7 +282,9 @@
       "id": "ex10",
       "type": "gap",
       "question": "When the new terminal opens, passenger numbers ___ (rise) for a decade.",
-      "answers": ["will have been rising"],
+      "answers": [
+        "will have been rising"
+      ],
       "hint": "for a decade + when",
       "explanation": "Quá trình kéo dài tính đến mốc tương lai **opens** → future perfect continuous."
     }

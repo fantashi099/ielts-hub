@@ -4,7 +4,12 @@
   "titleVi": "Các cách diễn đạt tương lai",
   "level": "B1",
   "topic": "tenses",
-  "bookUnits": [19, 20, 21, 23],
+  "bookUnits": [
+    19,
+    20,
+    21,
+    23
+  ],
   "bandFocus": "7.0",
   "summary": "Chọn đúng cách nói về tương lai: quyết định tức thời, dự định trước, sắp xếp cố định và lịch trình.",
   "whyItMatters": "Tiếng Anh không có một 'thì tương lai' duy nhất, mà có bốn cách diễn đạt phổ biến. Trong Task 2 bạn dự đoán hệ quả (*will*), trong Speaking bạn nói về kế hoạch (*going to*) và lịch hẹn (*present continuous*). Dùng sai dạng khiến người nghe hiểu sai mức độ chắc chắn của kế hoạch.",
@@ -17,9 +22,18 @@
         "**Will** also carries promises, refusals and formal statements: *The government will invest a further 2 billion dollars.*"
       ],
       "examples": [
-        { "right": "I'll send you the report this afternoon.", "note": "Decision made now, in response to a request." },
-        { "right": "Higher fees will probably deter poorer applicants.", "note": "Prediction based on opinion — softened by **probably**." },
-        { "right": "I won't accept the offer unless the salary improves.", "note": "**will** for a refusal or condition." }
+        {
+          "right": "I'll send you the report this afternoon.",
+          "note": "Decision made now, in response to a request."
+        },
+        {
+          "right": "Higher fees will probably deter poorer applicants.",
+          "note": "Prediction based on opinion — softened by **probably**."
+        },
+        {
+          "right": "I won't accept the offer unless the salary improves.",
+          "note": "**will** for a refusal or condition."
+        }
       ]
     },
     {
@@ -30,9 +44,18 @@
         "The distinction between *will* and *going to* is often a matter of intention rather than grammar, but examiners notice the difference in Speaking Part 1 when you talk about plans."
       ],
       "examples": [
-        { "right": "I'm going to apply for a master's degree next year.", "note": "Plan decided before speaking." },
-        { "right": "Look at the traffic — we're going to be late.", "note": "Prediction based on visible evidence." },
-        { "right": "The council is going to ban cars from the old quarter.", "note": "An announced intention, treated as settled." }
+        {
+          "right": "I'm going to apply for a master's degree next year.",
+          "note": "Plan decided before speaking."
+        },
+        {
+          "right": "Look at the traffic — we're going to be late.",
+          "note": "Prediction based on visible evidence."
+        },
+        {
+          "right": "The council is going to ban cars from the old quarter.",
+          "note": "An announced intention, treated as settled."
+        }
       ]
     },
     {
@@ -43,12 +66,32 @@
         "This is the highest-frequency source of error in Speaking Part 1, where candidates often answer *I will meet my friend tomorrow* when they mean an arrangement that already exists."
       ],
       "table": {
-        "headers": ["Form", "Meaning", "Example"],
+        "headers": [
+          "Form",
+          "Meaning",
+          "Example"
+        ],
         "rows": [
-          ["will + V", "decision now / offer / opinion", "I'll take the earlier train."],
-          ["going to + V", "plan made earlier / evidence", "I'm going to take the earlier train."],
-          ["present continuous", "fixed arrangement", "I'm taking the earlier train tomorrow."],
-          ["present simple", "timetable / schedule", "The earlier train leaves at 6.40."]
+          [
+            "will + V",
+            "decision now / offer / opinion",
+            "I'll take the earlier train."
+          ],
+          [
+            "going to + V",
+            "plan made earlier / evidence",
+            "I'm going to take the earlier train."
+          ],
+          [
+            "present continuous",
+            "fixed arrangement",
+            "I'm taking the earlier train tomorrow."
+          ],
+          [
+            "present simple",
+            "timetable / schedule",
+            "The earlier train leaves at 6.40."
+          ]
         ]
       }
     },
@@ -60,9 +103,19 @@
         "In formal writing, **will** is the safer default for projections; **going to** can sound conversational."
       ],
       "examples": [
-        { "right": "I've decided — I'm going to take the job.", "note": "Plan made before speaking." },
-        { "right": "That's a good idea. I'll take the job.", "note": "Decision made at the moment of speaking." },
-        { "right": "The report predicts that demand will double by 2035.", "wrong": "The report predicts that demand is going to double by 2035.", "note": "Dự báo học thuật dùng **will** trang trọng hơn." }
+        {
+          "right": "I've decided — I'm going to take the job.",
+          "note": "Plan made before speaking."
+        },
+        {
+          "right": "That's a good idea. I'll take the job.",
+          "note": "Decision made at the moment of speaking."
+        },
+        {
+          "right": "The report predicts that demand will double by 2035.",
+          "wrong": "The report predicts that demand is going to double by 2035.",
+          "note": "Dự báo học thuật dùng **will** trang trọng hơn."
+        }
       ]
     },
     {
@@ -73,9 +126,18 @@
         "In Speaking Part 3, mix the forms naturally: a plan in **going to**, a prediction in **will**, an arrangement in the present continuous."
       ],
       "examples": [
-        { "right": "The population is projected to reach 9.7 billion by 2050.", "note": "Academic projection with **be projected to**." },
-        { "right": "Automation is likely to displace millions of routine jobs.", "note": "Hedged prediction for Task 2." },
-        { "right": "I'm flying to Singapore next month, and I think the conference will be useful.", "note": "Arrangement + prediction in one natural sentence." }
+        {
+          "right": "The population is projected to reach 9.7 billion by 2050.",
+          "note": "Academic projection with **be projected to**."
+        },
+        {
+          "right": "Automation is likely to displace millions of routine jobs.",
+          "note": "Hedged prediction for Task 2."
+        },
+        {
+          "right": "I'm flying to Singapore next month, and I think the conference will be useful.",
+          "note": "Arrangement + prediction in one natural sentence."
+        }
       ]
     }
   ],
@@ -117,8 +179,13 @@
       "id": "ex1",
       "type": "mcq",
       "question": "Look at those dark clouds. It ___.",
-      "options": ["will rain", "is going to rain", "rains", "is raining"],
-      "answerIndex": 1,
+      "options": [
+        "will rain",
+        "rains",
+        "is raining",
+        "is going to rain"
+      ],
+      "answerIndex": 3,
       "explanation": "Bằng chứng trước mắt → **be going to**."
     },
     {
@@ -138,8 +205,13 @@
       "id": "ex3",
       "type": "mcq",
       "question": "The timetable says the exam ___ at 9 a.m.",
-      "options": ["will start", "starts", "is starting", "is going to start"],
-      "answerIndex": 1,
+      "options": [
+        "is starting",
+        "is going to start",
+        "starts",
+        "will start"
+      ],
+      "answerIndex": 2,
       "explanation": "Lịch trình chính thức dùng **present simple**."
     },
     {
@@ -147,10 +219,10 @@
       "type": "mcq",
       "question": "A colleague is struggling with a heavy box. You say:",
       "options": [
-        "I'm going to help you with that.",
-        "I'll help you with that.",
         "I help you with that.",
-        "I'm helping you with that."
+        "I'll help you with that.",
+        "I'm helping you with that.",
+        "I'm going to help you with that."
       ],
       "answerIndex": 1,
       "explanation": "Lời đề nghị ứng khẩu tại thời điểm nói → **will**."
@@ -160,19 +232,21 @@
       "type": "mcq",
       "question": "Which sentence reports an academic projection in the right register?",
       "options": [
-        "The population will be 9.7 billion by 2050.",
         "The population is projected to reach 9.7 billion by 2050.",
-        "The population is going to be 9.7 billion by 2050.",
-        "The population reaches 9.7 billion by 2050."
+        "The population will be 9.7 billion by 2050.",
+        "The population reaches 9.7 billion by 2050.",
+        "The population is going to be 9.7 billion by 2050."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "**be projected to** là cấu trúc chuẩn trong báo cáo học thuật."
     },
     {
       "id": "ex6",
       "type": "gap",
       "question": "We ___ (fly) to Singapore next Thursday — the tickets are already booked.",
-      "answers": ["are flying"],
+      "answers": [
+        "are flying"
+      ],
       "hint": "sắp xếp đã cố định",
       "explanation": "Sắp xếp cố định có thời gian cụ thể → present continuous."
     },
@@ -180,7 +254,9 @@
       "id": "ex7",
       "type": "gap",
       "question": "I've decided — I ___ (study) in Australia next year.",
-      "answers": ["am going to study"],
+      "answers": [
+        "am going to study"
+      ],
       "hint": "I've decided",
       "explanation": "Quyết định có từ trước → **be going to**."
     },
@@ -188,7 +264,9 @@
       "id": "ex8",
       "type": "gap",
       "question": "Don't worry about the invoice — I ___ (send) it this afternoon.",
-      "answers": ["will send"],
+      "answers": [
+        "will send"
+      ],
       "hint": "ứng khẩu, trấn an",
       "explanation": "Quyết định tại thời điểm nói, dạng lời hứa → **will**."
     },
@@ -196,7 +274,9 @@
       "id": "ex9",
       "type": "gap",
       "question": "As soon as the results ___ (come) out, I will let you know.",
-      "answers": ["come"],
+      "answers": [
+        "come"
+      ],
       "hint": "as soon as + mệnh đề thời gian",
       "explanation": "Sau **as soon as** dùng present simple, không dùng **will**."
     },
@@ -204,7 +284,9 @@
       "id": "ex10",
       "type": "gap",
       "question": "The report ___ (predict) that demand will double by 2035.",
-      "answers": ["predicts"],
+      "answers": [
+        "predicts"
+      ],
       "hint": "the report + nội dung dự báo",
       "explanation": "Động từ tường thuật ở hiện tại đơn; mệnh đề sau giữ **will** cho dự báo."
     }

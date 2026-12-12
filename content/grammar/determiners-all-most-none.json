@@ -4,7 +4,13 @@
   "titleVi": "Lượng từ: all, most, none, both, either",
   "level": "B2",
   "topic": "pronouns-determiners",
-  "bookUnits": [86, 88, 89, 90, 91],
+  "bookUnits": [
+    86,
+    88,
+    89,
+    90,
+    91
+  ],
   "bandFocus": "7.5",
   "summary": "Quy tắc of sau all/most/none, cách chia động từ với none, both/neither/either và every/each.",
   "whyItMatters": "Đây là nhóm từ bạn dùng để khái quát hoá trong Task 2: *most people*, *the majority of households*, *few governments*. Sai cấu trúc *most of people* hay *every students* là lỗi ngữ pháp cơ bản, còn dùng *all* tuyệt đối thay vì *most* lại là lỗi lập luận — cả hai đều bị trừ điểm, ở hai tiêu chí khác nhau.",
@@ -17,13 +23,31 @@
         "Object pronouns always need *of*: *all of them*, *most of us*, *none of it*. *All them* and *most us* do not exist."
       ],
       "table": {
-        "headers": ["Correct", "Incorrect"],
+        "headers": [
+          "Correct",
+          "Incorrect"
+        ],
         "rows": [
-          ["Most people prefer to work from home.", "Most of people prefer to work from home."],
-          ["Most of the people in the survey...", "Most the people in the survey..."],
-          ["All students must register.", "All of students must register."],
-          ["All of them agreed.", "All them agreed."],
-          ["None of the evidence supports this.", "None the evidence supports this."]
+          [
+            "Most people prefer to work from home.",
+            "Most of people prefer to work from home."
+          ],
+          [
+            "Most of the people in the survey...",
+            "Most the people in the survey..."
+          ],
+          [
+            "All students must register.",
+            "All of students must register."
+          ],
+          [
+            "All of them agreed.",
+            "All them agreed."
+          ],
+          [
+            "None of the evidence supports this.",
+            "None the evidence supports this."
+          ]
         ]
       }
     },
@@ -35,9 +59,19 @@
         "**none of** with an uncountable noun is always singular: *None of the information was accurate.*"
       ],
       "examples": [
-        { "right": "No solution has yet been found.", "note": "**no + singular noun** + singular verb." },
-        { "right": "None of the participants was informed in advance.", "note": "Formal register: singular verb after *none of* + plural." },
-        { "right": "None of the data was reliable.", "wrong": "None of the data were reliable in the singular reading.", "note": "Với danh từ không đếm được, *none of* luôn chia số ít." }
+        {
+          "right": "No solution has yet been found.",
+          "note": "**no + singular noun** + singular verb."
+        },
+        {
+          "right": "None of the participants was informed in advance.",
+          "note": "Formal register: singular verb after *none of* + plural."
+        },
+        {
+          "right": "None of the data was reliable.",
+          "wrong": "None of the data were reliable in the singular reading.",
+          "note": "Với danh từ không đếm được, *none of* luôn chia số ít."
+        }
       ]
     },
     {
@@ -48,13 +82,31 @@
         "Position matters for *both*. It goes before the main verb but after *be* and after the first auxiliary: *They both agreed*, *We have both read it*, *They are both wrong.*"
       ],
       "table": {
-        "headers": ["Form", "Example"],
+        "headers": [
+          "Form",
+          "Example"
+        ],
         "rows": [
-          ["both + plural noun", "Both reports were published."],
-          ["both of the + plural", "Both of the reports were published."],
-          ["either ... or", "Either the rent or the deposit has to be paid today."],
-          ["neither ... nor", "Neither the students nor the teacher was satisfied."],
-          ["either/neither of + plural + singular verb", "Neither of the answers is correct."]
+          [
+            "both + plural noun",
+            "Both reports were published."
+          ],
+          [
+            "both of the + plural",
+            "Both of the reports were published."
+          ],
+          [
+            "either ... or",
+            "Either the rent or the deposit has to be paid today."
+          ],
+          [
+            "neither ... nor",
+            "Neither the students nor the teacher was satisfied."
+          ],
+          [
+            "either/neither of + plural + singular verb",
+            "Neither of the answers is correct."
+          ]
         ]
       }
     },
@@ -66,9 +118,20 @@
         "**all + plural/uncountable** versus **whole + singular countable**: *all the students*, *all the water*, *the whole class*, *the whole day*. *Whole* needs *the/my/this* before it: not *whole day*. Compare *all day* (the entire duration, no article) with *the whole day* (the same meaning, more emphatic)."
       ],
       "examples": [
-        { "right": "Each of the proposals has been assessed.", "wrong": "Each of the proposals have been assessed.", "note": "**each of** → động từ số ít." },
-        { "right": "The whole population was affected.", "wrong": "The whole people was affected.", "note": "*whole* + danh từ số ít; với số nhiều dùng **all the people**." },
-        { "right": "Every household pays a fixed fee.", "note": "*every* + danh từ số ít, động từ số ít." }
+        {
+          "right": "Each of the proposals has been assessed.",
+          "wrong": "Each of the proposals have been assessed.",
+          "note": "**each of** → động từ số ít."
+        },
+        {
+          "right": "The whole population was affected.",
+          "wrong": "The whole people was affected.",
+          "note": "*whole* + danh từ số ít; với số nhiều dùng **all the people**."
+        },
+        {
+          "right": "Every household pays a fixed fee.",
+          "note": "*every* + danh từ số ít, động từ số ít."
+        }
       ]
     },
     {
@@ -79,13 +142,37 @@
         "Pair the quantifier with a matching verb: *the majority of + plural + plural verb*, *a significant proportion of + uncountable + singular verb*. *The majority of research suggests* is a common slip — *research* is uncountable, so *the majority of the research suggests* is the precise form."
       ],
       "table": {
-        "headers": ["Claim strength", "Determiner", "Example"],
+        "headers": [
+          "Claim strength",
+          "Determiner",
+          "Example"
+        ],
         "rows": [
-          ["very strong", "the vast majority of", "The vast majority of respondents supported the ban."],
-          ["strong", "most", "Most cities face a housing shortage."],
-          ["moderate", "many / a significant proportion of", "Many employers now offer hybrid work."],
-          ["weak", "some / a minority of", "Some critics argue the cost is too high."],
-          ["minimal", "few / hardly any", "Few studies have examined this group."]
+          [
+            "very strong",
+            "the vast majority of",
+            "The vast majority of respondents supported the ban."
+          ],
+          [
+            "strong",
+            "most",
+            "Most cities face a housing shortage."
+          ],
+          [
+            "moderate",
+            "many / a significant proportion of",
+            "Many employers now offer hybrid work."
+          ],
+          [
+            "weak",
+            "some / a minority of",
+            "Some critics argue the cost is too high."
+          ],
+          [
+            "minimal",
+            "few / hardly any",
+            "Few studies have examined this group."
+          ]
         ]
       }
     }
@@ -128,23 +215,38 @@
       "id": "ex1",
       "type": "mcq",
       "question": "___ of the participants was aware of the risks involved.",
-      "options": ["None", "No", "Any", "Every"],
-      "answerIndex": 0,
+      "options": [
+        "Any",
+        "No",
+        "None",
+        "Every"
+      ],
+      "answerIndex": 2,
       "explanation": "Có *of the* nên cần đại từ **none**: *None of the participants was...*"
     },
     {
       "id": "ex2",
       "type": "mcq",
       "question": "___ households in the survey reported at least one car.",
-      "options": ["Most of", "Most", "The most", "Almost of"],
-      "answerIndex": 1,
+      "options": [
+        "Most of",
+        "The most",
+        "Almost of",
+        "Most"
+      ],
+      "answerIndex": 3,
       "explanation": "Không có *the* sau đó nên dùng **most + danh từ**: *Most households*."
     },
     {
       "id": "ex3",
       "type": "mcq",
       "question": "Each of the candidates ___ a short presentation.",
-      "options": ["give", "gives", "are giving", "have given"],
+      "options": [
+        "are giving",
+        "gives",
+        "have given",
+        "give"
+      ],
       "answerIndex": 1,
       "explanation": "**each of** + danh từ số nhiều nhưng động từ **số ít**: *gives*."
     },
@@ -152,8 +254,13 @@
       "id": "ex4",
       "type": "mcq",
       "question": "Neither of the two proposals ___ affordable for local families.",
-      "options": ["are", "is", "were", "have been"],
-      "answerIndex": 1,
+      "options": [
+        "is",
+        "are",
+        "have been",
+        "were"
+      ],
+      "answerIndex": 0,
       "explanation": "**neither of + danh từ số nhiều** chia động từ **số ít**: *is*."
     },
     {
@@ -163,8 +270,8 @@
       "options": [
         "Both of them was rejected.",
         "Both of them were rejected.",
-        "Both them were rejected.",
-        "Both of the them were rejected."
+        "Both of the them were rejected.",
+        "Both them were rejected."
       ],
       "answerIndex": 1,
       "explanation": "**both of + đại từ tân ngữ** và động từ số nhiều."
@@ -173,7 +280,9 @@
       "id": "ex6",
       "type": "gap",
       "question": "___ of the information in the report was accurate.",
-      "answers": ["none"],
+      "answers": [
+        "none"
+      ],
       "hint": "negative pronoun + of",
       "explanation": "**None of + danh từ không đếm được** + động từ số ít."
     },
@@ -181,7 +290,10 @@
       "id": "ex7",
       "type": "gap",
       "question": "___ student in the class received individual feedback.",
-      "answers": ["every", "each"],
+      "answers": [
+        "every",
+        "each"
+      ],
       "hint": "singular noun follows",
       "explanation": "**every/each + danh từ số ít**."
     },
@@ -189,7 +301,9 @@
       "id": "ex8",
       "type": "gap",
       "question": "She spent ___ whole afternoon revising.",
-      "answers": ["the"],
+      "answers": [
+        "the"
+      ],
       "hint": "whole needs a determiner",
       "explanation": "**whole** cần *the/my/this* phía trước: *the whole afternoon*."
     },
@@ -197,7 +311,10 @@
       "id": "ex9",
       "type": "gap",
       "question": "___ of the two proposals is financially viable.",
-      "answers": ["neither", "either"],
+      "answers": [
+        "neither",
+        "either"
+      ],
       "hint": "one of two, singular verb",
       "explanation": "**neither/either of + số nhiều** + động từ số ít."
     },
@@ -205,7 +322,9 @@
       "id": "ex10",
       "type": "gap",
       "question": "The majority of the research ___ (suggest) a link between the two.",
-      "answers": ["suggests"],
+      "answers": [
+        "suggests"
+      ],
       "hint": "uncountable noun",
       "explanation": "*research* không đếm được → động từ số ít: *suggests*."
     }

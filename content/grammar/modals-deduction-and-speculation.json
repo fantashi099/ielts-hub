@@ -4,7 +4,11 @@
   "titleVi": "Động từ khuyết thiếu: suy đoán",
   "level": "B2",
   "topic": "modals",
-  "bookUnits": [28, 29, 30],
+  "bookUnits": [
+    28,
+    29,
+    30
+  ],
   "bandFocus": "7.5",
   "summary": "Suy luận theo mức độ chắc chắn với must, can't, may, might, could — kỹ năng hedge bắt buộc trong Task 2.",
   "whyItMatters": "Bài viết band 7.5+ không khẳng định tuyệt đối khi chưa đủ bằng chứng. `Must`, `might`, `could` cho phép bạn thể hiện mức độ tin cậy khác nhau trong cùng một câu, và `can't` là cách phủ định suy đoán mà nhiều thí sinh Việt Nam dùng sai thành `mustn't`.",
@@ -17,9 +21,19 @@
         "Note the asymmetry: there is no *mustn't* for deduction. To deny a deduction, use **can't** (or **couldn't**)."
       ],
       "examples": [
-        { "right": "The lights are on, so she must be at home.", "note": "Strong deduction from visible evidence." },
-        { "right": "He can't be serious about resigning.", "wrong": "He mustn't be serious about resigning.", "note": "Phủ định suy đoán dùng **can't**, không dùng **mustn't**." },
-        { "right": "They must have left early — the office is empty.", "note": "Deduction about the past uses **must have + V3**." }
+        {
+          "right": "The lights are on, so she must be at home.",
+          "note": "Strong deduction from visible evidence."
+        },
+        {
+          "right": "He can't be serious about resigning.",
+          "wrong": "He mustn't be serious about resigning.",
+          "note": "Phủ định suy đoán dùng **can't**, không dùng **mustn't**."
+        },
+        {
+          "right": "They must have left early — the office is empty.",
+          "note": "Deduction about the past uses **must have + V3**."
+        }
       ]
     },
     {
@@ -31,9 +45,18 @@
         "**May** is the most formal of the three and appears often in academic writing: *This may explain the discrepancy in the data.*"
       ],
       "examples": [
-        { "right": "The delay may be caused by the new customs procedure.", "note": "Formal possibility in a report." },
-        { "right": "She might not accept the offer — the salary is lower than expected.", "note": "**might not** = perhaps not." },
-        { "right": "This approach could reduce costs by 15%.", "note": "Hedged claim — safer than **will reduce**." }
+        {
+          "right": "The delay may be caused by the new customs procedure.",
+          "note": "Formal possibility in a report."
+        },
+        {
+          "right": "She might not accept the offer — the salary is lower than expected.",
+          "note": "**might not** = perhaps not."
+        },
+        {
+          "right": "This approach could reduce costs by 15%.",
+          "note": "Hedged claim — safer than **will reduce**."
+        }
       ]
     },
     {
@@ -44,13 +67,37 @@
         "The participle after **have** is always V3: *must have gone*, never *must have went*."
       ],
       "table": {
-        "headers": ["Certainty", "Form", "Example"],
+        "headers": [
+          "Certainty",
+          "Form",
+          "Example"
+        ],
         "rows": [
-          ["certain it is true", "must + V", "He must be exhausted."],
-          ["certain it is impossible", "can't + V", "He can't be serious."],
-          ["possible, formal", "may + V", "It may take longer than planned."],
-          ["possible, less certain", "might / could + V", "It might work; it could fail."],
-          ["perhaps not", "may not / might not", "She might not agree."]
+          [
+            "certain it is true",
+            "must + V",
+            "He must be exhausted."
+          ],
+          [
+            "certain it is impossible",
+            "can't + V",
+            "He can't be serious."
+          ],
+          [
+            "possible, formal",
+            "may + V",
+            "It may take longer than planned."
+          ],
+          [
+            "possible, less certain",
+            "might / could + V",
+            "It might work; it could fail."
+          ],
+          [
+            "perhaps not",
+            "may not / might not",
+            "She might not agree."
+          ]
         ]
       }
     },
@@ -62,9 +109,19 @@
         "**Might as well** means there is no better alternative: *The bus is delayed, so we might as well walk.*"
       ],
       "examples": [
-        { "right": "Maybe the figures are wrong.", "wrong": "May be the figures are wrong.", "note": "Câu mở đầu bằng trạng từ cần **maybe** (một từ)." },
-        { "right": "If funding increased, more rural clinics might stay open.", "note": "Unreal condition → **might**, not **may**." },
-        { "right": "The venue is closed, so we might as well cancel.", "note": "**might as well** = no better option." }
+        {
+          "right": "Maybe the figures are wrong.",
+          "wrong": "May be the figures are wrong.",
+          "note": "Câu mở đầu bằng trạng từ cần **maybe** (một từ)."
+        },
+        {
+          "right": "If funding increased, more rural clinics might stay open.",
+          "note": "Unreal condition → **might**, not **may**."
+        },
+        {
+          "right": "The venue is closed, so we might as well cancel.",
+          "note": "**might as well** = no better option."
+        }
       ]
     },
     {
@@ -75,9 +132,19 @@
         "Combine a modal with a qualifying phrase (*in some cases*, *to a certain extent*, *particularly among*) to produce the balanced register examiners reward at band 7.5 and above."
       ],
       "examples": [
-        { "right": "Advertising may distort consumer choice, particularly among younger buyers.", "note": "Hedged central claim." },
-        { "right": "Remote work could reduce urban congestion, although the effect might be limited.", "note": "Two hedges in one balanced sentence." },
-        { "right": "The policy can't be the only cause of the decline.", "wrong": "The policy mustn't be the only cause of the decline.", "note": "**can't** cho suy đoán phủ định." }
+        {
+          "right": "Advertising may distort consumer choice, particularly among younger buyers.",
+          "note": "Hedged central claim."
+        },
+        {
+          "right": "Remote work could reduce urban congestion, although the effect might be limited.",
+          "note": "Two hedges in one balanced sentence."
+        },
+        {
+          "right": "The policy can't be the only cause of the decline.",
+          "wrong": "The policy mustn't be the only cause of the decline.",
+          "note": "**can't** cho suy đoán phủ định."
+        }
       ]
     }
   ],
@@ -119,16 +186,26 @@
       "id": "ex1",
       "type": "mcq",
       "question": "The lights are off and the car is gone. He ___ at home.",
-      "options": ["mustn't be", "can't be", "might not be", "shouldn't be"],
-      "answerIndex": 1,
+      "options": [
+        "mustn't be",
+        "might not be",
+        "can't be",
+        "shouldn't be"
+      ],
+      "answerIndex": 2,
       "explanation": "Suy đoán phủ định chắc chắn dựa trên bằng chứng → **can't be**."
     },
     {
       "id": "ex2",
       "type": "mcq",
       "question": "You've been travelling for twenty hours. You ___ exhausted.",
-      "options": ["can't be", "must be", "might not be", "mustn't be"],
-      "answerIndex": 1,
+      "options": [
+        "must be",
+        "mustn't be",
+        "might not be",
+        "can't be"
+      ],
+      "answerIndex": 0,
       "explanation": "Suy đoán khẳng định chắc chắn từ bằng chứng → **must be**."
     },
     {
@@ -137,19 +214,24 @@
       "question": "Which sentence uses 'maybe' correctly?",
       "options": [
         "May be the figures are wrong.",
-        "Maybe the figures are wrong.",
+        "Maybe the figures is wrong.",
         "May be figures wrong.",
-        "Maybe the figures is wrong."
+        "Maybe the figures are wrong."
       ],
-      "answerIndex": 1,
+      "answerIndex": 3,
       "explanation": "**Maybe** (một từ) = có lẽ, đứng đầu câu làm trạng từ."
     },
     {
       "id": "ex4",
       "type": "mcq",
       "question": "If teachers were paid better, more graduates ___ the profession.",
-      "options": ["may enter", "might enter", "can enter", "must enter"],
-      "answerIndex": 1,
+      "options": [
+        "might enter",
+        "may enter",
+        "must enter",
+        "can enter"
+      ],
+      "answerIndex": 0,
       "explanation": "Trong tình huống giả định (unreal), dùng **might**, không dùng **may**."
     },
     {
@@ -157,10 +239,10 @@
       "type": "mcq",
       "question": "Which sentence is the most appropriately hedged for Task 2?",
       "options": [
-        "Advertising destroys consumer choice.",
+        "Advertising can't distort consumer choice.",
         "Advertising may distort consumer choice in some cases.",
-        "Advertising must distort consumer choice.",
-        "Advertising can't distort consumer choice."
+        "Advertising destroys consumer choice.",
+        "Advertising must distort consumer choice."
       ],
       "answerIndex": 1,
       "explanation": "**May ... in some cases** giảm nhẹ khẳng định, phù hợp văn phong học thuật."
@@ -169,7 +251,9 @@
       "id": "ex6",
       "type": "gap",
       "question": "The office is dark and the door is locked — everyone ___ (must / leave) already.",
-      "answers": ["must have left"],
+      "answers": [
+        "must have left"
+      ],
       "hint": "suy đoán về quá khứ",
       "explanation": "Suy đoán chắc chắn về quá khứ → **must have + V3**."
     },
@@ -177,7 +261,9 @@
       "id": "ex7",
       "type": "gap",
       "question": "She ___ (can / not) have finished the thesis in one week — it is 200 pages long.",
-      "answers": ["can't"],
+      "answers": [
+        "can't"
+      ],
       "hint": "không thể nào",
       "explanation": "Suy đoán phủ định chắc chắn → **can't have + V3**."
     },
@@ -185,7 +271,10 @@
       "id": "ex8",
       "type": "gap",
       "question": "The delay ___ (may / cause) by the new customs procedure.",
-      "answers": ["may be caused", "may have been caused"],
+      "answers": [
+        "may be caused",
+        "may have been caused"
+      ],
       "hint": "nguyên nhân có thể + bị động",
       "explanation": "Khả năng hiện tại dùng **may be + V3**; nếu sự việc đã xảy ra trong quá khứ thì **may have been caused**."
     },
@@ -193,7 +282,9 @@
       "id": "ex9",
       "type": "gap",
       "question": "This approach ___ (could / reduce) costs by around 15%.",
-      "answers": ["could reduce"],
+      "answers": [
+        "could reduce"
+      ],
       "hint": "khả năng có thể xảy ra",
       "explanation": "**Could + V** diễn tả khả năng được hedge, phù hợp Task 2."
     },
@@ -201,7 +292,9 @@
       "id": "ex10",
       "type": "gap",
       "question": "The museum is closed today, so we ___ (might as well) come back tomorrow.",
-      "answers": ["might as well"],
+      "answers": [
+        "might as well"
+      ],
       "hint": "không có lựa chọn nào tốt hơn",
       "explanation": "**Might as well + V** = không có cách nào tốt hơn."
     }

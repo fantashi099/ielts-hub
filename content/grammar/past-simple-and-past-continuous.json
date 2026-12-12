@@ -4,7 +4,10 @@
   "titleVi": "Thì quá khứ đơn và quá khứ tiếp diễn",
   "level": "B1",
   "topic": "tenses",
-  "bookUnits": [5, 6],
+  "bookUnits": [
+    5,
+    6
+  ],
   "bandFocus": "7.0",
   "summary": "Kể sự kiện đã kết thúc và dựng bối cảnh xung quanh — kỹ năng bắt buộc cho Task 1 quá khứ và Speaking Part 2.",
   "whyItMatters": "Task 1 thường cho dữ liệu từ những năm đã qua, còn Speaking Part 2 yêu cầu bạn kể một câu chuyện. Dùng `past simple` cho chuỗi sự kiện và `past continuous` cho bối cảnh là cách giám khảo nhận ra bạn kiểm soát được thì, chứ không chỉ liệt kê hành động.",
@@ -17,10 +20,23 @@
         "For Task 1, the past simple is the default when every year on the axis is in the past: *Sales rose from 2 to 5 million units between 2005 and 2015.*"
       ],
       "examples": [
-        { "right": "The company launched three products last year.", "note": "One completed event with a finished time marker." },
-        { "right": "She didn't attend the seminar because she was ill.", "wrong": "She didn't attended the seminar because she was ill.", "note": "After **didn't**, use the base form." },
-        { "right": "Between 2000 and 2010, enrollment doubled.", "note": "Closed period, closed result." },
-        { "right": "Did the government raise the tax in 2019?", "note": "Question formed with **did** + base verb." }
+        {
+          "right": "The company launched three products last year.",
+          "note": "One completed event with a finished time marker."
+        },
+        {
+          "right": "She didn't attend the seminar because she was ill.",
+          "wrong": "She didn't attended the seminar because she was ill.",
+          "note": "After **didn't**, use the base form."
+        },
+        {
+          "right": "Between 2000 and 2010, enrollment doubled.",
+          "note": "Closed period, closed result."
+        },
+        {
+          "right": "Did the government raise the tax in 2019?",
+          "note": "Question formed with **did** + base verb."
+        }
       ]
     },
     {
@@ -31,10 +47,23 @@
         "Because it never expresses a finished, bounded event on its own, avoid it when you want to report a single result. *The government was introducing the tax in 2019* describes an unfolding process, not the completed policy change."
       ],
       "examples": [
-        { "right": "At 8 p.m. yesterday, the students were still revising.", "note": "Action in progress at a specified past moment." },
-        { "right": "It was raining heavily when we left the airport.", "note": "Background weather around a shorter event." },
-        { "right": "While the committee was debating the budget, protesters were gathering outside.", "note": "Two simultaneous background actions." },
-        { "right": "The government introduced the new tax in 2019.", "wrong": "The government was introducing the new tax in 2019.", "note": "A single completed policy change needs the past simple." }
+        {
+          "right": "At 8 p.m. yesterday, the students were still revising.",
+          "note": "Action in progress at a specified past moment."
+        },
+        {
+          "right": "It was raining heavily when we left the airport.",
+          "note": "Background weather around a shorter event."
+        },
+        {
+          "right": "While the committee was debating the budget, protesters were gathering outside.",
+          "note": "Two simultaneous background actions."
+        },
+        {
+          "right": "The government introduced the new tax in 2019.",
+          "wrong": "The government was introducing the new tax in 2019.",
+          "note": "A single completed policy change needs the past simple."
+        }
       ]
     },
     {
@@ -45,9 +74,19 @@
         "Do not put the past continuous in both clauses unless the actions really run in parallel. If one action clearly causes or follows the other, one of them must be past simple."
       ],
       "examples": [
-        { "right": "While I was walking home, I saw an accident.", "wrong": "While I was walking home, I was seeing an accident.", "note": "**see** here is a single completed perception → past simple." },
-        { "right": "As the lecture was starting, the lights went out.", "note": "**as** marks the overlap point." },
-        { "right": "He was crossing the road when his phone rang.", "note": "Continuous = longer frame; simple = the interruption." }
+        {
+          "right": "While I was walking home, I saw an accident.",
+          "wrong": "While I was walking home, I was seeing an accident.",
+          "note": "**see** here is a single completed perception → past simple."
+        },
+        {
+          "right": "As the lecture was starting, the lights went out.",
+          "note": "**as** marks the overlap point."
+        },
+        {
+          "right": "He was crossing the road when his phone rang.",
+          "note": "Continuous = longer frame; simple = the interruption."
+        }
       ]
     },
     {
@@ -57,12 +96,32 @@
         "A useful test: add *all afternoon* or *for two hours* and the continuous fits; add *twice* or *in 2019* and the simple fits."
       ],
       "table": {
-        "headers": ["Function", "Past simple", "Past continuous"],
+        "headers": [
+          "Function",
+          "Past simple",
+          "Past continuous"
+        ],
         "rows": [
-          ["Sequence of events", "He opened the door and walked in.", "not used for sequence"],
-          ["Background", "not used for scenery", "The rain was falling and the wind was rising."],
-          ["Interrupted action", "the interruption: the phone rang", "the frame: I was cooking dinner"],
-          ["Habit in the past", "I played football every afternoon.", "not used for repeated past habits"]
+          [
+            "Sequence of events",
+            "He opened the door and walked in.",
+            "not used for sequence"
+          ],
+          [
+            "Background",
+            "not used for scenery",
+            "The rain was falling and the wind was rising."
+          ],
+          [
+            "Interrupted action",
+            "the interruption: the phone rang",
+            "the frame: I was cooking dinner"
+          ],
+          [
+            "Habit in the past",
+            "I played football every afternoon.",
+            "not used for repeated past habits"
+          ]
         ]
       }
     },
@@ -74,9 +133,18 @@
         "In Task 2, use the past simple for historical background (*In the 1990s, many governments deregulated...) and never for general truths."
       ],
       "examples": [
-        { "right": "Sales rose from 2 to 5 million units between 2005 and 2015.", "note": "Closed period in a Task 1 report." },
-        { "right": "I was living in a small town at the time, and one afternoon a neighbour knocked on my door.", "note": "Scene-setting, then the event — a natural Part 2 opening." },
-        { "right": "In the 1990s, many governments deregulated the telecommunications sector.", "note": "Historical background in Task 2." }
+        {
+          "right": "Sales rose from 2 to 5 million units between 2005 and 2015.",
+          "note": "Closed period in a Task 1 report."
+        },
+        {
+          "right": "I was living in a small town at the time, and one afternoon a neighbour knocked on my door.",
+          "note": "Scene-setting, then the event — a natural Part 2 opening."
+        },
+        {
+          "right": "In the 1990s, many governments deregulated the telecommunications sector.",
+          "note": "Historical background in Task 2."
+        }
       ]
     }
   ],
@@ -118,8 +186,13 @@
       "id": "ex1",
       "type": "mcq",
       "question": "While she ___ the report, the power went out.",
-      "options": ["wrote", "was writing", "has written", "writes"],
-      "answerIndex": 1,
+      "options": [
+        "writes",
+        "wrote",
+        "was writing",
+        "has written"
+      ],
+      "answerIndex": 2,
       "explanation": "Hành động dài đang diễn ra làm nền cho sự kiện ngắn → **past continuous**."
     },
     {
@@ -128,11 +201,11 @@
       "question": "Which sentence reports a sequence of completed events?",
       "options": [
         "He was opening the door and was walking in.",
-        "He opened the door and walked in.",
         "He was opening the door and walked in.",
-        "He has opened the door and walked in."
+        "He has opened the door and walked in.",
+        "He opened the door and walked in."
       ],
-      "answerIndex": 1,
+      "answerIndex": 3,
       "explanation": "Chuỗi sự kiện nối tiếp nhau dùng **past simple** cho cả hai động từ."
     },
     {
@@ -140,10 +213,10 @@
       "type": "mcq",
       "question": "Which sentence uses a state verb correctly in the past simple?",
       "options": [
-        "I was knowing the answer.",
-        "I knew the answer.",
         "I was knowing the answer already.",
-        "I am knowing the answer."
+        "I knew the answer.",
+        "I am knowing the answer.",
+        "I was knowing the answer."
       ],
       "answerIndex": 1,
       "explanation": "**know** là stative verb, không có dạng tiếp diễn."
@@ -153,9 +226,9 @@
       "type": "mcq",
       "question": "Choose the correct negative sentence.",
       "options": [
-        "She didn't went to the conference.",
-        "She didn't go to the conference.",
         "She not went to the conference.",
+        "She didn't go to the conference.",
+        "She didn't went to the conference.",
         "She doesn't went to the conference."
       ],
       "answerIndex": 1,
@@ -166,19 +239,21 @@
       "type": "mcq",
       "question": "In a Task 1 report about 1990-2000, which sentence is best?",
       "options": [
-        "Sales were rising from 2 to 5 million between 1990 and 2000.",
         "Sales rose from 2 to 5 million between 1990 and 2000.",
+        "Sales rise from 2 to 5 million between 1990 and 2000.",
         "Sales have risen from 2 to 5 million between 1990 and 2000.",
-        "Sales rise from 2 to 5 million between 1990 and 2000."
+        "Sales were rising from 2 to 5 million between 1990 and 2000."
       ],
-      "answerIndex": 1,
-      "explanation": "Giai đoạn đã kết thúc hoàn toàn → **past simple**. Đáp án C sai vì `present perfect` cần giai đoạn chưa kết thúc."
+      "answerIndex": 0,
+      "explanation": "Giai đoạn đã kết thúc hoàn toàn → **past simple**. Câu dùng `have risen` sai vì `present perfect` cần giai đoạn chưa kết thúc."
     },
     {
       "id": "ex6",
       "type": "gap",
       "question": "While I ___ (wait) for the bus, I met an old colleague.",
-      "answers": ["was waiting"],
+      "answers": [
+        "was waiting"
+      ],
       "hint": "While + hành động nền",
       "explanation": "**While** + hành động đang diễn ra làm nền → past continuous số ít."
     },
@@ -186,7 +261,9 @@
       "id": "ex7",
       "type": "gap",
       "question": "The company ___ (launch) three products last year.",
-      "answers": ["launched"],
+      "answers": [
+        "launched"
+      ],
       "hint": "last year",
       "explanation": "**last year** là mốc thời gian đã kết thúc → past simple."
     },
@@ -194,7 +271,9 @@
       "id": "ex8",
       "type": "gap",
       "question": "At 8 p.m. yesterday, the students ___ (still / revise) for the exam.",
-      "answers": ["were still revising"],
+      "answers": [
+        "were still revising"
+      ],
       "hint": "At 8 p.m. yesterday",
       "explanation": "Thời điểm cụ thể trong quá khứ + hành động đang diễn ra → past continuous, giữ **still** sau **were**."
     },
@@ -202,7 +281,9 @@
       "id": "ex9",
       "type": "gap",
       "question": "He ___ (not / understand) the instructions, so he asked for help.",
-      "answers": ["did not understand"],
+      "answers": [
+        "did not understand"
+      ],
       "hint": "not + động từ trạng thái",
       "explanation": "Câu phủ định quá khứ dùng **did not** + động từ nguyên mẫu; **understand** là stative verb."
     },
@@ -210,7 +291,9 @@
       "id": "ex10",
       "type": "gap",
       "question": "It ___ (rain) heavily when we left the airport.",
-      "answers": ["was raining"],
+      "answers": [
+        "was raining"
+      ],
       "hint": "when + sự kiện ngắn",
       "explanation": "Mưa là bối cảnh kéo dài xung quanh sự kiện ngắn **left** → past continuous."
     }

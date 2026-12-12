@@ -4,7 +4,12 @@
   "titleVi": "Từ nối chỉ sự tương phản",
   "level": "B2",
   "topic": "conjunctions",
-  "bookUnits": [112, 113, 117, 118],
+  "bookUnits": [
+    112,
+    113,
+    117,
+    118
+  ],
   "bandFocus": "7.5",
   "summary": "although/though/even though + mệnh đề, despite/in spite of + danh từ, however/whereas — dùng đúng loại từ nối.",
   "whyItMatters": "Đây là nhóm từ nối quyết định điểm **Coherence and Cohesion**. Lỗi phổ biến nhất không phải nghĩa mà là **cấu trúc**: *despite of*, *although the rain*, *however the cost rose*. Ở band 7.5, bạn phải chọn đúng loại từ nối cho đúng loại thành phần theo sau, và biết khi nào dùng *whereas* thay cho *but*.",
@@ -17,9 +22,19 @@
         "The clause can come first or second. When it comes first, use a comma: *Although the cost fell, demand remained weak.* No comma is needed when the main clause comes first."
       ],
       "examples": [
-        { "right": "Although renewables are cheaper, grid investment remains the bottleneck.", "wrong": "Although renewables are cheaper, but grid investment remains the bottleneck.", "note": "**although** already signals contrast — never add *but*." },
-        { "right": "The policy was popular. It was cancelled, though.", "note": "**though** at the end = however, in informal style." },
-        { "right": "Even though the evidence was clear, the ministry delayed the ban.", "note": "Strong contrast: the delay is surprising." }
+        {
+          "right": "Although renewables are cheaper, grid investment remains the bottleneck.",
+          "wrong": "Although renewables are cheaper, but grid investment remains the bottleneck.",
+          "note": "**although** already signals contrast — never add *but*."
+        },
+        {
+          "right": "The policy was popular. It was cancelled, though.",
+          "note": "**though** at the end = however, in informal style."
+        },
+        {
+          "right": "Even though the evidence was clear, the ministry delayed the ban.",
+          "note": "Strong contrast: the delay is surprising."
+        }
       ]
     },
     {
@@ -30,14 +45,42 @@
         "To use a clause, either add **the fact that** (*despite the fact that costs rose*) or switch to **although**. The first is formal and useful in Task 2; the second is simpler and safer."
       ],
       "table": {
-        "headers": ["Linker", "Followed by", "Example"],
+        "headers": [
+          "Linker",
+          "Followed by",
+          "Example"
+        ],
         "rows": [
-          ["although", "clause", "although costs rose"],
-          ["though", "clause; can end a sentence", "though costs rose"],
-          ["even though", "clause, strong contrast", "even though costs rose"],
-          ["despite", "noun / -ing / the fact that", "despite rising costs"],
-          ["in spite of", "noun / -ing / the fact that", "in spite of rising costs"],
-          ["whereas / while", "clause", "whereas costs fell in the north"]
+          [
+            "although",
+            "clause",
+            "although costs rose"
+          ],
+          [
+            "though",
+            "clause; can end a sentence",
+            "though costs rose"
+          ],
+          [
+            "even though",
+            "clause, strong contrast",
+            "even though costs rose"
+          ],
+          [
+            "despite",
+            "noun / -ing / the fact that",
+            "despite rising costs"
+          ],
+          [
+            "in spite of",
+            "noun / -ing / the fact that",
+            "in spite of rising costs"
+          ],
+          [
+            "whereas / while",
+            "clause",
+            "whereas costs fell in the north"
+          ]
         ]
       }
     },
@@ -49,9 +92,19 @@
         "**Even so** is the most conversational of the four; **nevertheless** and **nonetheless** are the most formal. In an essay, one *however* per paragraph is enough — repeated, it becomes a tic."
       ],
       "examples": [
-        { "right": "The technology is now affordable. Nevertheless, uptake remains low in rural areas.", "wrong": "The technology is now affordable, nevertheless uptake remains low in rural areas.", "note": "A comma splice: use a full stop or a semicolon before **nevertheless**." },
-        { "right": "Funding increased sharply; however, staffing levels barely changed.", "note": "Semicolon + however + comma is acceptable in formal writing." },
-        { "right": "The scheme was well designed. Even so, it failed to reach the poorest households.", "note": "**Even so** = in spite of that, referring back to the whole previous sentence." }
+        {
+          "right": "The technology is now affordable. Nevertheless, uptake remains low in rural areas.",
+          "wrong": "The technology is now affordable, nevertheless uptake remains low in rural areas.",
+          "note": "A comma splice: use a full stop or a semicolon before **nevertheless**."
+        },
+        {
+          "right": "Funding increased sharply; however, staffing levels barely changed.",
+          "note": "Semicolon + however + comma is acceptable in formal writing."
+        },
+        {
+          "right": "The scheme was well designed. Even so, it failed to reach the poorest households.",
+          "note": "**Even so** = in spite of that, referring back to the whole previous sentence."
+        }
       ]
     },
     {
@@ -62,9 +115,19 @@
         "This is the structure examiners associate with band 8 comparison: two parallel clauses, one shared verb of change, and a clear contrast."
       ],
       "examples": [
-        { "right": "Graduates in engineering earned above the median, whereas arts graduates earned well below it.", "note": "Parallel clauses with **whereas**." },
-        { "right": "While the north gained manufacturing jobs, the south lost them.", "note": "**while** contrasts the two regions." },
-        { "right": "Whereas the first chart shows total spending, the second shows spending per household.", "wrong": "Whereas the first chart shows total spending, however the second shows spending per household.", "note": "One contrast marker is enough." }
+        {
+          "right": "Graduates in engineering earned above the median, whereas arts graduates earned well below it.",
+          "note": "Parallel clauses with **whereas**."
+        },
+        {
+          "right": "While the north gained manufacturing jobs, the south lost them.",
+          "note": "**while** contrasts the two regions."
+        },
+        {
+          "right": "Whereas the first chart shows total spending, the second shows spending per household.",
+          "wrong": "Whereas the first chart shows total spending, however the second shows spending per household.",
+          "note": "One contrast marker is enough."
+        }
       ]
     },
     {
@@ -75,9 +138,19 @@
         "**As if / as though** introduce an imagined situation. For something untrue, use a past tense: *The city is spending as if the boom would last forever* — the boom is not certain to last. This is the same distancing you use in second conditionals."
       ],
       "examples": [
-        { "right": "Even the most experienced teachers found the syllabus demanding.", "note": "**even** + superlative noun phrase — extreme case." },
-        { "right": "As the chart shows, demand peaked in 2012.", "note": "**as** + clause." },
-        { "right": "The economy is growing as if the recession had never happened.", "wrong": "The economy is growing like the recession had never happened.", "note": "Before a clause, use **as if**, not *like*." }
+        {
+          "right": "Even the most experienced teachers found the syllabus demanding.",
+          "note": "**even** + superlative noun phrase — extreme case."
+        },
+        {
+          "right": "As the chart shows, demand peaked in 2012.",
+          "note": "**as** + clause."
+        },
+        {
+          "right": "The economy is growing as if the recession had never happened.",
+          "wrong": "The economy is growing like the recession had never happened.",
+          "note": "Before a clause, use **as if**, not *like*."
+        }
       ]
     }
   ],
@@ -119,47 +192,75 @@
       "id": "ex1",
       "type": "mcq",
       "question": "___ the high cost, the project continued.",
-      "options": ["Although", "Despite", "Despite of", "Even though"],
-      "answerIndex": 1,
+      "options": [
+        "Although",
+        "Despite of",
+        "Despite",
+        "Even though"
+      ],
+      "answerIndex": 2,
       "explanation": "A noun phrase follows → **Despite**; *Despite of* is wrong."
     },
     {
       "id": "ex2",
       "type": "mcq",
       "question": "___ funding doubled, waiting times did not fall.",
-      "options": ["Even though", "Even", "Despite", "In spite of"],
-      "answerIndex": 0,
+      "options": [
+        "In spite of",
+        "Even",
+        "Even though",
+        "Despite"
+      ],
+      "answerIndex": 2,
       "explanation": "A full clause follows → **Even though**."
     },
     {
       "id": "ex3",
       "type": "mcq",
       "question": "The technology is affordable. ___, uptake remains low.",
-      "options": ["However", "Although", "Whereas", "Despite"],
-      "answerIndex": 0,
+      "options": [
+        "Whereas",
+        "Despite",
+        "Although",
+        "However"
+      ],
+      "answerIndex": 3,
       "explanation": "A sentence adverb at the start of a new sentence → **However**."
     },
     {
       "id": "ex4",
       "type": "mcq",
       "question": "Urban incomes rose by 12%, ___ rural incomes stagnated.",
-      "options": ["whereas", "however", "despite", "although"],
-      "answerIndex": 0,
+      "options": [
+        "despite",
+        "whereas",
+        "although",
+        "however"
+      ],
+      "answerIndex": 1,
       "explanation": "Two parallel clauses inside one sentence → **whereas**."
     },
     {
       "id": "ex5",
       "type": "mcq",
       "question": "The economy is growing ___ the recession had never happened.",
-      "options": ["like", "as if", "as", "despite"],
-      "answerIndex": 1,
+      "options": [
+        "as if",
+        "like",
+        "despite",
+        "as"
+      ],
+      "answerIndex": 0,
       "explanation": "Before a clause with an unreal situation → **as if**."
     },
     {
       "id": "ex6",
       "type": "gap",
       "question": "___ receiving substantial funding, the programme failed to improve literacy.",
-      "answers": ["despite", "in spite of"],
+      "answers": [
+        "despite",
+        "in spite of"
+      ],
       "hint": "noun/-ing",
       "explanation": "An -ing form follows → **Despite / In spite of**."
     },
@@ -167,7 +268,9 @@
       "id": "ex7",
       "type": "gap",
       "question": "The scheme was popular. It was cancelled, ___ .",
-      "answers": ["though"],
+      "answers": [
+        "though"
+      ],
       "hint": "end of sentence",
       "explanation": "**though** at the end = however, informal."
     },
@@ -175,7 +278,9 @@
       "id": "ex8",
       "type": "gap",
       "question": "___ the most experienced teachers found the syllabus demanding.",
-      "answers": ["even"],
+      "answers": [
+        "even"
+      ],
       "hint": "extreme case",
       "explanation": "**Even** before the noun phrase highlights an extreme case."
     },
@@ -183,7 +288,9 @@
       "id": "ex9",
       "type": "gap",
       "question": "The government delayed the ban ___ though the evidence was clear.",
-      "answers": ["even"],
+      "answers": [
+        "even"
+      ],
       "hint": "strong contrast",
       "explanation": "**even though** — strong contrast."
     },
@@ -191,7 +298,9 @@
       "id": "ex10",
       "type": "gap",
       "question": "Funding increased sharply; ___ , staffing levels barely changed.",
-      "answers": ["however"],
+      "answers": [
+        "however"
+      ],
       "hint": "sentence adverb",
       "explanation": "**however** after a semicolon, followed by a comma."
     }

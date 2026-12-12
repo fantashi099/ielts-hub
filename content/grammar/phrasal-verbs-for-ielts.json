@@ -4,7 +4,17 @@
   "titleVi": "Cụm động từ cho IELTS",
   "level": "B2",
   "topic": "phrasal-verbs",
-  "bookUnits": [137, 138, 139, 140, 141, 142, 143, 144, 145],
+  "bookUnits": [
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145
+  ],
   "bandFocus": "8.0",
   "summary": "Nhóm cụm động từ học thuật (carry out, phase out) và cụm mô tả xu hướng (level off, bottom out) — dùng đúng tách/không tách.",
   "whyItMatters": "Người học hay tránh cụm động từ vì sợ sai, rồi viết toàn *do*, *make*, *increase*. Nhưng một số cụm là chuẩn học thuật (*carry out research*, *phase out coal*, *account for 20%*) và nhóm mô tả xu hướng (*level off*, *bottom out*) là ngôn ngữ bắt buộc của Task 1. Vấn đề không phải dùng nhiều, mà là dùng **đúng loại** và **đúng vị trí tân ngữ**.",
@@ -17,13 +27,37 @@
         "Three-word verbs are always inseparable and always keep their order: *put up with*, *cut back on*, *look forward to*, *get away with*, *come up against*."
       ],
       "table": {
-        "headers": ["Type", "Pattern", "Example"],
+        "headers": [
+          "Type",
+          "Pattern",
+          "Example"
+        ],
         "rows": [
-          ["intransitive", "verb + particle", "Growth took off after 2010."],
-          ["inseparable", "verb + particle + object", "We look into every complaint."],
-          ["separable", "verb + object + particle", "They carried the plan out."],
-          ["separable + pronoun", "verb + pronoun + particle", "They carried it out."],
-          ["three-word", "verb + particle + preposition + object", "They cut back on spending."]
+          [
+            "intransitive",
+            "verb + particle",
+            "Growth took off after 2010."
+          ],
+          [
+            "inseparable",
+            "verb + particle + object",
+            "We look into every complaint."
+          ],
+          [
+            "separable",
+            "verb + object + particle",
+            "They carried the plan out."
+          ],
+          [
+            "separable + pronoun",
+            "verb + pronoun + particle",
+            "They carried it out."
+          ],
+          [
+            "three-word",
+            "verb + particle + preposition + object",
+            "They cut back on spending."
+          ]
         ]
       }
     },
@@ -35,9 +69,18 @@
         "These verbs let you vary your vocabulary without sounding informal. *The study **carried out** in 2022 **points out** that rural clinics **account for** only 12% of spending* is band-8 academic prose built almost entirely from phrasal verbs."
       ],
       "examples": [
-        { "right": "The researchers carried out a survey of 2,000 households.", "note": "**carry out** + research-type noun." },
-        { "right": "Several economists have put forward a different explanation.", "note": "**put forward** = propose." },
-        { "right": "The government intends to phase out coal subsidies by 2030.", "note": "**phase out** = remove gradually." }
+        {
+          "right": "The researchers carried out a survey of 2,000 households.",
+          "note": "**carry out** + research-type noun."
+        },
+        {
+          "right": "Several economists have put forward a different explanation.",
+          "note": "**put forward** = propose."
+        },
+        {
+          "right": "The government intends to phase out coal subsidies by 2030.",
+          "note": "**phase out** = remove gradually."
+        }
       ]
     },
     {
@@ -48,9 +91,19 @@
         "Do not use them for data you have not seen. *Take off* implies a sudden acceleration; if the line rises steadily, *rise steadily* is the honest description."
       ],
       "examples": [
-        { "right": "Demand levelled off between 2015 and 2018.", "wrong": "Demand levelled between 2015 and 2018.", "note": "The particle is part of the meaning — *level* alone means *make flat*." },
-        { "right": "Sales bottomed out in 2012, then picked up sharply.", "note": "**bottom out** = reach the lowest point." },
-        { "right": "The figure edged up by just 2% over the decade.", "note": "**edge up** = rise slightly." }
+        {
+          "right": "Demand levelled off between 2015 and 2018.",
+          "wrong": "Demand levelled between 2015 and 2018.",
+          "note": "The particle is part of the meaning — *level* alone means *make flat*."
+        },
+        {
+          "right": "Sales bottomed out in 2012, then picked up sharply.",
+          "note": "**bottom out** = reach the lowest point."
+        },
+        {
+          "right": "The figure edged up by just 2% over the decade.",
+          "note": "**edge up** = rise slightly."
+        }
       ]
     },
     {
@@ -61,16 +114,52 @@
         "In Speaking, the opposite applies — phrasal verbs make you sound natural. So learn both registers and switch deliberately between Task 2 and the speaking test."
       ],
       "table": {
-        "headers": ["Informal phrasal verb", "Formal equivalent", "Use in Writing"],
+        "headers": [
+          "Informal phrasal verb",
+          "Formal equivalent",
+          "Use in Writing"
+        ],
         "rows": [
-          ["put off", "postpone", "postpone"],
-          ["find out", "discover, establish", "establish"],
-          ["go up / go down", "rise / fall", "rise / fall"],
-          ["talk about", "discuss", "discuss"],
-          ["get rid of", "eliminate, remove", "eliminate"],
-          ["come up with", "devise, formulate", "devise"],
-          ["look into", "investigate", "either is acceptable"],
-          ["carry out", "conduct", "either is acceptable"]
+          [
+            "put off",
+            "postpone",
+            "postpone"
+          ],
+          [
+            "find out",
+            "discover, establish",
+            "establish"
+          ],
+          [
+            "go up / go down",
+            "rise / fall",
+            "rise / fall"
+          ],
+          [
+            "talk about",
+            "discuss",
+            "discuss"
+          ],
+          [
+            "get rid of",
+            "eliminate, remove",
+            "eliminate"
+          ],
+          [
+            "come up with",
+            "devise, formulate",
+            "devise"
+          ],
+          [
+            "look into",
+            "investigate",
+            "either is acceptable"
+          ],
+          [
+            "carry out",
+            "conduct",
+            "either is acceptable"
+          ]
         ]
       }
     },
@@ -82,9 +171,18 @@
         "Keep the density controlled: four to six phrasal verbs in a 250-word essay is plenty. More than that starts to sound like a vocabulary list rather than an argument."
       ],
       "examples": [
-        { "right": "The council set out to cut emissions by a third.", "note": "**set out to + verb** = begin with a stated aim." },
-        { "right": "Free parking was phased out over three years.", "note": "Passive + separable verb; *phased out* stays together in the passive." },
-        { "right": "Cycling picked up sharply once the lanes opened.", "note": "Intransitive trend verb." }
+        {
+          "right": "The council set out to cut emissions by a third.",
+          "note": "**set out to + verb** = begin with a stated aim."
+        },
+        {
+          "right": "Free parking was phased out over three years.",
+          "note": "Passive + separable verb; *phased out* stays together in the passive."
+        },
+        {
+          "right": "Cycling picked up sharply once the lanes opened.",
+          "note": "Intransitive trend verb."
+        }
       ]
     }
   ],
@@ -126,7 +224,12 @@
       "id": "ex1",
       "type": "mcq",
       "question": "The team carried ___ a survey of 2,000 households.",
-      "options": ["out", "on", "up", "off"],
+      "options": [
+        "out",
+        "up",
+        "off",
+        "on"
+      ],
       "answerIndex": 0,
       "explanation": "**carry out** a survey."
     },
@@ -134,7 +237,12 @@
       "id": "ex2",
       "type": "mcq",
       "question": "The government plans to phase ___ coal subsidies by 2030.",
-      "options": ["off", "out", "down", "away"],
+      "options": [
+        "away",
+        "out",
+        "off",
+        "down"
+      ],
       "answerIndex": 1,
       "explanation": "**phase out** = remove gradually."
     },
@@ -143,9 +251,9 @@
       "type": "mcq",
       "question": "Which sentence is correct?",
       "options": [
-        "The researchers carried out it last year.",
-        "The researchers carried it out last year.",
         "The researchers carried out last year it.",
+        "The researchers carried it out last year.",
+        "The researchers carried out it last year.",
         "The researchers out carried it last year."
       ],
       "answerIndex": 1,
@@ -155,23 +263,35 @@
       "id": "ex4",
       "type": "mcq",
       "question": "Sales ___ in 2012 and then rose sharply.",
-      "options": ["bottomed out", "bottomed", "bottomed down", "bottomed off"],
-      "answerIndex": 0,
+      "options": [
+        "bottomed",
+        "bottomed down",
+        "bottomed out",
+        "bottomed off"
+      ],
+      "answerIndex": 2,
       "explanation": "**bottom out** = reach the lowest point."
     },
     {
       "id": "ex5",
       "type": "mcq",
       "question": "I am looking forward to ___ from you.",
-      "options": ["hear", "hearing", "heard", "be heard"],
-      "answerIndex": 1,
+      "options": [
+        "hear",
+        "heard",
+        "be heard",
+        "hearing"
+      ],
+      "answerIndex": 3,
       "explanation": "**look forward to + -ing** — *to* is a preposition here."
     },
     {
       "id": "ex6",
       "type": "gap",
       "question": "Agriculture accounts ___ about 40% of total water use.",
-      "answers": ["for"],
+      "answers": [
+        "for"
+      ],
       "hint": "account ___ = represent",
       "explanation": "**account for** = represent a proportion."
     },
@@ -179,7 +299,9 @@
       "id": "ex7",
       "type": "gap",
       "question": "The committee will look ___ the complaint.",
-      "answers": ["into"],
+      "answers": [
+        "into"
+      ],
       "hint": "investigate",
       "explanation": "**look into** = investigate."
     },
@@ -187,7 +309,9 @@
       "id": "ex8",
       "type": "gap",
       "question": "The council cut back ___ spending on consultants.",
-      "answers": ["on"],
+      "answers": [
+        "on"
+      ],
       "hint": "cut back ___ + noun",
       "explanation": "**cut back on** + noun."
     },
@@ -195,7 +319,9 @@
       "id": "ex9",
       "type": "gap",
       "question": "Demand levelled ___ between 2015 and 2018.",
-      "answers": ["off"],
+      "answers": [
+        "off"
+      ],
       "hint": "stop rising or falling",
       "explanation": "**level off** = stop rising or falling."
     },
@@ -203,7 +329,9 @@
       "id": "ex10",
       "type": "gap",
       "question": "We cannot put ___ with such high levels of waste.",
-      "answers": ["up"],
+      "answers": [
+        "up"
+      ],
       "hint": "tolerate",
       "explanation": "**put up with** = tolerate (three-word, inseparable)."
     }

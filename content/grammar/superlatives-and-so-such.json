@@ -4,7 +4,10 @@
   "titleVi": "So sánh nhất, so và such",
   "level": "B1",
   "topic": "comparison",
-  "bookUnits": [102, 108],
+  "bookUnits": [
+    102,
+    108
+  ],
   "bandFocus": "7.0",
   "summary": "Dùng the -est / the most chuẩn xác, và phân biệt so + tính từ với such + cụm danh từ.",
   "whyItMatters": "Hai lỗi này xuất hiện ở mọi bài band 6: *the most biggest problem*, *such an important issues*. Trong Task 2, *one of the most pressing issues* và *such a rapid rise* là những khung câu xuất hiện liên tục — dùng đúng thì câu tự nhiên và trang trọng, dùng sai thì giám khảo thấy ngay bạn chưa kiểm soát được cấu trúc so sánh.",
@@ -17,16 +20,52 @@
         "Use **the least** for the bottom of a scale: *the least affordable housing in the region*. It is the natural opposite of *the most* and is far more precise than *the least cheap*."
       ],
       "table": {
-        "headers": ["Adjective", "Superlative", "Rule"],
+        "headers": [
+          "Adjective",
+          "Superlative",
+          "Rule"
+        ],
         "rows": [
-          ["cheap", "the cheapest", "one syllable → the -est"],
-          ["large", "the largest", "silent -e → the -st"],
-          ["big", "the biggest", "double the final consonant"],
-          ["easy", "the easiest", "-y → -iest"],
-          ["expensive", "the most expensive", "long adjective → the most"],
-          ["good", "the best", "irregular"],
-          ["bad", "the worst", "irregular"],
-          ["far", "the furthest / the farthest", "irregular"]
+          [
+            "cheap",
+            "the cheapest",
+            "one syllable → the -est"
+          ],
+          [
+            "large",
+            "the largest",
+            "silent -e → the -st"
+          ],
+          [
+            "big",
+            "the biggest",
+            "double the final consonant"
+          ],
+          [
+            "easy",
+            "the easiest",
+            "-y → -iest"
+          ],
+          [
+            "expensive",
+            "the most expensive",
+            "long adjective → the most"
+          ],
+          [
+            "good",
+            "the best",
+            "irregular"
+          ],
+          [
+            "bad",
+            "the worst",
+            "irregular"
+          ],
+          [
+            "far",
+            "the furthest / the farthest",
+            "irregular"
+          ]
         ]
       }
     },
@@ -38,9 +77,19 @@
         "**One of the + superlative + plural noun** is the workhorse of IELTS introductions: *one of the most pressing issues **facing** urban planners*. The noun must be **plural** — *one of the most pressing issue* is wrong because *one of* selects a member from a set."
       ],
       "examples": [
-        { "right": "Hanoi is one of the fastest-growing cities in Southeast Asia.", "wrong": "Hanoi is one of the fastest-growing city in Southeast Asia.", "note": "**one of the …** requires a plural noun." },
-        { "right": "It is the most expensive of the four proposals.", "note": "**of** + a defined set." },
-        { "right": "The country has the second highest literacy rate in the region.", "note": "Ordinal + superlative: *the second highest*." }
+        {
+          "right": "Hanoi is one of the fastest-growing cities in Southeast Asia.",
+          "wrong": "Hanoi is one of the fastest-growing city in Southeast Asia.",
+          "note": "**one of the …** requires a plural noun."
+        },
+        {
+          "right": "It is the most expensive of the four proposals.",
+          "note": "**of** + a defined set."
+        },
+        {
+          "right": "The country has the second highest literacy rate in the region.",
+          "note": "Ordinal + superlative: *the second highest*."
+        }
       ]
     },
     {
@@ -51,14 +100,42 @@
         "With quantity words, use **so many / so much / so few / so little**: *so many applicants*, *so much waste*. **Such a lot of** is the informal equivalent: *such a lot of traffic*."
       ],
       "table": {
-        "headers": ["Pattern", "Example", "Watch out"],
+        "headers": [
+          "Pattern",
+          "Example",
+          "Watch out"
+        ],
         "rows": [
-          ["so + adjective", "The gap is so wide that…", "no noun after so"],
-          ["so + adverb", "Prices rose so rapidly that…", "no noun after so"],
-          ["such + a/an + adj + noun", "such a rapid increase", "article after such"],
-          ["such + adj + plural noun", "such severe delays", "no article"],
-          ["such + adj + uncountable", "such high demand", "no article"],
-          ["so many / much / few / little", "so many applicants", "quantity words take so"]
+          [
+            "so + adjective",
+            "The gap is so wide that…",
+            "no noun after so"
+          ],
+          [
+            "so + adverb",
+            "Prices rose so rapidly that…",
+            "no noun after so"
+          ],
+          [
+            "such + a/an + adj + noun",
+            "such a rapid increase",
+            "article after such"
+          ],
+          [
+            "such + adj + plural noun",
+            "such severe delays",
+            "no article"
+          ],
+          [
+            "such + adj + uncountable",
+            "such high demand",
+            "no article"
+          ],
+          [
+            "so many / much / few / little",
+            "so many applicants",
+            "quantity words take so"
+          ]
         ]
       }
     },
@@ -70,9 +147,19 @@
         "Do not confuse the result clause with **too … to**: *The rent was too high to afford* means it was impossible, not that a result followed. **So … that** reports a consequence; **too … to** reports an impossibility."
       ],
       "examples": [
-        { "right": "The city grew so quickly that its transport network could not keep pace.", "note": "**so + adverb + that** result clause." },
-        { "right": "It was such a controversial proposal that the council postponed the vote.", "note": "**such + a + adj + noun + that**." },
-        { "right": "Waiting lists were so long that some patients waited over a year.", "wrong": "Waiting lists were so long that some patients waited over a year more.", "note": "The *that* clause needs no extra quantity word." }
+        {
+          "right": "The city grew so quickly that its transport network could not keep pace.",
+          "note": "**so + adverb + that** result clause."
+        },
+        {
+          "right": "It was such a controversial proposal that the council postponed the vote.",
+          "note": "**such + a + adj + noun + that**."
+        },
+        {
+          "right": "Waiting lists were so long that some patients waited over a year.",
+          "wrong": "Waiting lists were so long that some patients waited over a year more.",
+          "note": "The *that* clause needs no extra quantity word."
+        }
       ]
     },
     {
@@ -83,9 +170,19 @@
         "In Task 2, **such** is an elegant way to name a phenomenon without repeating it: *Cities face **such** severe congestion **that** many now ration road space.* The sentence does the work of two."
       ],
       "examples": [
-        { "right": "One of the most striking features of the chart is the gap between the two groups.", "note": "Safe, formal, and plural after *one of the*." },
-        { "right": "The steepest fall came in 2008, when construction lost a quarter of its workforce.", "note": "Superlative + specific data." },
-        { "right": "Such was the demand for housing that prices doubled in five years.", "wrong": "Such the demand for housing was that prices doubled in five years.", "note": "Formal inversion **Such was … that**; keep the word order fixed." }
+        {
+          "right": "One of the most striking features of the chart is the gap between the two groups.",
+          "note": "Safe, formal, and plural after *one of the*."
+        },
+        {
+          "right": "The steepest fall came in 2008, when construction lost a quarter of its workforce.",
+          "note": "Superlative + specific data."
+        },
+        {
+          "right": "Such was the demand for housing that prices doubled in five years.",
+          "wrong": "Such the demand for housing was that prices doubled in five years.",
+          "note": "Formal inversion **Such was … that**; keep the word order fixed."
+        }
       ]
     }
   ],
@@ -127,7 +224,12 @@
       "id": "ex1",
       "type": "mcq",
       "question": "It is ___ city in the region.",
-      "options": ["the most expensive", "the most expensive of", "most expensive", "the more expensive"],
+      "options": [
+        "the most expensive",
+        "the more expensive",
+        "most expensive",
+        "the most expensive of"
+      ],
       "answerIndex": 0,
       "explanation": "Long adjective → **the most expensive**; *in the region* follows."
     },
@@ -135,24 +237,39 @@
       "id": "ex2",
       "type": "mcq",
       "question": "The service is one of the ___ in the country.",
-      "options": ["worst", "worse", "most bad", "baddest"],
-      "answerIndex": 0,
+      "options": [
+        "most bad",
+        "worse",
+        "baddest",
+        "worst"
+      ],
+      "answerIndex": 3,
       "explanation": "Irregular superlative of *bad* → **the worst**."
     },
     {
       "id": "ex3",
       "type": "mcq",
       "question": "It was ___ that the council postponed the vote.",
-      "options": ["such a controversial proposal", "a such controversial proposal", "so controversial proposal", "such controversial a proposal"],
-      "answerIndex": 0,
+      "options": [
+        "so controversial proposal",
+        "such a controversial proposal",
+        "such controversial a proposal",
+        "a such controversial proposal"
+      ],
+      "answerIndex": 1,
       "explanation": "**such + a + adjective + noun**; the article follows *such*."
     },
     {
       "id": "ex4",
       "type": "mcq",
       "question": "There was ___ demand that the website crashed.",
-      "options": ["so much", "so many", "such", "such a"],
-      "answerIndex": 0,
+      "options": [
+        "so many",
+        "such",
+        "so much",
+        "such a"
+      ],
+      "answerIndex": 2,
       "explanation": "*Demand* is uncountable → **so much**."
     },
     {
@@ -160,19 +277,21 @@
       "type": "mcq",
       "question": "Which sentence is correct?",
       "options": [
+        "Hanoi is one of fastest-growing cities in Asia.",
         "Hanoi is one of the fastest-growing city in Asia.",
-        "Hanoi is one of the fastest-growing cities in Asia.",
         "Hanoi is the one of fastest-growing cities in Asia.",
-        "Hanoi is one of fastest-growing cities in Asia."
+        "Hanoi is one of the fastest-growing cities in Asia."
       ],
-      "answerIndex": 1,
+      "answerIndex": 3,
       "explanation": "**one of the + superlative + plural noun** — *cities*."
     },
     {
       "id": "ex6",
       "type": "gap",
       "question": "The ___ (high) life expectancy in the world is found in Japan.",
-      "answers": ["highest"],
+      "answers": [
+        "highest"
+      ],
       "hint": "superlative of high",
       "explanation": "Short adjective → **the highest**."
     },
@@ -180,7 +299,9 @@
       "id": "ex7",
       "type": "gap",
       "question": "Rents rose ___ rapidly that many families were priced out.",
-      "answers": ["so"],
+      "answers": [
+        "so"
+      ],
       "hint": "before an adverb",
       "explanation": "**so + adverb + that**: *so rapidly that*."
     },
@@ -188,7 +309,9 @@
       "id": "ex8",
       "type": "gap",
       "question": "The city faces ___ severe congestion that journey times have doubled.",
-      "answers": ["such"],
+      "answers": [
+        "such"
+      ],
       "hint": "before adj + uncountable noun",
       "explanation": "**such + adj + uncountable noun**: *such severe congestion*."
     },
@@ -196,7 +319,9 @@
       "id": "ex9",
       "type": "gap",
       "question": "It is the second ___ (large) economy in the region.",
-      "answers": ["largest"],
+      "answers": [
+        "largest"
+      ],
       "hint": "ordinal + superlative",
       "explanation": "**the second largest** + noun."
     },
@@ -204,7 +329,9 @@
       "id": "ex10",
       "type": "gap",
       "question": "The ___ (little) affordable housing is found in the city centre.",
-      "answers": ["least"],
+      "answers": [
+        "least"
+      ],
       "hint": "opposite of the most",
       "explanation": "**the least affordable** = the bottom of the scale."
     }

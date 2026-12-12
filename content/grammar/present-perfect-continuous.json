@@ -4,7 +4,12 @@
   "titleVi": "Hiện tại hoàn thành tiếp diễn",
   "level": "B2",
   "topic": "tenses",
-  "bookUnits": [9, 10, 11, 12],
+  "bookUnits": [
+    9,
+    10,
+    11,
+    12
+  ],
   "bandFocus": "7.5",
   "summary": "Diễn tả hành động kéo dài đến hiện tại và giải thích kết quả trước mắt — cấu trúc ăn điểm trong Task 1 và Task 2.",
   "whyItMatters": "Khi bạn viết *House prices have been rising since 2015*, bạn vừa nêu xu hướng vừa ngầm nói rằng nó vẫn đang tiếp diễn — điều mà `present perfect simple` không làm rõ. Đây là thì giúp câu văn học thuật có chiều sâu thời gian, và là điểm khác biệt rõ nhất giữa band 6.5 và 7.5.",
@@ -17,10 +22,23 @@
         "Because the action is unfinished, this tense almost always looks unfinished in time too: it pairs with *for*, *since*, *all day*, *recently*, *lately*."
       ],
       "examples": [
-        { "right": "The city has been investing in public transport since 2016.", "note": "Activity continuing to now, with **since**." },
-        { "right": "Researchers have been monitoring air quality for three years.", "note": "**for** + length of time, still ongoing." },
-        { "right": "I've been reading the same report all morning.", "note": "Duration emphasised, not completion." },
-        { "right": "She has been working here since she graduated.", "wrong": "She is working here since she graduated.", "note": "**since** + starting point requires a perfect form." }
+        {
+          "right": "The city has been investing in public transport since 2016.",
+          "note": "Activity continuing to now, with **since**."
+        },
+        {
+          "right": "Researchers have been monitoring air quality for three years.",
+          "note": "**for** + length of time, still ongoing."
+        },
+        {
+          "right": "I've been reading the same report all morning.",
+          "note": "Duration emphasised, not completion."
+        },
+        {
+          "right": "She has been working here since she graduated.",
+          "wrong": "She is working here since she graduated.",
+          "note": "**since** + starting point requires a perfect form."
+        }
       ]
     },
     {
@@ -31,12 +49,32 @@
         "A common Vietnamese-learner error is to answer a *how long* question with the present simple or the present continuous. Both sound wrong in English because the period reaches the present moment."
       ],
       "table": {
-        "headers": ["Time expression", "Meaning", "Example"],
+        "headers": [
+          "Time expression",
+          "Meaning",
+          "Example"
+        ],
         "rows": [
-          ["for three years", "a length of time", "They have been negotiating for three years."],
-          ["since 2018", "a starting point", "The plant has been operating since 2018."],
-          ["all day / all week", "the whole period up to now", "It has been raining all day."],
-          ["lately / recently", "in the recent period", "Prices have been climbing recently."]
+          [
+            "for three years",
+            "a length of time",
+            "They have been negotiating for three years."
+          ],
+          [
+            "since 2018",
+            "a starting point",
+            "The plant has been operating since 2018."
+          ],
+          [
+            "all day / all week",
+            "the whole period up to now",
+            "It has been raining all day."
+          ],
+          [
+            "lately / recently",
+            "in the recent period",
+            "Prices have been climbing recently."
+          ]
         ]
       }
     },
@@ -48,10 +86,24 @@
         "With *just* and *already*, the simple form is normal because the result is the point: *She has just finished the proposal.*"
       ],
       "examples": [
-        { "right": "I've been painting the flat, so the whole place smells of paint.", "note": "Recent activity with a visible present effect." },
-        { "right": "I've painted the flat — it's ready for the furniture.", "note": "Completed result." },
-        { "right": "They've been building the new bridge for two years.", "wrong": "They've built the new bridge for two years.", "note": "**for two years** with an unfinished project needs the continuous." },
-        { "right": "She has just finished the proposal.", "wrong": "She has just been finishing the proposal.", "note": "**just** + completed result → simple form." }
+        {
+          "right": "I've been painting the flat, so the whole place smells of paint.",
+          "note": "Recent activity with a visible present effect."
+        },
+        {
+          "right": "I've painted the flat — it's ready for the furniture.",
+          "note": "Completed result."
+        },
+        {
+          "right": "They've been building the new bridge for two years.",
+          "wrong": "They've built the new bridge for two years.",
+          "note": "**for two years** with an unfinished project needs the continuous."
+        },
+        {
+          "right": "She has just finished the proposal.",
+          "wrong": "She has just been finishing the proposal.",
+          "note": "**just** + completed result → simple form."
+        }
       ]
     },
     {
@@ -62,9 +114,19 @@
         "Do not use it for single completed events. *I've been breaking my leg* is impossible; a broken leg is a result, so say *I've broken my leg*."
       ],
       "examples": [
-        { "right": "The streets are wet — it has been raining.", "note": "Visible evidence explained by a recent activity." },
-        { "right": "You look exhausted. Have you been working all night?", "note": "Question form of the same pattern." },
-        { "right": "I've broken my leg, so I can't play on Saturday.", "wrong": "I've been breaking my leg, so I can't play on Saturday.", "note": "A single completed event with a result → simple form." }
+        {
+          "right": "The streets are wet — it has been raining.",
+          "note": "Visible evidence explained by a recent activity."
+        },
+        {
+          "right": "You look exhausted. Have you been working all night?",
+          "note": "Question form of the same pattern."
+        },
+        {
+          "right": "I've broken my leg, so I can't play on Saturday.",
+          "wrong": "I've been breaking my leg, so I can't play on Saturday.",
+          "note": "A single completed event with a result → simple form."
+        }
       ]
     },
     {
@@ -75,9 +137,19 @@
         "In formal writing, the continuous can sound informal if overused. One or two instances per paragraph create a sense of process; five make the essay feel like a diary."
       ],
       "examples": [
-        { "right": "The committee has known about the risk for months.", "wrong": "The committee has been knowing about the risk for months.", "note": "**know** is stative — simple form only." },
-        { "right": "The region has been experiencing unusually dry winters.", "note": "**experience** works in the continuous." },
-        { "right": "The building has belonged to the university since 1975.", "note": "**belong** is stative." }
+        {
+          "right": "The committee has known about the risk for months.",
+          "wrong": "The committee has been knowing about the risk for months.",
+          "note": "**know** is stative — simple form only."
+        },
+        {
+          "right": "The region has been experiencing unusually dry winters.",
+          "note": "**experience** works in the continuous."
+        },
+        {
+          "right": "The building has belonged to the university since 1975.",
+          "note": "**belong** is stative."
+        }
       ]
     }
   ],
@@ -120,12 +192,12 @@
       "type": "mcq",
       "question": "Which sentence uses a state verb correctly with 'since'?",
       "options": [
-        "I have been knowing her since 2015.",
         "I have known her since 2015.",
-        "I am knowing her since 2015.",
-        "I know her since 2015."
+        "I know her since 2015.",
+        "I have been knowing her since 2015.",
+        "I am knowing her since 2015."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "**know** là stative verb nên dùng **present perfect simple**, không dùng tiếp diễn."
     },
     {
@@ -135,8 +207,8 @@
       "options": [
         "I have written three chapters.",
         "I have been writing all morning.",
-        "I wrote a chapter yesterday.",
-        "I will write a chapter tomorrow."
+        "I will write a chapter tomorrow.",
+        "I wrote a chapter yesterday."
       ],
       "answerIndex": 1,
       "explanation": "**have been writing all morning** nhấn mạnh thời lượng của hoạt động, không nhấn mạnh kết quả."
@@ -145,8 +217,13 @@
       "id": "ex3",
       "type": "mcq",
       "question": "The pavement is wet. Which sentence explains it best?",
-      "options": ["It rained.", "It has been raining.", "It rains.", "It was raining tomorrow."],
-      "answerIndex": 1,
+      "options": [
+        "It was raining tomorrow.",
+        "It rained.",
+        "It rains.",
+        "It has been raining."
+      ],
+      "answerIndex": 3,
       "explanation": "Hoạt động vừa diễn ra và để lại dấu hiệu trước mắt → **present perfect continuous**."
     },
     {
@@ -155,11 +232,11 @@
       "question": "Choose the sentence with the correct time preposition.",
       "options": [
         "They have been negotiating since three years.",
+        "They negotiate for three years.",
         "They have been negotiating for three years.",
-        "They are negotiating since three years.",
-        "They negotiate for three years."
+        "They are negotiating since three years."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "**for** + khoảng thời gian; **since** + mốc thời điểm."
     },
     {
@@ -168,18 +245,20 @@
       "question": "Which sentence reports a finished result?",
       "options": [
         "She has been finishing the report.",
-        "She has finished the report.",
         "She is finishing the report.",
-        "She finishes the report."
+        "She finishes the report.",
+        "She has finished the report."
       ],
-      "answerIndex": 1,
+      "answerIndex": 3,
       "explanation": "Kết quả đã hoàn tất dùng **present perfect simple**."
     },
     {
       "id": "ex6",
       "type": "gap",
       "question": "House prices ___ (rise) steadily since 2016.",
-      "answers": ["have been rising"],
+      "answers": [
+        "have been rising"
+      ],
       "hint": "since 2016 + xu hướng còn tiếp diễn",
       "explanation": "Xu hướng bắt đầu năm 2016 và vẫn tiếp tục → present perfect continuous số nhiều."
     },
@@ -187,7 +266,9 @@
       "id": "ex7",
       "type": "gap",
       "question": "I ___ (work) on this essay for four hours and I still have two paragraphs to go.",
-      "answers": ["have been working"],
+      "answers": [
+        "have been working"
+      ],
       "hint": "for four hours + vẫn chưa xong",
       "explanation": "Hoạt động kéo dài và chưa hoàn tất → present perfect continuous."
     },
@@ -195,7 +276,9 @@
       "id": "ex8",
       "type": "gap",
       "question": "The research team ___ (collect) data since January, and the sample now covers 2,000 households.",
-      "answers": ["has been collecting"],
+      "answers": [
+        "has been collecting"
+      ],
       "hint": "since January",
       "explanation": "Chủ ngữ số ít **team** + hoạt động kéo dài → **has been collecting**."
     },
@@ -203,7 +286,9 @@
       "id": "ex9",
       "type": "gap",
       "question": "Sorry for the delay — we ___ (discuss) your proposal all morning.",
-      "answers": ["have been discussing"],
+      "answers": [
+        "have been discussing"
+      ],
       "hint": "all morning",
       "explanation": "**all morning** nhấn mạnh thời lượng của hoạt động vừa diễn ra."
     },
@@ -211,7 +296,9 @@
       "id": "ex10",
       "type": "gap",
       "question": "The government ___ (know) about the shortage for months but has not acted.",
-      "answers": ["has known"],
+      "answers": [
+        "has known"
+      ],
       "hint": "know là stative verb",
       "explanation": "**know** không có dạng tiếp diễn → present perfect simple."
     }

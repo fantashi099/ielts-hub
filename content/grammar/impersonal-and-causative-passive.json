@@ -4,7 +4,10 @@
   "titleVi": "Bị động khách quan và bị động nhờ vả",
   "level": "C1",
   "topic": "passive",
-  "bookUnits": [45, 46],
+  "bookUnits": [
+    45,
+    46
+  ],
   "bandFocus": "8.0",
   "summary": "Hai cấu trúc bị động đưa band lên 8.0: người ta nói rằng (it is said that) và nhờ người khác làm (have something done).",
   "whyItMatters": "Đây là hai cấu trúc đặc trưng của văn phong học thuật band 8.0. *It is widely believed that* giúp bạn nêu quan điểm chung mà không quy cho ai, còn *have something done* nén cả một câu dài thành bốn từ. Không dùng được chúng, bài viết của bạn vẫn đúng ngữ pháp nhưng nghe rất giống văn nói.",
@@ -17,12 +20,27 @@
         "The choice between them is partly rhythm. The **it**-pattern is better when the clause is long or already contains a that-clause; the **subject**-pattern gives you a short, punchy sentence and reads slightly more confident."
       ],
       "table": {
-        "headers": ["Impersonal it-pattern", "Subject + passive + to-infinitive"],
+        "headers": [
+          "Impersonal it-pattern",
+          "Subject + passive + to-infinitive"
+        ],
         "rows": [
-          ["It is said that the drug reduces symptoms.", "The drug is said to reduce symptoms."],
-          ["It is thought that the two events are linked.", "The two events are thought to be linked."],
-          ["It is expected that prices will fall.", "Prices are expected to fall."],
-          ["It is understood that the talks have failed.", "The talks are understood to have failed."]
+          [
+            "It is said that the drug reduces symptoms.",
+            "The drug is said to reduce symptoms."
+          ],
+          [
+            "It is thought that the two events are linked.",
+            "The two events are thought to be linked."
+          ],
+          [
+            "It is expected that prices will fall.",
+            "Prices are expected to fall."
+          ],
+          [
+            "It is understood that the talks have failed.",
+            "The talks are understood to have failed."
+          ]
         ]
       }
     },
@@ -34,9 +52,19 @@
         "The same logic applies to states: *The building is thought to be unsafe* (now) versus *The building is thought to have been unsafe* (at the time of the fire)."
       ],
       "examples": [
-        { "right": "The company is reported to be losing millions.", "wrong": "The company is reported to lose millions.", "note": "An ongoing situation takes **to be + -ing**, not the simple infinitive." },
-        { "right": "She is believed to have left the country in March.", "note": "Earlier event → **to have + past participle**." },
-        { "right": "The manuscript is said to have been written in the twelfth century.", "note": "Earlier event plus passive → **to have been + past participle**." }
+        {
+          "right": "The company is reported to be losing millions.",
+          "wrong": "The company is reported to lose millions.",
+          "note": "An ongoing situation takes **to be + -ing**, not the simple infinitive."
+        },
+        {
+          "right": "She is believed to have left the country in March.",
+          "note": "Earlier event → **to have + past participle**."
+        },
+        {
+          "right": "The manuscript is said to have been written in the twelfth century.",
+          "note": "Earlier event plus passive → **to have been + past participle**."
+        }
       ]
     },
     {
@@ -47,9 +75,18 @@
         "For an expectation that was not fulfilled, add the perfect infinitive: *The train was supposed to have arrived an hour ago.*"
       ],
       "examples": [
-        { "right": "The monument is supposed to be the oldest in the region.", "note": "General belief — people say so." },
-        { "right": "The assignment is supposed to have been submitted last Friday.", "note": "Unfulfilled expectation in the past." },
-        { "right": "Passengers are not supposed to use mobile phones during take-off.", "note": "Prohibition, not belief." }
+        {
+          "right": "The monument is supposed to be the oldest in the region.",
+          "note": "General belief — people say so."
+        },
+        {
+          "right": "The assignment is supposed to have been submitted last Friday.",
+          "note": "Unfulfilled expectation in the past."
+        },
+        {
+          "right": "Passengers are not supposed to use mobile phones during take-off.",
+          "note": "Prohibition, not belief."
+        }
       ]
     },
     {
@@ -60,12 +97,32 @@
         "**get** is more informal and more common in speech: *I got my laptop repaired.* Do not confuse the causative with the past perfect — *I had repaired my laptop* means I did it myself, *I had my laptop repaired* means someone else did it."
       ],
       "table": {
-        "headers": ["Meaning", "Form", "Example"],
+        "headers": [
+          "Meaning",
+          "Form",
+          "Example"
+        ],
         "rows": [
-          ["arrange a service", "have + object + past participle", "She had the report translated."],
-          ["same, informal", "get + object + past participle", "He got his bike fixed."],
-          ["something bad happened", "have + object + past participle", "They had their passports stolen."],
-          ["did it yourself", "past perfect or past simple", "She had translated the report herself."]
+          [
+            "arrange a service",
+            "have + object + past participle",
+            "She had the report translated."
+          ],
+          [
+            "same, informal",
+            "get + object + past participle",
+            "He got his bike fixed."
+          ],
+          [
+            "something bad happened",
+            "have + object + past participle",
+            "They had their passports stolen."
+          ],
+          [
+            "did it yourself",
+            "past perfect or past simple",
+            "She had translated the report herself."
+          ]
         ]
       }
     },
@@ -77,9 +134,18 @@
         "Keep the object and the participle adjacent. Long objects read badly: *They had the house that they bought last year painted* is grammatical but heavy — split it into two sentences."
       ],
       "examples": [
-        { "right": "The council had the unsafe bridge closed to traffic.", "note": "Arranged action: officials caused the closure." },
-        { "right": "Several families had their homes flooded after the storm.", "note": "Misfortune: they did not arrange anything." },
-        { "right": "You should have your thesis proofread before submission.", "note": "Causative in a modal frame — very common advice in academic contexts." }
+        {
+          "right": "The council had the unsafe bridge closed to traffic.",
+          "note": "Arranged action: officials caused the closure."
+        },
+        {
+          "right": "Several families had their homes flooded after the storm.",
+          "note": "Misfortune: they did not arrange anything."
+        },
+        {
+          "right": "You should have your thesis proofread before submission.",
+          "note": "Causative in a modal frame — very common advice in academic contexts."
+        }
       ]
     }
   ],
@@ -121,39 +187,64 @@
       "id": "ex1",
       "type": "mcq",
       "question": "The new stadium ___ to have cost more than two billion dollars.",
-      "options": ["is believed", "believes", "is believing", "has believed"],
-      "answerIndex": 0,
+      "options": [
+        "believes",
+        "is believing",
+        "is believed",
+        "has believed"
+      ],
+      "answerIndex": 2,
       "explanation": "Cấu trúc **subject + be + believed + to have done** cho một sự việc đã xảy ra trong quá khứ."
     },
     {
       "id": "ex2",
       "type": "mcq",
       "question": "___ that the two countries will sign the treaty this week.",
-      "options": ["It is expected", "It expects", "It is expecting", "There is expected"],
-      "answerIndex": 0,
+      "options": [
+        "It is expecting",
+        "It expects",
+        "There is expected",
+        "It is expected"
+      ],
+      "answerIndex": 3,
       "explanation": "Mẫu **It is expected that + mệnh đề** là bị động khách quan; *it* không phải chủ ngữ hành động nên không chia chủ động."
     },
     {
       "id": "ex3",
       "type": "mcq",
       "question": "We ___ the kitchen redecorated while we were away on holiday.",
-      "options": ["had", "did", "made", "let"],
-      "answerIndex": 0,
+      "options": [
+        "made",
+        "had",
+        "let",
+        "did"
+      ],
+      "answerIndex": 1,
       "explanation": "**have + tân ngữ + V3** diễn tả việc nhờ người khác làm; *make/let* đi với động từ nguyên mẫu, không đi với quá khứ phân từ."
     },
     {
       "id": "ex4",
       "type": "mcq",
       "question": "Which sentence means that someone else cut his hair?",
-      "options": ["He cut his hair.", "He had his hair cut.", "He had cut his hair.", "He was cutting his hair."],
-      "answerIndex": 1,
+      "options": [
+        "He cut his hair.",
+        "He had cut his hair.",
+        "He had his hair cut.",
+        "He was cutting his hair."
+      ],
+      "answerIndex": 2,
       "explanation": "Chỉ **had his hair cut** (have + tân ngữ + V3) mới mang nghĩa nhờ người khác cắt; *had cut* là thì quá khứ hoàn thành."
     },
     {
       "id": "ex5",
       "type": "mcq",
       "question": "The witness ___ to have left the country before the trial began.",
-      "options": ["is alleged", "alleges", "is alleging", "has alleged"],
+      "options": [
+        "is alleged",
+        "is alleging",
+        "alleges",
+        "has alleged"
+      ],
       "answerIndex": 0,
       "explanation": "**is alleged to have left** = người ta cáo buộc rằng nhân chứng đã rời đi; *allege* ở đây phải là bị động khách quan."
     },
@@ -161,7 +252,9 @@
       "id": "ex6",
       "type": "gap",
       "question": "The minister ___ (report) to be considering a change in policy.",
-      "answers": ["is reported"],
+      "answers": [
+        "is reported"
+      ],
       "hint": "subject + passive + to be -ing",
       "explanation": "Hiện tại, đang diễn ra → **is reported to be considering**."
     },
@@ -169,7 +262,9 @@
       "id": "ex7",
       "type": "gap",
       "question": "The painting ___ (believe) to have been stolen in 1998.",
-      "answers": ["is believed"],
+      "answers": [
+        "is believed"
+      ],
       "hint": "impersonal passive, present",
       "explanation": "Niềm tin hiện tại về một sự việc quá khứ: **is believed to have been stolen**."
     },
@@ -177,7 +272,9 @@
       "id": "ex8",
       "type": "gap",
       "question": "I must have my eyes ___ (test) before I renew my driving licence.",
-      "answers": ["tested"],
+      "answers": [
+        "tested"
+      ],
       "hint": "have + object + ?",
       "explanation": "Khung nhờ vả cần quá khứ phân từ: **have my eyes tested**."
     },
@@ -185,7 +282,9 @@
       "id": "ex9",
       "type": "gap",
       "question": "They ___ their car stolen while they were staying in Da Lat.",
-      "answers": ["had"],
+      "answers": [
+        "had"
+      ],
       "hint": "misfortune meaning",
       "explanation": "Nghĩa *bị* tai họa: **had their car stolen**, không phải *stole*."
     },
@@ -193,7 +292,9 @@
       "id": "ex10",
       "type": "gap",
       "question": "There ___ (say) to be a serious shortage of skilled workers.",
-      "answers": ["is said"],
+      "answers": [
+        "is said"
+      ],
       "hint": "there is said to be",
       "explanation": "Khung cố định **There is said to be + cụm danh từ số ít**, tương đương *People say there is...*."
     }

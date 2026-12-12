@@ -4,7 +4,10 @@
   "titleVi": "Từ thay thế: this, that, such và it",
   "level": "B2",
   "topic": "pronouns-determiners",
-  "bookUnits": [84, 85],
+  "bookUnits": [
+    84,
+    85
+  ],
   "bandFocus": "8.0",
   "summary": "Cách nối câu bằng this/that, dùng such đúng vị trí, và cấu trúc that of/those who để so sánh học thuật.",
   "whyItMatters": "Cohesion là một trong bốn tiêu chí chấm Writing, và *this* là công cụ nối câu mạnh nhất mà người học bỏ sót. Ở band 7, bài viết thường lặp danh từ; ở band 8, người viết dùng *This suggests that...*, *Such measures...*, *than that of...*. Ngoài ra *such a* và *that of* là hai cấu trúc bị dùng sai nhiều nhất trong câu so sánh.",
@@ -18,13 +21,37 @@
         "Do not use *it* for a whole clause. *It* needs a specific noun antecedent: *The report was published last week. It was widely criticised.* (*it* = the report). *The report was published late. It caused delays* is ambiguous — use *This caused delays.*"
       ],
       "table": {
-        "headers": ["Pronoun", "Refers to", "Example"],
+        "headers": [
+          "Pronoun",
+          "Refers to",
+          "Example"
+        ],
         "rows": [
-          ["it", "a specific noun", "The policy failed. It had been poorly designed."],
-          ["this", "the previous clause or idea", "Fares rose by 30%. This reduced demand."],
-          ["this + noun", "the idea, named", "This increase reduced demand."],
-          ["that", "a more distant idea", "That was the assumption behind the old model."],
-          ["these / those", "plural ideas or nouns", "These findings challenge earlier work."]
+          [
+            "it",
+            "a specific noun",
+            "The policy failed. It had been poorly designed."
+          ],
+          [
+            "this",
+            "the previous clause or idea",
+            "Fares rose by 30%. This reduced demand."
+          ],
+          [
+            "this + noun",
+            "the idea, named",
+            "This increase reduced demand."
+          ],
+          [
+            "that",
+            "a more distant idea",
+            "That was the assumption behind the old model."
+          ],
+          [
+            "these / those",
+            "plural ideas or nouns",
+            "These findings challenge earlier work."
+          ]
         ]
       }
     },
@@ -36,9 +63,19 @@
         "**such that** introduces a result: *The demand was such that prices doubled within a year.* This is a formal structure worth using once in an essay — not twice."
       ],
       "examples": [
-        { "right": "It was such a difficult decision that she postponed it.", "wrong": "It was a such difficult decision that she postponed it.", "note": "**such a + adj + noun**; mạo từ đứng sau *such*." },
-        { "right": "Such policies often fail in rural areas.", "note": "Số nhiều: *such* + danh từ, không có *a*." },
-        { "right": "The shortage was such that hospitals cancelled operations.", "note": "**such that** = kết quả." }
+        {
+          "right": "It was such a difficult decision that she postponed it.",
+          "wrong": "It was a such difficult decision that she postponed it.",
+          "note": "**such a + adj + noun**; mạo từ đứng sau *such*."
+        },
+        {
+          "right": "Such policies often fail in rural areas.",
+          "note": "Số nhiều: *such* + danh từ, không có *a*."
+        },
+        {
+          "right": "The shortage was such that hospitals cancelled operations.",
+          "note": "**such that** = kết quả."
+        }
       ]
     },
     {
@@ -49,12 +86,27 @@
         "This structure is a marker of band-8 comparison. It appears constantly in Task 1: *The figure for graduates was similar to that for diploma holders.*"
       ],
       "table": {
-        "headers": ["Wrong", "Right"],
+        "headers": [
+          "Wrong",
+          "Right"
+        ],
         "rows": [
-          ["The population of Hanoi is bigger than Osaka.", "The population of Hanoi is bigger than that of Osaka."],
-          ["Salaries in Japan are higher than Vietnam.", "Salaries in Japan are higher than those in Vietnam."],
-          ["The rate in 2020 was double 2010.", "The rate in 2020 was double that in 2010."],
-          ["Students in cities do better than rural areas.", "Students in cities do better than those in rural areas."]
+          [
+            "The population of Hanoi is bigger than Osaka.",
+            "The population of Hanoi is bigger than that of Osaka."
+          ],
+          [
+            "Salaries in Japan are higher than Vietnam.",
+            "Salaries in Japan are higher than those in Vietnam."
+          ],
+          [
+            "The rate in 2020 was double 2010.",
+            "The rate in 2020 was double that in 2010."
+          ],
+          [
+            "Students in cities do better than rural areas.",
+            "Students in cities do better than those in rural areas."
+          ]
         ]
       }
     },
@@ -66,9 +118,19 @@
         "For agreement, use **so + auxiliary + subject** and **neither/nor + auxiliary + subject**: *Japan faces an ageing population; so does Germany.* *The north has no reserves, and neither has the south.* **as does / as did** is the formal written variant: *Denmark taxes emissions, as does Sweden.*"
       ],
       "examples": [
-        { "right": "The outcome was the same as last year.", "wrong": "The outcome was the same like last year.", "note": "**the same as**." },
-        { "right": "Norway subsidises electric cars; so does China.", "note": "**so + aux + subject** for agreement." },
-        { "right": "Both reports reach similar conclusions, as does the latest study.", "note": "*as does* — formal written agreement." }
+        {
+          "right": "The outcome was the same as last year.",
+          "wrong": "The outcome was the same like last year.",
+          "note": "**the same as**."
+        },
+        {
+          "right": "Norway subsidises electric cars; so does China.",
+          "note": "**so + aux + subject** for agreement."
+        },
+        {
+          "right": "Both reports reach similar conclusions, as does the latest study.",
+          "note": "*as does* — formal written agreement."
+        }
       ]
     },
     {
@@ -79,9 +141,19 @@
         "Notice that every referring word has a clear antecedent within one or two sentences. Vague reference — a *this* with no identifiable antecedent — is a cohesion error, and examiners mark it as such."
       ],
       "examples": [
-        { "right": "Enrolment rose by 12%. This increase was concentrated in vocational courses.", "note": "*This increase* names the antecedent precisely." },
-        { "right": "The two schemes differ in cost. The former relies on public funding.", "note": "*the former* = the first of two mentioned." },
-        { "right": "Few countries have met the target; neither has Vietnam.", "wrong": "Few countries have met the target; so hasn't Vietnam.", "note": "Câu phủ định dùng **neither/nor**, không dùng *so*." }
+        {
+          "right": "Enrolment rose by 12%. This increase was concentrated in vocational courses.",
+          "note": "*This increase* names the antecedent precisely."
+        },
+        {
+          "right": "The two schemes differ in cost. The former relies on public funding.",
+          "note": "*the former* = the first of two mentioned."
+        },
+        {
+          "right": "Few countries have met the target; neither has Vietnam.",
+          "wrong": "Few countries have met the target; so hasn't Vietnam.",
+          "note": "Câu phủ định dùng **neither/nor**, không dùng *so*."
+        }
       ]
     }
   ],
@@ -123,32 +195,52 @@
       "id": "ex1",
       "type": "mcq",
       "question": "House prices have doubled in five years. ___ has made renting unaffordable for many.",
-      "options": ["It", "This", "That of", "Such"],
-      "answerIndex": 1,
+      "options": [
+        "This",
+        "Such",
+        "It",
+        "That of"
+      ],
+      "answerIndex": 0,
       "explanation": "Tiền ngữ là cả mệnh đề → dùng **This**."
     },
     {
       "id": "ex2",
       "type": "mcq",
       "question": "It was ___ difficult exam that half the candidates failed.",
-      "options": ["a such", "such a", "so a", "such"],
-      "answerIndex": 1,
+      "options": [
+        "such",
+        "a such",
+        "so a",
+        "such a"
+      ],
+      "answerIndex": 3,
       "explanation": "**such a + adj + danh từ số ít**: *such a difficult exam*."
     },
     {
       "id": "ex3",
       "type": "mcq",
       "question": "The literacy rate in the capital is higher than ___ in rural provinces.",
-      "options": ["it", "that", "this", "those"],
-      "answerIndex": 1,
+      "options": [
+        "that",
+        "those",
+        "this",
+        "it"
+      ],
+      "answerIndex": 0,
       "explanation": "*rate* số ít → dùng **that** thay cho danh từ đã nhắc: *than that in rural provinces*."
     },
     {
       "id": "ex4",
       "type": "mcq",
       "question": "Japan has an ageing population, and ___ Germany.",
-      "options": ["so has", "so does", "neither has", "also has"],
-      "answerIndex": 0,
+      "options": [
+        "neither has",
+        "so does",
+        "so has",
+        "also has"
+      ],
+      "answerIndex": 2,
       "explanation": "Động từ *has* ở câu trước → **so has Germany** (so + trợ động từ + chủ ngữ)."
     },
     {
@@ -168,7 +260,9 @@
       "id": "ex6",
       "type": "gap",
       "question": "Two proposals were discussed. The former was cheaper; ___ latter was more effective.",
-      "answers": ["the"],
+      "answers": [
+        "the"
+      ],
       "hint": "fixed pair",
       "explanation": "Cặp cố định **the former ... the latter**."
     },
@@ -176,7 +270,9 @@
       "id": "ex7",
       "type": "gap",
       "question": "Salaries in the city are much higher than ___ in the countryside.",
-      "answers": ["those"],
+      "answers": [
+        "those"
+      ],
       "hint": "plural substitute",
       "explanation": "*salaries* số nhiều → dùng **those**."
     },
@@ -184,7 +280,9 @@
       "id": "ex8",
       "type": "gap",
       "question": "The government introduced subsidies ___ as grants for first-time buyers.",
-      "answers": ["such"],
+      "answers": [
+        "such"
+      ],
       "hint": "___ as = for example",
       "explanation": "**such as** dùng để nêu ví dụ."
     },
@@ -192,7 +290,9 @@
       "id": "ex9",
       "type": "gap",
       "question": "Demand was ___ that factories ran three shifts.",
-      "answers": ["such"],
+      "answers": [
+        "such"
+      ],
       "hint": "___ that = result",
       "explanation": "**such that** diễn tả kết quả."
     },
@@ -200,7 +300,10 @@
       "id": "ex10",
       "type": "gap",
       "question": "Few countries met the target, and ___ did Vietnam.",
-      "answers": ["neither", "nor"],
+      "answers": [
+        "neither",
+        "nor"
+      ],
       "hint": "negative agreement",
       "explanation": "Câu phủ định dùng **neither/nor + trợ động từ + chủ ngữ**."
     }
