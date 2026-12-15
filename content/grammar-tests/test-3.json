@@ -1,0 +1,609 @@
+{
+  "slug": "test-3",
+  "number": 3,
+  "title": "Grammar Final Test 3 — Complex Structures & Clauses",
+  "titleVi": "Final Test 3 — Chuyên sâu câu phức & cấu trúc Band 7.5",
+  "level": "B2–C1",
+  "bandTarget": "7.5",
+  "timeMinutes": 35,
+  "description": "Tập trung nâng điểm Grammatical Range ở mức Band 7.5: kết hợp mệnh đề quan hệ rút gọn, mệnh đề phân từ, câu điều kiện hỗn hợp, bị động khách quan và liên từ nâng cao trên đủ 16 nhóm ngữ pháp.",
+  "focus": "Câu phức nhiều tầng, rút gọn mệnh đề, câu điều kiện nâng cao, bị động học thuật và phép liên kết",
+  "questions": [
+    {
+      "id": "ft3-q01",
+      "type": "mcq",
+      "topic": "relative-clauses",
+      "lessonSlug": "non-defining-relative-clauses",
+      "level": "C1",
+      "question": "The report surveyed 400 small firms, over half of ___ struggled to obtain low-interest loans.",
+      "options": [
+        "them",
+        "whom",
+        "which",
+        "that"
+      ],
+      "answerIndex": 2,
+      "explanation": "A quantifier + preposition in a non-defining relative clause for things requires **of which** (*over half of which*). Using *of them* would create a comma splice."
+    },
+    {
+      "id": "ft3-q02",
+      "type": "mcq",
+      "topic": "clauses",
+      "lessonSlug": "participle-clauses",
+      "level": "C1",
+      "question": "___ into account the high maintenance costs, the municipality decided to lease rather than buy the buses.",
+      "options": [
+        "Taking",
+        "Taken",
+        "To taking",
+        "Having been taken"
+      ],
+      "answerIndex": 0,
+      "explanation": "The subject (*the municipality*) actively performs the action of considering costs → active present participle **Taking** (*Taking into account...*)."
+    },
+    {
+      "id": "ft3-q03",
+      "type": "gap",
+      "topic": "conditionals",
+      "lessonSlug": "third-conditional-and-mixed",
+      "level": "C1",
+      "question": "Had the planners ___ (consult) local commuters earlier, the bus network would have been far more efficient.",
+      "answers": [
+        "consulted"
+      ],
+      "hint": "inverted third conditional (Had + S + V3)",
+      "explanation": "Inverted third conditional drops *if*: **Had + subject + past participle** (`Had the planners consulted...`)."
+    },
+    {
+      "id": "ft3-q04",
+      "type": "mcq",
+      "topic": "tenses",
+      "lessonSlug": "future-perfect-and-future-continuous",
+      "level": "C1",
+      "question": "This time next year, engineers ___ the underwater tunnel connecting the two islands.",
+      "options": [
+        "will have construct",
+        "will be constructing",
+        "constructed",
+        "are going to be construct"
+      ],
+      "answerIndex": 1,
+      "explanation": "**This time next year** pinpoints an action in progress at a specific future moment → **future continuous** (`will be constructing`)."
+    },
+    {
+      "id": "ft3-q05",
+      "type": "mcq",
+      "topic": "passive",
+      "lessonSlug": "impersonal-and-causative-passive",
+      "level": "C1",
+      "question": "Early childhood nutrition is widely thought ___ a decisive impact on adult cognitive performance.",
+      "options": [
+        "that it has",
+        "having",
+        "has",
+        "to have"
+      ],
+      "answerIndex": 3,
+      "explanation": "The personal passive reporting structure takes a **to-infinitive**: *is thought **to have*** (whereas *It is thought* takes a *that*-clause)."
+    },
+    {
+      "id": "ft3-q06",
+      "type": "gap",
+      "topic": "conjunctions",
+      "lessonSlug": "condition-and-concession-linkers",
+      "level": "C1",
+      "question": "Even ___ tuition were completely free, low-income students would still face heavy living expenses.",
+      "answers": [
+        "if"
+      ],
+      "hint": "hypothetical concession: Even ___",
+      "explanation": "**Even if** introduces a hypothetical concession (*whether or not this condition happens*)."
+    },
+    {
+      "id": "ft3-q07",
+      "type": "mcq",
+      "topic": "modals",
+      "lessonSlug": "modal-perfects-past-speculation",
+      "level": "C1",
+      "question": "The ancient irrigation system ___ required sophisticated engineering knowledge, judging by the stone channels that survive today.",
+      "options": [
+        "must have",
+        "should have",
+        "needn't have",
+        "would rather have"
+      ],
+      "answerIndex": 0,
+      "explanation": "**must have + past participle** expresses a near-certain logical deduction about the past based on present evidence."
+    },
+    {
+      "id": "ft3-q08",
+      "type": "mcq",
+      "topic": "verb-patterns",
+      "lessonSlug": "gerund-vs-infinitive",
+      "level": "B2",
+      "question": "The ministry stopped ___ coal subsidies in 2021 in order to redirect funding towards wind farms.",
+      "options": [
+        "to pay",
+        "paying",
+        "pay",
+        "paid"
+      ],
+      "answerIndex": 1,
+      "explanation": "**stop + -ing** (`stopped paying`) means *cease doing an activity*. *stop + to-infinitive* means *pause in order to do something else*."
+    },
+    {
+      "id": "ft3-q09",
+      "type": "gap",
+      "topic": "tenses",
+      "lessonSlug": "present-perfect-vs-past-simple",
+      "level": "B2",
+      "question": "Although online retail ___ (grow) slowly in the early 2000s, mobile commerce has transformed shopping habits since 2015.",
+      "answers": [
+        "grew"
+      ],
+      "hint": "finished past decade ('in the early 2000s')",
+      "explanation": "**In the early 2000s** is a completed past period → **past simple** (`grew`), contrasting with *has transformed since 2015*."
+    },
+    {
+      "id": "ft3-q10",
+      "type": "mcq",
+      "topic": "word-order",
+      "lessonSlug": "emphasis-and-inversion",
+      "level": "C1",
+      "question": "Only after the independent audit was published ___ to reform its financial controls.",
+      "options": [
+        "the bank agreed",
+        "agreed the bank",
+        "did the bank agree",
+        "the bank did agree"
+      ],
+      "answerIndex": 2,
+      "explanation": "When **Only after + clause** starts a sentence, the **main clause** must invert: **did the bank agree**."
+    },
+    {
+      "id": "ft3-q11",
+      "type": "mcq",
+      "topic": "articles-nouns",
+      "lessonSlug": "articles-advanced-zero-article",
+      "level": "C1",
+      "question": "___ unemployed often find it harder to re-enter the labour market after an economic downturn.",
+      "options": [
+        "A",
+        "An",
+        "— (no article)",
+        "The"
+      ],
+      "answerIndex": 3,
+      "explanation": "**The + adjective** (`The unemployed`, *the elderly*, *the wealthy*) refers to a whole social group and takes a plural verb (*find*)."
+    },
+    {
+      "id": "ft3-q12",
+      "type": "gap",
+      "topic": "prepositions",
+      "lessonSlug": "dependent-prepositions",
+      "level": "B2",
+      "question": "Many rural economies remain heavily reliant ___ seasonal agriculture and tourism.",
+      "answers": [
+        "on",
+        "upon"
+      ],
+      "hint": "reliant + preposition",
+      "explanation": "**reliant on** (or *dependent on / reliant upon*) is the exact academic collocation."
+    },
+    {
+      "id": "ft3-q13",
+      "type": "mcq",
+      "topic": "pronouns-determiners",
+      "lessonSlug": "referencing-this-that-such",
+      "level": "B2",
+      "question": "Urban heat islands can raise night-time temperatures by 4°C; ___ conditions pose serious risks to older residents.",
+      "options": [
+        "such",
+        "so",
+        "this",
+        "it"
+      ],
+      "answerIndex": 0,
+      "explanation": "**such + plural noun** (`such conditions`) refers cleanly back to the situation just described without needing *a/an*."
+    },
+    {
+      "id": "ft3-q14",
+      "type": "mcq",
+      "topic": "comparison",
+      "lessonSlug": "comparatives-and-much-far",
+      "level": "B1",
+      "question": "The longer governments delay climate adaptation, ___ the economic recovery will become.",
+      "options": [
+        "the most expensive",
+        "the more expensive",
+        "more expensive",
+        "as expensive as"
+      ],
+      "answerIndex": 1,
+      "explanation": "Double comparatives follow the pattern **The + comparative..., the + comparative...**: *The longer..., the more expensive...*."
+    },
+    {
+      "id": "ft3-q15",
+      "type": "gap",
+      "topic": "reported-speech",
+      "lessonSlug": "reported-questions-and-commands",
+      "level": "B2",
+      "question": "Journalists asked the spokesperson ___ the factory had met national safety standards.",
+      "answers": [
+        "whether",
+        "if"
+      ],
+      "hint": "reporting a yes/no question",
+      "explanation": "Reported yes/no questions use **whether** (preferred in formal writing) or **if**, with statement word order."
+    },
+    {
+      "id": "ft3-q16",
+      "type": "mcq",
+      "topic": "adjectives-adverbs",
+      "lessonSlug": "adverbs-and-adverb-placement",
+      "level": "B2",
+      "question": "Although the vaccine trial looked promising initially, the results were ___ inconclusive.",
+      "options": [
+        "high",
+        "height",
+        "largely",
+        "large"
+      ],
+      "answerIndex": 2,
+      "explanation": "An adverb of degree (**largely**) is needed before the adjective *inconclusive* (*largely inconclusive*)."
+    },
+    {
+      "id": "ft3-q17",
+      "type": "mcq",
+      "topic": "phrasal-verbs",
+      "lessonSlug": "phrasal-verbs-for-ielts",
+      "level": "B2",
+      "question": "Rapid urbanisation has ___ major shifts in traditional family structures across Asia.",
+      "options": [
+        "turned up",
+        "called off",
+        "run out of",
+        "brought about"
+      ],
+      "answerIndex": 3,
+      "explanation": "**bring about** means *cause to happen* — a versatile formal phrasal verb for IELTS Task 2."
+    },
+    {
+      "id": "ft3-q18",
+      "type": "gap",
+      "topic": "passive",
+      "lessonSlug": "passive-voice-forms",
+      "level": "B2",
+      "question": "By the end of this decade, all diesel buses in the city centre will ___ (replace) by electric vehicles.",
+      "answers": [
+        "have been replaced",
+        "be replaced"
+      ],
+      "hint": "future (perfect) passive after 'will'",
+      "explanation": "**By the end of this decade** pairs naturally with the future perfect passive **will have been replaced** (or simple future passive **will be replaced**)."
+    },
+    {
+      "id": "ft3-q19",
+      "type": "mcq",
+      "topic": "verb-patterns",
+      "lessonSlug": "prefer-would-rather-had-better",
+      "level": "B2",
+      "question": "Most commuters prefer travelling by train ___ stuck in rush-hour traffic.",
+      "options": [
+        "to being",
+        "than being",
+        "to be",
+        "rather than be"
+      ],
+      "answerIndex": 0,
+      "explanation": "The accurate comparison pattern with **prefer** + gerund is **prefer doing A to doing B**: *prefer travelling ... to being*."
+    },
+    {
+      "id": "ft3-q20",
+      "type": "mcq",
+      "topic": "conditionals",
+      "lessonSlug": "second-conditional-and-wish",
+      "level": "B2",
+      "question": "Were the government ___ a carbon tax on aviation fuel, ticket prices would rise immediately.",
+      "options": [
+        "impose",
+        "to impose",
+        "imposing",
+        "imposed"
+      ],
+      "answerIndex": 1,
+      "explanation": "Formal inverted second conditional uses **Were + subject + to-infinitive**: *Were the government to impose...*."
+    },
+    {
+      "id": "ft3-q21",
+      "type": "gap",
+      "topic": "relative-clauses",
+      "lessonSlug": "reduced-relative-clauses",
+      "level": "C1",
+      "question": "Anyone ___ (wish) to apply for the scholarship must submit two academic references.",
+      "answers": [
+        "wishing"
+      ],
+      "hint": "reduced active relative clause ('who wishes')",
+      "explanation": "An active defining relative clause (*who wishes*) reduces to the present participle **wishing**."
+    },
+    {
+      "id": "ft3-q22",
+      "type": "mcq",
+      "topic": "conjunctions",
+      "lessonSlug": "cause-effect-and-purpose-linkers",
+      "level": "B2",
+      "question": "Hospital waiting lists grew longer, ___ severe shortages of specialist nurses.",
+      "options": [
+        "therefore",
+        "consequently",
+        "owing to",
+        "because"
+      ],
+      "answerIndex": 2,
+      "explanation": "**owing to** (like *due to*) introduces a **noun phrase** (*severe shortages of specialist nurses*) expressing cause."
+    },
+    {
+      "id": "ft3-q23",
+      "type": "mcq",
+      "topic": "tenses",
+      "lessonSlug": "used-to-and-past-habits",
+      "level": "B1",
+      "question": "When I first moved to London, it took months to get used to ___ on the left side of the road.",
+      "options": [
+        "drive",
+        "drove",
+        "have driven",
+        "driving"
+      ],
+      "answerIndex": 3,
+      "explanation": "**get used to** means *become accustomed to*; here **to** is a preposition followed by a gerund (**driving**)."
+    },
+    {
+      "id": "ft3-q24",
+      "type": "gap",
+      "topic": "articles-nouns",
+      "lessonSlug": "countable-uncountable-and-quantifiers",
+      "level": "B1",
+      "question": "The laboratory requires new ___ (equipment) before researchers can test the water samples.",
+      "answers": [
+        "equipment"
+      ],
+      "hint": "countable or uncountable?",
+      "explanation": "**Equipment** is uncountable in English and never takes a plural *-s*."
+    },
+    {
+      "id": "ft3-q25",
+      "type": "mcq",
+      "topic": "modals",
+      "lessonSlug": "modals-obligation-and-advice",
+      "level": "B2",
+      "question": "We ___ bought so many printed textbooks, because the course shifted completely online the next week.",
+      "options": [
+        "needn't have",
+        "didn't need to",
+        "mustn't have",
+        "couldn't have"
+      ],
+      "answerIndex": 0,
+      "explanation": "**needn't have + V3** shows an action was actually performed in the past, even though it turned out to be unnecessary."
+    },
+    {
+      "id": "ft3-q26",
+      "type": "mcq",
+      "topic": "pronouns-determiners",
+      "lessonSlug": "determiners-all-most-none",
+      "level": "B2",
+      "question": "___ of the funding allocated to rural schools has reached remote mountain provinces yet.",
+      "options": [
+        "Neither",
+        "None",
+        "Both",
+        "Few"
+      ],
+      "answerIndex": 1,
+      "explanation": "**None of + uncountable noun** (*the funding*) takes a singular verb (*has reached*). *Neither/Both/Few* cannot modify uncountable nouns."
+    },
+    {
+      "id": "ft3-q27",
+      "type": "gap",
+      "topic": "verb-patterns",
+      "lessonSlug": "verb-object-infinitive-patterns",
+      "level": "B2",
+      "question": "Mandatory calorie labelling may make consumers ___ (think) twice before ordering sugary drinks.",
+      "answers": [
+        "think"
+      ],
+      "hint": "make + object + bare infinitive",
+      "explanation": "In the active voice, **make + object** takes the **bare infinitive** (`think`), without *to*."
+    },
+    {
+      "id": "ft3-q28",
+      "type": "mcq",
+      "topic": "adjectives-adverbs",
+      "lessonSlug": "enough-too-quite-rather",
+      "level": "B2",
+      "question": "The proposed reform is ___ ambitious to be completed within a single parliamentary term.",
+      "options": [
+        "enough",
+        "so",
+        "too",
+        "such"
+      ],
+      "answerIndex": 2,
+      "explanation": "**too + adjective + to-infinitive** (`too ambitious to be completed`) expresses an excessive degree that makes the action impossible."
+    },
+    {
+      "id": "ft3-q29",
+      "type": "mcq",
+      "topic": "reported-speech",
+      "lessonSlug": "reported-speech-statements",
+      "level": "B2",
+      "question": "The committee denied ___ confidential survey responses to third-party advertisers.",
+      "options": [
+        "to sell",
+        "that selling",
+        "to have sold",
+        "selling"
+      ],
+      "answerIndex": 3,
+      "explanation": "The reporting verb **deny** is followed by a gerund (**selling**) or a *that*-clause (*denied that it had sold*)."
+    },
+    {
+      "id": "ft3-q30",
+      "type": "gap",
+      "topic": "tenses",
+      "lessonSlug": "past-perfect-and-past-perfect-continuous",
+      "level": "B2",
+      "question": "No sooner ___ (have) the ferry departed than a dense mist rolled across the bay.",
+      "answers": [
+        "had"
+      ],
+      "hint": "past perfect inversion after 'No sooner'",
+      "explanation": "**No sooner had + subject + V3 ... than + past simple** describes two past events happening in immediate succession."
+    },
+    {
+      "id": "ft3-q31",
+      "type": "mcq",
+      "topic": "prepositions",
+      "lessonSlug": "prepositions-of-time-and-place",
+      "level": "B1",
+      "question": "International tourist arrivals fell sharply ___ 2020 but recovered almost completely within three years.",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "during of"
+      ],
+      "answerIndex": 0,
+      "explanation": "Years, months, and seasons take **in** (`in 2020`)."
+    },
+    {
+      "id": "ft3-q32",
+      "type": "mcq",
+      "topic": "comparison",
+      "lessonSlug": "superlatives-and-so-such",
+      "level": "B1",
+      "question": "Public transport investment is by far ___ effective way to ease congestion in megacities.",
+      "options": [
+        "more",
+        "the most",
+        "most",
+        "as"
+      ],
+      "answerIndex": 1,
+      "explanation": "**by far** intensifies a superlative, which requires the definite article **the**: *by far the most effective way*."
+    },
+    {
+      "id": "ft3-q33",
+      "type": "gap",
+      "topic": "passive",
+      "lessonSlug": "passive-in-academic-writing",
+      "level": "C1",
+      "question": "It can ___ (argue) that subsidising public universities yields higher long-term tax revenues.",
+      "answers": [
+        "be argued"
+      ],
+      "hint": "modal passive hedging phrase",
+      "explanation": "**It can be argued that...** is a Band 8 hedging structure using modal + *be* + past participle."
+    },
+    {
+      "id": "ft3-q34",
+      "type": "mcq",
+      "topic": "conjunctions",
+      "lessonSlug": "contrast-linkers",
+      "level": "B2",
+      "question": "___ the economy expanded by 6 percent, average household savings barely moved.",
+      "options": [
+        "Despite",
+        "In spite of",
+        "Even though",
+        "However"
+      ],
+      "answerIndex": 2,
+      "explanation": "**Even though** introduces a full concessive clause (*the economy expanded by 6 percent*)."
+    },
+    {
+      "id": "ft3-q35",
+      "type": "mcq",
+      "topic": "articles-nouns",
+      "lessonSlug": "articles-a-an-the",
+      "level": "B1",
+      "question": "Building ___ university in a regional town often stimulates local small businesses.",
+      "options": [
+        "an",
+        "the",
+        "— (no article)",
+        "a"
+      ],
+      "answerIndex": 3,
+      "explanation": "**university** starts with a consonant sound `/juː/`, so it takes **a** (`a university`), not *an*."
+    },
+    {
+      "id": "ft3-q36",
+      "type": "gap",
+      "topic": "modals",
+      "lessonSlug": "modals-ability-and-possibility",
+      "level": "B1",
+      "question": "With better battery storage, solar power will soon ___ (be able) to supply electricity overnight.",
+      "answers": [
+        "be able"
+      ],
+      "hint": "future ability after 'will'",
+      "explanation": "Because *can* has no future form, use **will be able to** for future ability."
+    },
+    {
+      "id": "ft3-q37",
+      "type": "gap",
+      "topic": "tenses",
+      "lessonSlug": "present-perfect-continuous",
+      "level": "B2",
+      "question": "Local residents are exhausted because construction crews ___ (drill) outside their flats all week.",
+      "answers": [
+        "have been drilling"
+      ],
+      "hint": "repeated recent activity explaining a present state",
+      "explanation": "The **present perfect continuous** (`have been drilling`) explains a visible present result (*are exhausted*) from an ongoing activity (*all week*)."
+    },
+    {
+      "id": "ft3-q38",
+      "type": "gap",
+      "topic": "relative-clauses",
+      "lessonSlug": "defining-relative-clauses",
+      "level": "B2",
+      "question": "The coastal town ___ I grew up has transformed into a major logistics hub.",
+      "answers": [
+        "where",
+        "in which"
+      ],
+      "hint": "relative adverb for a place ('in that town')",
+      "explanation": "Use **where** (or formal **in which**) when the relative clause refers to something happening *in* that place."
+    },
+    {
+      "id": "ft3-q39",
+      "type": "gap",
+      "topic": "word-order",
+      "lessonSlug": "emphasis-and-inversion",
+      "level": "C1",
+      "question": "___ students need most from secondary school is the ability to evaluate sources critically.",
+      "answers": [
+        "what"
+      ],
+      "hint": "wh-cleft sentence",
+      "explanation": "A **what-cleft** (`What students need most ... is ...`) places strong academic emphasis on the complement."
+    },
+    {
+      "id": "ft3-q40",
+      "type": "gap",
+      "topic": "conditionals",
+      "lessonSlug": "zero-and-first-conditional",
+      "level": "B1",
+      "question": "Provided the new dam ___ (operate) as designed, downstream farms will receive reliable irrigation.",
+      "answers": [
+        "operates"
+      ],
+      "hint": "present simple in conditional clause after 'Provided'",
+      "explanation": "**Provided (that)** acts like *if* in a first conditional and takes the **present simple** (`operates`), never *will*."
+    }
+  ]
+}

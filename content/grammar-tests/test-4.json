@@ -1,0 +1,613 @@
+{
+  "slug": "test-4",
+  "number": 4,
+  "title": "Grammar Final Test 4 — High-Band Error Traps",
+  "titleVi": "Final Test 4 — Săn lỗi tinh vi Band 7.5–8.0",
+  "level": "B2–C1",
+  "bandTarget": "8.0",
+  "timeMinutes": 35,
+  "description": "Đề tổng hợp nhắm thẳng vào những bẫy ngữ pháp tinh vi mà ngay cả thí sinh Band 7.0 vẫn hay nhầm: zero article, đảo ngữ điều kiện, modal perfect, giới từ phụ thuộc, chủ–vị đặc biệt và câu chẻ.",
+  "focus": "Nhận diện lỗi tinh vi, phân biệt các cấu trúc dễ nhầm lẫn trên toàn bộ 16 chuyên đề",
+  "questions": [
+    {
+      "id": "ft4-q01",
+      "type": "mcq",
+      "topic": "articles-nouns",
+      "lessonSlug": "articles-advanced-zero-article",
+      "level": "C1",
+      "question": "Which sentence uses articles accurately in an academic essay?",
+      "options": [
+        "The society benefits when the education is accessible to every child.",
+        "Society benefits when education is accessible to every child.",
+        "A society benefits when an education is accessible to the every child.",
+        "Society benefits when the education is accessible to every child."
+      ],
+      "answerIndex": 1,
+      "explanation": "Generic abstract concepts (**society**, **education**) take the **zero article** in English."
+    },
+    {
+      "id": "ft4-q02",
+      "type": "mcq",
+      "topic": "word-order",
+      "lessonSlug": "emphasis-and-inversion",
+      "level": "C1",
+      "question": "Under no circumstances ___ personal medical records be shared without explicit patient consent.",
+      "options": [
+        "should",
+        "they should",
+        "do",
+        "must not"
+      ],
+      "answerIndex": 0,
+      "explanation": "A negative prepositional phrase at the start (**Under no circumstances**) triggers inversion: **should personal medical records be shared**."
+    },
+    {
+      "id": "ft4-q03",
+      "type": "gap",
+      "topic": "modals",
+      "lessonSlug": "modal-perfects-past-speculation",
+      "level": "C1",
+      "question": "The bridge ___ (can / not) have collapsed from wind alone; inspectors found severe corrosion inside the steel cables.",
+      "answers": [
+        "cannot",
+        "can't",
+        "can not",
+        "could not",
+        "couldn't"
+      ],
+      "hint": "past impossibility before 'have collapsed'",
+      "explanation": "**cannot/can't/couldn't have + V3** expresses strong conviction that something was impossible in the past."
+    },
+    {
+      "id": "ft4-q04",
+      "type": "mcq",
+      "topic": "tenses",
+      "lessonSlug": "past-perfect-and-past-perfect-continuous",
+      "level": "B2",
+      "question": "Hardly ___ the policy been announced when consumer groups began calling for its repeal.",
+      "options": [
+        "has",
+        "did",
+        "had",
+        "was"
+      ],
+      "answerIndex": 2,
+      "explanation": "**Hardly had + subject + V3 ... when ...** requires the past perfect auxiliary **had**."
+    },
+    {
+      "id": "ft4-q05",
+      "type": "mcq",
+      "topic": "verb-patterns",
+      "lessonSlug": "gerund-vs-infinitive",
+      "level": "B2",
+      "question": "The committee regretted ___ the applicants that funding for the exchange programme had been cut.",
+      "options": [
+        "informing",
+        "inform",
+        "having inform",
+        "to inform"
+      ],
+      "answerIndex": 3,
+      "explanation": "**regret + to-infinitive** (`regretted to inform`) is used to announce bad news politely. *regret + -ing* refers to regretting a past mistake."
+    },
+    {
+      "id": "ft4-q06",
+      "type": "gap",
+      "topic": "prepositions",
+      "lessonSlug": "dependent-prepositions",
+      "level": "B2",
+      "question": "Long-term exposure to traffic noise contributes ___ higher rates of cardiovascular disease.",
+      "answers": [
+        "to"
+      ],
+      "hint": "contribute + preposition",
+      "explanation": "**contribute to** always takes the preposition **to** (followed by a noun or *-ing*)."
+    },
+    {
+      "id": "ft4-q07",
+      "type": "mcq",
+      "topic": "conditionals",
+      "lessonSlug": "third-conditional-and-mixed",
+      "level": "C1",
+      "question": "If the central bank were more cautious, it ___ interest rates so aggressively last quarter.",
+      "options": [
+        "would not have cut",
+        "would not cut",
+        "had not cut",
+        "will not have cut"
+      ],
+      "answerIndex": 0,
+      "explanation": "A **mixed conditional** with a general/present condition (*were more cautious*) and a past result (*last quarter*) uses **would not have + V3**."
+    },
+    {
+      "id": "ft4-q08",
+      "type": "mcq",
+      "topic": "passive",
+      "lessonSlug": "impersonal-and-causative-passive",
+      "level": "C1",
+      "question": "Two ancient trade routes are believed ___ through this mountain valley over a thousand years ago.",
+      "options": [
+        "to pass",
+        "to have passed",
+        "that they passed",
+        "passing"
+      ],
+      "answerIndex": 1,
+      "explanation": "When the reported action happened **earlier** than the reporting verb (*over a thousand years ago*), use the perfect infinitive: **to have passed**."
+    },
+    {
+      "id": "ft4-q09",
+      "type": "gap",
+      "topic": "clauses",
+      "lessonSlug": "participle-clauses",
+      "level": "C1",
+      "question": "___ (design) primarily for private vehicles, many post-war suburbs lack safe pedestrian pavements.",
+      "answers": [
+        "designed"
+      ],
+      "hint": "passive participle clause matching 'many post-war suburbs'",
+      "explanation": "The suburbs received the action (*were designed*), so start with the past participle **Designed**."
+    },
+    {
+      "id": "ft4-q10",
+      "type": "mcq",
+      "topic": "conjunctions",
+      "lessonSlug": "contrast-linkers",
+      "level": "B2",
+      "question": "___ the fact that battery costs have fallen by 80 percent, electric cars remain unaffordable for many families.",
+      "options": [
+        "Although",
+        "Whereas",
+        "Despite",
+        "While"
+      ],
+      "answerIndex": 2,
+      "explanation": "**Despite the fact that + clause** (or *In spite of the fact that*) is accurate; *Although/While/Whereas* cannot take *the fact that*."
+    },
+    {
+      "id": "ft4-q11",
+      "type": "mcq",
+      "topic": "pronouns-determiners",
+      "lessonSlug": "determiners-all-most-none",
+      "level": "B2",
+      "question": "Each of the regional hospitals ___ required to submit quarterly infection statistics.",
+      "options": [
+        "are",
+        "were",
+        "have been",
+        "is"
+      ],
+      "answerIndex": 3,
+      "explanation": "**Each of + plural noun** always takes a **singular verb** (`is`)."
+    },
+    {
+      "id": "ft4-q12",
+      "type": "gap",
+      "topic": "verb-patterns",
+      "lessonSlug": "prefer-would-rather-had-better",
+      "level": "B2",
+      "question": "Many residents would rather the council ___ (invest) in local parks than build another shopping mall.",
+      "answers": [
+        "invested"
+      ],
+      "hint": "would rather + different subject + past simple",
+      "explanation": "When **would rather** introduces a **different subject** (*the council*), use the **past simple** (`invested`) for a present/future preference."
+    },
+    {
+      "id": "ft4-q13",
+      "type": "mcq",
+      "topic": "relative-clauses",
+      "lessonSlug": "non-defining-relative-clauses",
+      "level": "C1",
+      "question": "The legislation targets single-use plastics, the disposal of ___ accounts for a huge share of marine litter.",
+      "options": [
+        "which",
+        "them",
+        "that",
+        "what"
+      ],
+      "answerIndex": 0,
+      "explanation": "Formal academic writing uses **noun + of which** (`the disposal of which`) in non-defining relative clauses."
+    },
+    {
+      "id": "ft4-q14",
+      "type": "mcq",
+      "topic": "adjectives-adverbs",
+      "lessonSlug": "still-yet-already-anymore",
+      "level": "B2",
+      "question": "Coal-fired power stations are no longer profitable in the region, and most banks do not finance them ___.",
+      "options": [
+        "still",
+        "anymore",
+        "already",
+        "yet"
+      ],
+      "answerIndex": 1,
+      "explanation": "**not ... anymore** (or *any longer*) indicates that a past practice has ceased."
+    },
+    {
+      "id": "ft4-q15",
+      "type": "gap",
+      "topic": "tenses",
+      "lessonSlug": "future-forms-will-and-going-to",
+      "level": "B1",
+      "question": "According to the official timetable, the high-speed train to Osaka ___ (depart) at 07:15 every weekday.",
+      "answers": [
+        "departs"
+      ],
+      "hint": "scheduled timetable event",
+      "explanation": "Fixed timetables and schedules use the **present simple** (`departs`)."
+    },
+    {
+      "id": "ft4-q16",
+      "type": "mcq",
+      "topic": "comparison",
+      "lessonSlug": "comparatives-and-much-far",
+      "level": "B1",
+      "question": "Urban air quality in the capital is noticeably better now than ___ twenty years ago.",
+      "options": [
+        "it does",
+        "was it",
+        "it was",
+        "it has been"
+      ],
+      "answerIndex": 2,
+      "explanation": "Keep parallel verb tense and statement order after *than*: *is better now than **it was** twenty years ago*."
+    },
+    {
+      "id": "ft4-q17",
+      "type": "mcq",
+      "topic": "reported-speech",
+      "lessonSlug": "reported-speech-statements",
+      "level": "B2",
+      "question": "The scientist pointed out that water ___ at a lower temperature at high altitudes.",
+      "options": [
+        "had boiled",
+        "would boil",
+        "was boiling",
+        "boils"
+      ],
+      "answerIndex": 3,
+      "explanation": "Universal scientific truths normally stay in the **present simple** (`boils`) even after a past reporting verb (*pointed out*)."
+    },
+    {
+      "id": "ft4-q18",
+      "type": "gap",
+      "topic": "articles-nouns",
+      "lessonSlug": "singular-plural-and-compound-nouns",
+      "level": "B2",
+      "question": "A large number of skilled nurses ___ (be) leaving the public sector for higher-paid roles abroad.",
+      "answers": [
+        "are"
+      ],
+      "hint": "'A number of' vs 'The number of'",
+      "explanation": "**A (large) number of + plural noun** means *many* and takes a **plural verb** (`are`)."
+    },
+    {
+      "id": "ft4-q19",
+      "type": "mcq",
+      "topic": "phrasal-verbs",
+      "lessonSlug": "phrasal-verbs-for-ielts",
+      "level": "B2",
+      "question": "Governments cannot simply ___ declining birth rates without reforming housing and childcare.",
+      "options": [
+        "turn around",
+        "break into",
+        "look up to",
+        "fall out with"
+      ],
+      "answerIndex": 0,
+      "explanation": "**turn around** means *reverse a negative trend* (e.g. *turn around declining birth rates* or *turn around a failing economy*)."
+    },
+    {
+      "id": "ft4-q20",
+      "type": "mcq",
+      "topic": "modals",
+      "lessonSlug": "modals-obligation-and-advice",
+      "level": "B2",
+      "question": "Visitors ___ touch the fragile frescoes inside the museum; camera flashes are also strictly forbidden.",
+      "options": [
+        "don't have to",
+        "must not",
+        "needn't",
+        "might not"
+      ],
+      "answerIndex": 1,
+      "explanation": "**must not** expresses strict prohibition. *don't have to* and *needn't* only mean *it is not necessary*."
+    },
+    {
+      "id": "ft4-q21",
+      "type": "gap",
+      "topic": "conditionals",
+      "lessonSlug": "second-conditional-and-wish",
+      "level": "B2",
+      "question": "It is high time municipalities ___ (modernise) their ageing water pipelines to stop daily leaks.",
+      "answers": [
+        "modernised",
+        "modernized"
+      ],
+      "hint": "It is (high) time + subject + past simple",
+      "explanation": "**It is (high) time + subject + past simple** (`modernised`) expresses that something should already be happening."
+    },
+    {
+      "id": "ft4-q22",
+      "type": "mcq",
+      "topic": "passive",
+      "lessonSlug": "passive-voice-forms",
+      "level": "B2",
+      "question": "No one likes ___ to wait for hours in an overcrowded emergency room.",
+      "options": [
+        "to make",
+        "making",
+        "being made",
+        "having making"
+      ],
+      "answerIndex": 2,
+      "explanation": "Passive gerund after *like* is **being + past participle** (`being made to wait`). Note that passive *be made* restores **to** before *wait*."
+    },
+    {
+      "id": "ft4-q23",
+      "type": "mcq",
+      "topic": "conjunctions",
+      "lessonSlug": "cause-effect-and-purpose-linkers",
+      "level": "B2",
+      "question": "The central library extended its opening hours ___ postgraduate students could study after work.",
+      "options": [
+        "in order to",
+        "for",
+        "so as to",
+        "so that"
+      ],
+      "answerIndex": 3,
+      "explanation": "**so that** introduces a purpose **clause** with a subject and modal (*postgraduate students could study*). *in order to / so as to* take an infinitive."
+    },
+    {
+      "id": "ft4-q24",
+      "type": "gap",
+      "topic": "tenses",
+      "lessonSlug": "present-simple-and-continuous",
+      "level": "B1",
+      "question": "The newly drafted curriculum ___ (consist) of six compulsory modules and two electives.",
+      "answers": [
+        "consists"
+      ],
+      "hint": "stative verb — simple or continuous?",
+      "explanation": "**consist of** is a stative verb describing composition and is not used in continuous tenses → **consists**."
+    },
+    {
+      "id": "ft4-q25",
+      "type": "mcq",
+      "topic": "relative-clauses",
+      "lessonSlug": "defining-relative-clauses",
+      "level": "B2",
+      "question": "The economist ___ findings shaped the pension reform will address parliament tomorrow.",
+      "options": [
+        "whose",
+        "who's",
+        "whom",
+        "which"
+      ],
+      "answerIndex": 0,
+      "explanation": "**whose** is the possessive relative pronoun (*the economist's findings*), not *who's* (= *who is / who has*)."
+    },
+    {
+      "id": "ft4-q26",
+      "type": "mcq",
+      "topic": "verb-patterns",
+      "lessonSlug": "adjective-and-preposition-patterns",
+      "level": "B2",
+      "question": "Young voters are increasingly sceptical ___ promises to solve housing shortages overnight.",
+      "options": [
+        "for",
+        "about",
+        "with",
+        "to"
+      ],
+      "answerIndex": 1,
+      "explanation": "**sceptical about** (or *sceptical of*) is the natural academic adjective-preposition pairing."
+    },
+    {
+      "id": "ft4-q27",
+      "type": "gap",
+      "topic": "pronouns-determiners",
+      "lessonSlug": "referencing-this-that-such",
+      "level": "B2",
+      "question": "Carbon emissions from aviation are rising faster than ___ from maritime shipping.",
+      "answers": [
+        "those"
+      ],
+      "hint": "demonstrative pronoun replacing plural 'carbon emissions'",
+      "explanation": "Use **those** (plural) to avoid repeating *carbon emissions* in a formal comparison."
+    },
+    {
+      "id": "ft4-q28",
+      "type": "mcq",
+      "topic": "adjectives-adverbs",
+      "lessonSlug": "adjective-order-and-ed-ing-adjectives",
+      "level": "B1",
+      "question": "The architect unveiled a ___ design for the waterfront cultural centre.",
+      "options": [
+        "glass striking modern",
+        "modern striking glass",
+        "striking modern glass",
+        "glass modern striking"
+      ],
+      "answerIndex": 2,
+      "explanation": "Standard adjective order places **opinion** (*striking*) → **age/style** (*modern*) → **material** (*glass*)."
+    },
+    {
+      "id": "ft4-q29",
+      "type": "mcq",
+      "topic": "prepositions",
+      "lessonSlug": "prepositions-of-time-and-place",
+      "level": "B1",
+      "question": "Renewable generation rose from 18 percent in 2015 ___ 42 percent in 2023, an increase of 24 percentage points.",
+      "options": [
+        "at",
+        "by",
+        "for",
+        "to"
+      ],
+      "answerIndex": 3,
+      "explanation": "Use **rise from X to Y** for endpoints (*from 18% to 42%*), and *rise by Z* for the size of the change."
+    },
+    {
+      "id": "ft4-q30",
+      "type": "gap",
+      "topic": "tenses",
+      "lessonSlug": "present-perfect-vs-past-simple",
+      "level": "B2",
+      "question": "This is the second time this year that extreme heatwaves ___ (disrupt) European rail services.",
+      "answers": [
+        "have disrupted"
+      ],
+      "hint": "after 'This is the first/second time...'",
+      "explanation": "After **This is the first/second time (that)...**, English requires the **present perfect** (`have disrupted`)."
+    },
+    {
+      "id": "ft4-q31",
+      "type": "mcq",
+      "topic": "modals",
+      "lessonSlug": "modals-deduction-and-speculation",
+      "level": "B2",
+      "question": "Although automation threatens routine clerical jobs, it ___ create entirely new roles in data oversight.",
+      "options": [
+        "could well",
+        "must well",
+        "ought well",
+        "need well"
+      ],
+      "answerIndex": 0,
+      "explanation": "**could well / may well / might well** is an idiomatic Band 8 hedging expression meaning *is quite likely to*."
+    },
+    {
+      "id": "ft4-q32",
+      "type": "mcq",
+      "topic": "articles-nouns",
+      "lessonSlug": "countable-uncountable-and-quantifiers",
+      "level": "B1",
+      "question": "___ research has been conducted on how microplastics enter the human food chain.",
+      "options": [
+        "Many",
+        "A considerable amount of",
+        "Several",
+        "A large number of"
+      ],
+      "answerIndex": 1,
+      "explanation": "**Research** is uncountable, so it pairs with **a considerable amount of** (never *many*, *several*, or *a number of*)."
+    },
+    {
+      "id": "ft4-q33",
+      "type": "gap",
+      "topic": "reported-speech",
+      "lessonSlug": "reported-questions-and-commands",
+      "level": "B2",
+      "question": "The panel recommended that the city ___ (expand) night-bus routes to serve shift workers.",
+      "answers": [
+        "expand",
+        "should expand"
+      ],
+      "hint": "formal subjunctive after 'recommended that'",
+      "explanation": "After verbs of recommendation (*recommend, suggest, insist*), formal English uses the bare infinitive **subjunctive** (`expand`) or **should expand**."
+    },
+    {
+      "id": "ft4-q34",
+      "type": "mcq",
+      "topic": "comparison",
+      "lessonSlug": "superlatives-and-so-such",
+      "level": "B1",
+      "question": "The storm caused ___ widespread damage that insurance claims reached a record high.",
+      "options": [
+        "so",
+        "such a",
+        "such",
+        "too"
+      ],
+      "answerIndex": 2,
+      "explanation": "**Damage** is uncountable, so it takes **such + adjective + uncountable noun** (`such widespread damage`) without *a*."
+    },
+    {
+      "id": "ft4-q35",
+      "type": "mcq",
+      "topic": "conjunctions",
+      "lessonSlug": "condition-and-concession-linkers",
+      "level": "C1",
+      "question": "___ how advanced artificial intelligence becomes, ethical oversight will still require human judgement.",
+      "options": [
+        "Although",
+        "Despite",
+        "Whereas",
+        "No matter"
+      ],
+      "answerIndex": 3,
+      "explanation": "**No matter how + adjective/adverb** (equivalent to *However advanced...*) introduces a strong universal concession."
+    },
+    {
+      "id": "ft4-q36",
+      "type": "gap",
+      "topic": "relative-clauses",
+      "lessonSlug": "reduced-relative-clauses",
+      "level": "C1",
+      "question": "The only country ___ (achieve) 100 percent renewable electricity in the study was Iceland.",
+      "answers": [
+        "to achieve",
+        "to have achieved"
+      ],
+      "hint": "reduced relative clause after 'the only'",
+      "explanation": "After *the first / the last / the only + noun*, relative clauses reduce to a **to-infinitive** (`to achieve` / `to have achieved`)."
+    },
+    {
+      "id": "ft4-q37",
+      "type": "gap",
+      "topic": "passive",
+      "lessonSlug": "passive-in-academic-writing",
+      "level": "C1",
+      "question": "Several promising solutions to urban traffic congestion have ___ (propose) by transport planners.",
+      "answers": [
+        "been proposed"
+      ],
+      "hint": "present perfect passive after 'have'",
+      "explanation": "Present perfect passive is **have/has + been + past participle** (`have been proposed`)."
+    },
+    {
+      "id": "ft4-q38",
+      "type": "gap",
+      "topic": "word-order",
+      "lessonSlug": "word-order-verb-object-place-time",
+      "level": "B2",
+      "question": "Little ___ (do) the original inventors realise that smartphones would reshape face-to-face communication.",
+      "answers": [
+        "did"
+      ],
+      "hint": "past negative inversion after 'Little'",
+      "explanation": "Fronted negative adverb **Little** requires auxiliary inversion in the past simple: **Little did the original inventors realise...**."
+    },
+    {
+      "id": "ft4-q39",
+      "type": "gap",
+      "topic": "tenses",
+      "lessonSlug": "future-perfect-and-future-continuous",
+      "level": "C1",
+      "question": "By the time the new airport terminal opens in 2028, passenger demand ___ (already / exceed) its initial capacity.",
+      "answers": [
+        "will already have exceeded",
+        "will have already exceeded"
+      ],
+      "hint": "future perfect with 'already'",
+      "explanation": "Use **will already have exceeded** (or **will have already exceeded**) for a development completed before a future milestone."
+    },
+    {
+      "id": "ft4-q40",
+      "type": "gap",
+      "topic": "conditionals",
+      "lessonSlug": "zero-and-first-conditional",
+      "level": "B1",
+      "question": "Should any applicant ___ (require) extra exam time, they must submit medical documentation in advance.",
+      "answers": [
+        "require"
+      ],
+      "hint": "formal inverted first conditional (Should + S + base verb)",
+      "explanation": "Inverted first conditional uses **Should + subject + bare infinitive** (`Should any applicant require...`)."
+    }
+  ]
+}

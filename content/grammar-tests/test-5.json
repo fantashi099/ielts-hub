@@ -1,0 +1,607 @@
+{
+  "slug": "test-5",
+  "number": 5,
+  "title": "Grammar Final Test 5 — Band 8.0 Mastery Challenge",
+  "titleVi": "Final Test 5 — Thử thách tổng lực chuẩn Band 8.0",
+  "level": "C1",
+  "bandTarget": "8.0",
+  "timeMinutes": 35,
+  "description": "Bài kiểm tra tổng kết cấp độ cao nhất bao quát trọn vẹn 16 chuyên đề ngữ pháp ở chuẩn C1/Band 8.0: đảo ngữ, phân từ hoàn thành, câu điều kiện hỗn hợp, bị động học thuật, từ nối nhượng bộ và độ chính xác câu học thuật.",
+  "focus": "Kiểm soát toàn diện Grammatical Range & Accuracy chuẩn Band 8.0 trên đủ 16 nhóm ngữ pháp",
+  "questions": [
+    {
+      "id": "ft5-q01",
+      "type": "mcq",
+      "topic": "word-order",
+      "lessonSlug": "emphasis-and-inversion",
+      "level": "C1",
+      "question": "So rapidly ___ in the past decade that traditional brick-and-mortar stores have struggled to survive.",
+      "options": [
+        "e-commerce has expanded",
+        "has e-commerce expanded",
+        "did e-commerce expanded",
+        "expanded e-commerce"
+      ],
+      "answerIndex": 1,
+      "explanation": "Starting with **So + adverb** triggers auxiliary-subject inversion: **So rapidly has e-commerce expanded...**."
+    },
+    {
+      "id": "ft5-q02",
+      "type": "mcq",
+      "topic": "conditionals",
+      "lessonSlug": "third-conditional-and-mixed",
+      "level": "C1",
+      "question": "___ the rapid rollout of flood barriers, large parts of the coastal district would have been submerged.",
+      "options": [
+        "But for",
+        "Unless",
+        "Provided that",
+        "Even though"
+      ],
+      "answerIndex": 0,
+      "explanation": "**But for + noun phrase** means *If it had not been for...* and pairs cleanly with a third conditional main clause."
+    },
+    {
+      "id": "ft5-q03",
+      "type": "gap",
+      "topic": "clauses",
+      "lessonSlug": "participle-clauses",
+      "level": "C1",
+      "question": "___ (not / wish) to alienate rural voters, the coalition postponed the proposed fuel levy.",
+      "answers": [
+        "not wishing"
+      ],
+      "hint": "negative present participle clause",
+      "explanation": "Negate a participle clause by placing **Not** directly before the participle: **Not wishing to alienate...**."
+    },
+    {
+      "id": "ft5-q04",
+      "type": "mcq",
+      "topic": "relative-clauses",
+      "lessonSlug": "non-defining-relative-clauses",
+      "level": "C1",
+      "question": "The committee proposed three tax incentives, none of ___ addressed the root cause of youth unemployment.",
+      "options": [
+        "them",
+        "that",
+        "which",
+        "whom"
+      ],
+      "answerIndex": 2,
+      "explanation": "Use **none of which** to connect a non-defining clause referring to plural things (*three tax incentives*)."
+    },
+    {
+      "id": "ft5-q05",
+      "type": "mcq",
+      "topic": "passive",
+      "lessonSlug": "impersonal-and-causative-passive",
+      "level": "C1",
+      "question": "Air quality in the industrial zone is reported ___ significantly since the coal plant closed.",
+      "options": [
+        "improving",
+        "that it improved",
+        "to improve",
+        "to have improved"
+      ],
+      "answerIndex": 3,
+      "explanation": "Because the improvement happened between the closure and now (*since the coal plant closed*), the reporting passive takes the **perfect infinitive**: **to have improved**."
+    },
+    {
+      "id": "ft5-q06",
+      "type": "gap",
+      "topic": "conjunctions",
+      "lessonSlug": "condition-and-concession-linkers",
+      "level": "C1",
+      "question": "___ attractive the short-term tax cuts may appear, they risk deepening the national deficit.",
+      "answers": [
+        "however"
+      ],
+      "hint": "concessive structure: ___ + adjective + S + V",
+      "explanation": "**However + adjective + subject + verb** (`However attractive ... may appear`) is a hallmark Band 8 concessive structure."
+    },
+    {
+      "id": "ft5-q07",
+      "type": "mcq",
+      "topic": "tenses",
+      "lessonSlug": "past-perfect-and-past-perfect-continuous",
+      "level": "B2",
+      "question": "By the time the treaty came into force in 2016, negotiators ___ over its wording for nearly six years.",
+      "options": [
+        "had been debating",
+        "have been debating",
+        "were debating",
+        "debated"
+      ],
+      "answerIndex": 0,
+      "explanation": "**By the time + past simple** with a duration (*for nearly six years*) requires the **past perfect continuous** (`had been debating`)."
+    },
+    {
+      "id": "ft5-q08",
+      "type": "mcq",
+      "topic": "modals",
+      "lessonSlug": "modal-perfects-past-speculation",
+      "level": "C1",
+      "question": "The rapid spread of misinformation during the election ___ prevented if platforms had enforced stricter verification.",
+      "options": [
+        "must have been",
+        "could have been",
+        "should have",
+        "needn't have been"
+      ],
+      "answerIndex": 1,
+      "explanation": "Passive modal perfect **could have been prevented** expresses unreal past possibility in a third conditional."
+    },
+    {
+      "id": "ft5-q09",
+      "type": "gap",
+      "topic": "verb-patterns",
+      "lessonSlug": "gerund-vs-infinitive",
+      "level": "B2",
+      "question": "It is no use ___ (impose) steep fines on littering unless local councils also provide enough public bins.",
+      "answers": [
+        "imposing"
+      ],
+      "hint": "It is no use + -ing",
+      "explanation": "The fixed expression **It is no use / There is no point (in)** is followed by a gerund (**imposing**)."
+    },
+    {
+      "id": "ft5-q10",
+      "type": "mcq",
+      "topic": "articles-nouns",
+      "lessonSlug": "articles-advanced-zero-article",
+      "level": "C1",
+      "question": "While ___ technology can personalise learning, it cannot replace the empathy of ___ skilled teacher.",
+      "options": [
+        "the / a",
+        "a / the",
+        "— / a",
+        "— / —"
+      ],
+      "answerIndex": 2,
+      "explanation": "Uncountable **technology** in general takes **zero article**, whereas singular countable **skilled teacher** takes **a**."
+    },
+    {
+      "id": "ft5-q11",
+      "type": "mcq",
+      "topic": "prepositions",
+      "lessonSlug": "dependent-prepositions",
+      "level": "B2",
+      "question": "The new legislation is fully compatible ___ international labour conventions.",
+      "options": [
+        "to",
+        "for",
+        "about",
+        "with"
+      ],
+      "answerIndex": 3,
+      "explanation": "The accurate academic collocation is **compatible with**."
+    },
+    {
+      "id": "ft5-q12",
+      "type": "gap",
+      "topic": "tenses",
+      "lessonSlug": "future-perfect-and-future-continuous",
+      "level": "C1",
+      "question": "By 2040, the share of citizens aged over 65 in the country ___ (reach) nearly one third of the population.",
+      "answers": [
+        "will have reached"
+      ],
+      "hint": "projected completion by 2040",
+      "explanation": "Task 1 future projections with **By + year** use the **future perfect** (`will have reached`)."
+    },
+    {
+      "id": "ft5-q13",
+      "type": "mcq",
+      "topic": "pronouns-determiners",
+      "lessonSlug": "referencing-this-that-such",
+      "level": "B2",
+      "question": "Governments often subsidise electric cars while cutting bus budgets; ___ a contradiction undermines climate goals.",
+      "options": [
+        "such",
+        "so",
+        "these",
+        "those"
+      ],
+      "answerIndex": 0,
+      "explanation": "**such a + singular countable noun** (`such a contradiction`) summarises an entire preceding contrast with precision."
+    },
+    {
+      "id": "ft5-q14",
+      "type": "mcq",
+      "topic": "comparison",
+      "lessonSlug": "comparatives-and-much-far",
+      "level": "B1",
+      "question": "Wind power generated ___ electricity as coal in the final quarter of the year.",
+      "options": [
+        "three times more",
+        "nearly three times as much",
+        "nearly three times as many",
+        "nearly three times so much"
+      ],
+      "answerIndex": 1,
+      "explanation": "Multiplier comparisons with uncountable nouns (*electricity*) use **as much ... as**: *nearly three times as much electricity as*."
+    },
+    {
+      "id": "ft5-q15",
+      "type": "gap",
+      "topic": "passive",
+      "lessonSlug": "passive-in-academic-writing",
+      "level": "C1",
+      "question": "After the glass shards are melted in a furnace, the molten glass ___ (shape) into new bottles using compressed air.",
+      "answers": [
+        "is shaped"
+      ],
+      "hint": "Task 1 process — present simple passive",
+      "explanation": "Task 1 manufacturing processes use the **present simple passive** (`is shaped`) consistently."
+    },
+    {
+      "id": "ft5-q16",
+      "type": "mcq",
+      "topic": "reported-speech",
+      "lessonSlug": "reported-questions-and-commands",
+      "level": "B2",
+      "question": "Auditors insisted that the contractor ___ all sub-standard building materials immediately.",
+      "options": [
+        "replaces",
+        "to replace",
+        "replace",
+        "replacing"
+      ],
+      "answerIndex": 2,
+      "explanation": "Formal mandative subjunctive after **insist that** uses the base verb (**replace**) for all subjects."
+    },
+    {
+      "id": "ft5-q17",
+      "type": "mcq",
+      "topic": "phrasal-verbs",
+      "lessonSlug": "phrasal-verbs-for-ielts",
+      "level": "B2",
+      "question": "Small island nations have to ___ rising sea levels that threaten both farmland and freshwater supplies.",
+      "options": [
+        "get over",
+        "give away",
+        "look down on",
+        "contend with"
+      ],
+      "answerIndex": 3,
+      "explanation": "**contend with** (like *cope with*) means *deal with a difficult problem* in formal academic writing."
+    },
+    {
+      "id": "ft5-q18",
+      "type": "gap",
+      "topic": "modals",
+      "lessonSlug": "modals-deduction-and-speculation",
+      "level": "B2",
+      "question": "Given the sharp rise in part-time enrolment, universities ___ (may / well) expand evening courses next year.",
+      "answers": [
+        "may well",
+        "might well"
+      ],
+      "hint": "hedging modal for strong possibility",
+      "explanation": "**may well** (or *might well*) is an academic way to express a strong possibility without overstating."
+    },
+    {
+      "id": "ft5-q19",
+      "type": "mcq",
+      "topic": "verb-patterns",
+      "lessonSlug": "verb-object-infinitive-patterns",
+      "level": "B2",
+      "question": "Expanding broadband infrastructure will enable remote clinics ___ directly with urban specialists.",
+      "options": [
+        "to consult",
+        "consulting",
+        "consult",
+        "consulted"
+      ],
+      "answerIndex": 0,
+      "explanation": "**enable + object + to-infinitive** is a high-value Band 7.5+ verb pattern: *enable remote clinics to consult*."
+    },
+    {
+      "id": "ft5-q20",
+      "type": "mcq",
+      "topic": "adjectives-adverbs",
+      "lessonSlug": "adverbs-and-adverb-placement",
+      "level": "B2",
+      "question": "The new congestion charge has ___ halved rush-hour traffic across the historic centre.",
+      "options": [
+        "virtual",
+        "virtually",
+        "most virtual",
+        "as virtual"
+      ],
+      "answerIndex": 1,
+      "explanation": "The adverb **virtually** (= *almost completely*) modifies the verb *halved*."
+    },
+    {
+      "id": "ft5-q21",
+      "type": "gap",
+      "topic": "conditionals",
+      "lessonSlug": "second-conditional-and-wish",
+      "level": "B2",
+      "question": "___ (be) I responsible for urban transport planning, I would prioritise bus rapid transit over ring roads.",
+      "answers": [
+        "were"
+      ],
+      "hint": "inverted second conditional ('If I were...')",
+      "explanation": "Formal inverted second conditional puts **Were** before the subject: **Were I responsible...**."
+    },
+    {
+      "id": "ft5-q22",
+      "type": "mcq",
+      "topic": "conjunctions",
+      "lessonSlug": "contrast-linkers",
+      "level": "B2",
+      "question": "Smartphones offer instant access to educational resources; ___, they can severely fragment students' attention.",
+      "options": [
+        "despite",
+        "although",
+        "nevertheless",
+        "whereas"
+      ],
+      "answerIndex": 2,
+      "explanation": "After a semicolon and before a comma, a **conjunctive adverb** (`nevertheless`, *however*, *nonetheless*) is required."
+    },
+    {
+      "id": "ft5-q23",
+      "type": "mcq",
+      "topic": "articles-nouns",
+      "lessonSlug": "singular-plural-and-compound-nouns",
+      "level": "B2",
+      "question": "Neither the transport minister nor the regional mayors ___ willing to postpone the airport expansion.",
+      "options": [
+        "is",
+        "was",
+        "has been",
+        "are"
+      ],
+      "answerIndex": 3,
+      "explanation": "With **Neither A nor B**, the verb agrees with the **closer subject** (*the regional mayors* → plural **are**)."
+    },
+    {
+      "id": "ft5-q24",
+      "type": "gap",
+      "topic": "relative-clauses",
+      "lessonSlug": "reduced-relative-clauses",
+      "level": "C1",
+      "question": "Policies ___ (implement) without public consultation rarely achieve long-term compliance.",
+      "answers": [
+        "implemented"
+      ],
+      "hint": "reduced passive relative clause ('which are implemented')",
+      "explanation": "A passive relative clause (*which are implemented*) condenses cleanly to the past participle **implemented**."
+    },
+    {
+      "id": "ft5-q25",
+      "type": "mcq",
+      "topic": "tenses",
+      "lessonSlug": "present-perfect-vs-past-simple",
+      "level": "B2",
+      "question": "Over the past fifteen years, antibiotic resistance ___ into one of the gravest threats to global medicine.",
+      "options": [
+        "has evolved",
+        "evolved",
+        "was evolving",
+        "had evolved"
+      ],
+      "answerIndex": 0,
+      "explanation": "**Over the past fifteen years** stretches up to the present moment → **present perfect** (`has evolved`)."
+    },
+    {
+      "id": "ft5-q26",
+      "type": "mcq",
+      "topic": "pronouns-determiners",
+      "lessonSlug": "determiners-all-most-none",
+      "level": "B2",
+      "question": "___ of the proposed reforms alone can eliminate poverty; a coordinated package of measures is essential.",
+      "options": [
+        "All",
+        "None",
+        "Most",
+        "Every"
+      ],
+      "answerIndex": 1,
+      "explanation": "**None of + plural noun** (*None of the proposed reforms*) means *not a single one* and fits the negative logic."
+    },
+    {
+      "id": "ft5-q27",
+      "type": "gap",
+      "topic": "verb-patterns",
+      "lessonSlug": "adjective-and-preposition-patterns",
+      "level": "B2",
+      "question": "Low-lying agricultural deltas are particularly vulnerable ___ saltwater intrusion during dry seasons.",
+      "answers": [
+        "to"
+      ],
+      "hint": "vulnerable + preposition",
+      "explanation": "**vulnerable to** (like *susceptible to* and *prone to*) always takes **to**."
+    },
+    {
+      "id": "ft5-q28",
+      "type": "mcq",
+      "topic": "adjectives-adverbs",
+      "lessonSlug": "enough-too-quite-rather",
+      "level": "B2",
+      "question": "The study found that the funding was ___ inadequate to modernise rural secondary schools.",
+      "options": [
+        "too much",
+        "enough",
+        "rather",
+        "such"
+      ],
+      "answerIndex": 2,
+      "explanation": "**rather** naturally modifies negative or critical adjectives (*rather inadequate*) in formal British/academic English."
+    },
+    {
+      "id": "ft5-q29",
+      "type": "mcq",
+      "topic": "reported-speech",
+      "lessonSlug": "reported-speech-statements",
+      "level": "B2",
+      "question": "Several economists warned that prolonged inflation ___ erode the purchasing power of fixed pensions.",
+      "options": [
+        "will",
+        "has",
+        "is going to",
+        "would"
+      ],
+      "answerIndex": 3,
+      "explanation": "After the past reporting verb *warned*, *will* backshifts to **would** (`would erode`)."
+    },
+    {
+      "id": "ft5-q30",
+      "type": "gap",
+      "topic": "prepositions",
+      "lessonSlug": "prepositions-of-time-and-place",
+      "level": "B1",
+      "question": "Between 2010 and 2020, household expenditure on digital subscriptions increased ___ nearly 300 percent.",
+      "answers": [
+        "by"
+      ],
+      "hint": "size of the increase ('by' vs 'to')",
+      "explanation": "Use **increase by + amount/percentage** (`increased by nearly 300 percent`) to show the margin of change."
+    },
+    {
+      "id": "ft5-q31",
+      "type": "mcq",
+      "topic": "clauses",
+      "lessonSlug": "participle-clauses",
+      "level": "C1",
+      "question": "___ from space, the rapid expansion of urban sprawl around megacities is unmistakable.",
+      "options": [
+        "Seen",
+        "Seeing",
+        "Having seen",
+        "To seeing"
+      ],
+      "answerIndex": 0,
+      "explanation": "Urban sprawl is *seen* (passive) from space, so the past participle **Seen** avoids a dangling modifier."
+    },
+    {
+      "id": "ft5-q32",
+      "type": "mcq",
+      "topic": "comparison",
+      "lessonSlug": "superlatives-and-so-such",
+      "level": "B1",
+      "question": "Among all the OECD countries surveyed, Finland recorded ___ gap between the highest- and lowest-performing schools.",
+      "options": [
+        "narrower",
+        "the narrowest",
+        "most narrowest",
+        "a narrowest"
+      ],
+      "answerIndex": 1,
+      "explanation": "Comparing among three or more countries (*Among all the OECD countries*) requires the superlative **the narrowest**."
+    },
+    {
+      "id": "ft5-q33",
+      "type": "gap",
+      "topic": "tenses",
+      "lessonSlug": "used-to-and-past-habits",
+      "level": "B1",
+      "question": "Although people ___ (use) to rely exclusively on print newspapers, most now read news on mobile apps.",
+      "answers": [
+        "used"
+      ],
+      "hint": "past habit contrasting with present",
+      "explanation": "Use **used to + base verb** (`used to rely`) for a past habit that no longer holds."
+    },
+    {
+      "id": "ft5-q34",
+      "type": "mcq",
+      "topic": "conjunctions",
+      "lessonSlug": "cause-effect-and-purpose-linkers",
+      "level": "B2",
+      "question": "Funding for preventative healthcare was slashed; ___, emergency admissions surged the following winter.",
+      "options": [
+        "because of",
+        "due to",
+        "consequently",
+        "so that"
+      ],
+      "answerIndex": 2,
+      "explanation": "**consequently** (after a semicolon, followed by a comma) links a cause clause to its result clause formally."
+    },
+    {
+      "id": "ft5-q35",
+      "type": "mcq",
+      "topic": "modals",
+      "lessonSlug": "modals-ability-and-possibility",
+      "level": "B1",
+      "question": "Without sustained investment in vocational schools, emerging industries ___ find enough qualified technicians.",
+      "options": [
+        "won't can",
+        "don't able to",
+        "couldn't be able to",
+        "will not be able to"
+      ],
+      "answerIndex": 3,
+      "explanation": "Future inability uses **will not be able to** (or *won't be able to*); English never combines two modals (*won't can*)."
+    },
+    {
+      "id": "ft5-q36",
+      "type": "gap",
+      "topic": "articles-nouns",
+      "lessonSlug": "countable-uncountable-and-quantifiers",
+      "level": "B1",
+      "question": "There is overwhelming ___ (evidence) that early bilingual education strengthens executive function.",
+      "answers": [
+        "evidence"
+      ],
+      "hint": "uncountable noun — singular form",
+      "explanation": "**Evidence** is uncountable in English (never *an evidence* or *evidences*)."
+    },
+    {
+      "id": "ft5-q37",
+      "type": "gap",
+      "topic": "passive",
+      "lessonSlug": "passive-voice-forms",
+      "level": "B2",
+      "question": "Strict privacy safeguards must ___ (put) in place before facial recognition is deployed in public transit.",
+      "answers": [
+        "be put"
+      ],
+      "hint": "modal passive: must + be + V3",
+      "explanation": "Modal passive uses **must be + past participle** (`must be put`). The past participle of *put* is *put*."
+    },
+    {
+      "id": "ft5-q38",
+      "type": "gap",
+      "topic": "relative-clauses",
+      "lessonSlug": "defining-relative-clauses",
+      "level": "B2",
+      "question": "The extent ___ which social media algorithms shape political opinions remains hotly debated.",
+      "answers": [
+        "to"
+      ],
+      "hint": "fixed formal phrase: 'the extent ___ which'",
+      "explanation": "The Band 8 academic structure is **the extent to which** (from *to a certain extent*)."
+    },
+    {
+      "id": "ft5-q39",
+      "type": "gap",
+      "topic": "word-order",
+      "lessonSlug": "emphasis-and-inversion",
+      "level": "C1",
+      "question": "Only by reforming teacher training ___ (can) rural schools close the achievement gap with urban centres.",
+      "answers": [
+        "can"
+      ],
+      "hint": "inversion after 'Only by + -ing'",
+      "explanation": "Fronting **Only by + -ing** requires modal-subject inversion: **Only by reforming teacher training can rural schools close...**."
+    },
+    {
+      "id": "ft5-q40",
+      "type": "gap",
+      "topic": "tenses",
+      "lessonSlug": "present-perfect-continuous",
+      "level": "B2",
+      "question": "Marine biologists ___ (warn) for years that overfishing could collapse coastal ecosystems.",
+      "answers": [
+        "have been warning",
+        "have warned"
+      ],
+      "hint": "repeated action continuing up to now ('for years')",
+      "explanation": "**have been warning** (present perfect continuous) highlights repeated warnings continuing into the present."
+    }
+  ]
+}

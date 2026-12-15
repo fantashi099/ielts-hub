@@ -15,6 +15,7 @@ export interface WritingProgress {
 export interface ProgressState {
   version: 1;
   lessons: Record<string, LessonProgress>;
+  finalTests: Record<string, LessonProgress>;
   words: Record<string, WordStatus>;
   writing: Record<string, WritingProgress>;
   streak: { last: string; days: number };
@@ -26,6 +27,7 @@ export const STORAGE_KEY = 'ielts-hub-progress-v1';
 export const EMPTY_PROGRESS: ProgressState = {
   version: 1,
   lessons: {},
+  finalTests: {},
   words: {},
   writing: {},
   streak: { last: '', days: 0 },
@@ -61,6 +63,7 @@ export function readProgress(): ProgressState {
       ...EMPTY_PROGRESS,
       ...parsed,
       lessons: parsed.lessons ?? {},
+      finalTests: parsed.finalTests ?? {},
       words: parsed.words ?? {},
       writing: parsed.writing ?? {},
       streak: parsed.streak ?? { last: '', days: 0 },

@@ -130,6 +130,66 @@ function validateGrammar(file, data, slugs) {
   if (mcq < 3 || gap < 3) err(file, `exercises need >=3 mcq and >=3 gap (mcq=${mcq}, gap=${gap})`);
 }
 
+// -------------------------------------------------------- grammar-tests ---
+function validateGrammarTest(file, data, slugs, grammarSlugs) {
+  const req = ['slug', 'number', 'title', 'titleVi', 'level', 'bandTarget', 'timeMinutes', 'description', 'focus', 'questions'];
+  for (const k of req) if (data[k] === undefined) err(file, `missing "${k}"`);
+  if (!isStr(data.slug)) err(file, 'slug must be a non-empty string');
+  else if (!/^[a-z0-9-]+$/.test(data.slug)) err(file, `slug "${data.slug}" must be lowercase a-z0-9-`);
+  else if (slugs.has(data.slug)) err(file, `duplicate slug "${data.slug}"`);
+  else slugs.add(data.slug);
+  if (!Number.isInteger(data.number) || data.number < 1) err(file, 'number must be a positive integer');
+  if (!isStr(data.title) || !isStr(data.titleVi)) err(file, 'title/titleVi missing');
+  if (!isStr(data.level) || !isStr(data.bandTarget)) err(file, 'level/bandTarget missing');
+  if (!Number.isInteger(data.timeMinutes) || data.timeMinutes < 10) err(file, 'timeMinutes must be integer >= 10');
+  if (!isStr(data.description) || !isStr(data.focus)) err(file, 'description/focus missing');
+
+  const qs = data.questions;
+  if (!Array.isArray(qs) || qs.length < 30 || qs.length > 60)
+    err(file, `questions must have 30-60 items (has ${qs?.length})`);
+  const ids = new Set();
+  const coveredTopics = new Set();
+  const answerDist = [0, 0, 0, 0];
+  let mcq = 0, gap = 0;
+  (qs || []).forEach((q, i) => {
+    const tag = `questions[${i}] "${q?.id ?? '?'}"`;
+    if (!isStr(q.id)) err(file, `${tag}: id missing`);
+    else if (ids.has(q.id)) err(file, `${tag}: duplicate id`);
+    else ids.add(q.id);
+    if (!grammarTopics.has(q.topic)) err(file, `${tag}: topic "${q.topic}" not allowed`);
+    else coveredTopics.add(q.topic);
+    if (!isStr(q.lessonSlug)) err(file, `${tag}: lessonSlug missing`);
+    else if (grammarSlugs.size > 0 && !grammarSlugs.has(q.lessonSlug))
+      err(file, `${tag}: unknown lessonSlug "${q.lessonSlug}"`);
+    if (!levels.has(q.level)) err(file, `${tag}: level "${q.level}" not in B1/B2/C1`);
+    if (!isStr(q.question)) err(file, `${tag}: question missing`);
+    if (!isStr(q.explanation)) err(file, `${tag}: explanation missing`);
+    if (q.type === 'mcq') {
+      mcq++;
+      if (!isStrArr(q.options, 4) || q.options.length !== 4)
+        err(file, `${tag}: mcq needs exactly 4 options`);
+      if (Array.isArray(q.options) && new Set(q.options.map((o) => o.trim().toLowerCase())).size !== q.options.length)
+        err(file, `${tag}: duplicate options`);
+      if (!Number.isInteger(q.answerIndex) || q.answerIndex < 0 || q.answerIndex >= (q.options?.length ?? 0))
+        err(file, `${tag}: answerIndex out of range`);
+      else answerDist[q.answerIndex] += 1;
+    } else if (q.type === 'gap') {
+      gap++;
+      if (!isStrArr(q.answers, 1)) err(file, `${tag}: gap needs answers[]`);
+      else if (q.answers.some((a) => a !== a.trim() || a !== a.toLowerCase()))
+        warn(file, `${tag}: answers should be lowercase, untrimmed-free`);
+      if (!q.question.includes('_')) warn(file, `${tag}: gap question has no "___" blank`);
+    } else err(file, `${tag}: type "${q.type}" must be mcq|gap`);
+  });
+  if (mcq < 15 || gap < 10) err(file, `questions need >=15 mcq and >=10 gap (mcq=${mcq}, gap=${gap})`);
+  for (const t of grammarTopics) {
+    if (!coveredTopics.has(t)) err(file, `missing grammar topic "${t}" — final test must cover all 16 topics`);
+  }
+  const maxDist = Math.max(...answerDist);
+  const minDist = Math.min(...answerDist);
+  if (maxDist - minDist > 4) warn(file, `mcq answerIndex distribution uneven: [${answerDist.join(', ')}]`);
+}
+
 // ------------------------------------------------------------- vocabulary ---
 const allWords = new Map();
 function validateVocab(file, data, slugs) {
@@ -319,6 +379,7 @@ function state(f) {
 
 function main() {
   const grammarSlugs = new Set();
+  const grammarTestSlugs = new Set();
   const vocabSlugs = new Set();
 
   const grammarFiles = listJson(path.join(CONTENT, 'grammar')).filter(inScope);
@@ -326,6 +387,13 @@ function main() {
   for (const f of grammarFiles) {
     const d = readJson(f);
     if (d) validateGrammar(f, d, grammarSlugs);
+  }
+
+  const grammarTestFiles = listJson(path.join(CONTENT, 'grammar-tests')).filter(inScope);
+  if (!ONLY && grammarTestFiles.length < 5) warn(path.join(CONTENT, 'grammar-tests'), `only ${grammarTestFiles.length} grammar final tests`);
+  for (const f of grammarTestFiles) {
+    const d = readJson(f);
+    if (d) validateGrammarTest(f, d, grammarTestSlugs, grammarSlugs);
   }
 
   const vocabFiles = listJson(path.join(CONTENT, 'vocabulary')).filter(inScope);
@@ -360,7 +428,7 @@ function main() {
   }
 
   const totalWords = [...allWords.keys()].length;
-  console.log(`\ncontent check — grammar:${grammarSlugs.size}  vocab sets:${vocabSlugs.size}  unique words:${totalWords}`);
+  console.log(`\ncontent check — grammar:${grammarSlugs.size}  final-tests:${grammarTestSlugs.size}  vocab sets:${vocabSlugs.size}  unique words:${totalWords}`);
 
   for (const w of warnings) console.log(`  warn  ${w}`);
   if (errors.length) {

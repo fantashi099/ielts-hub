@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ProgressDetail } from '@/components/ProgressDetail';
-import { getGrammarIndex, getStats, getVocabIndex } from '@/lib/content';
+import { getGrammarFinalTestIndex, getGrammarIndex, getStats, getVocabIndex } from '@/lib/content';
 
 export const metadata: Metadata = {
   title: 'Tiến độ học',
@@ -10,6 +10,7 @@ export const metadata: Metadata = {
 
 export default function ProgressPage() {
   const lessons = getGrammarIndex().filter((lesson) => lesson.ready);
+  const finalTests = getGrammarFinalTestIndex();
   const vocab = getVocabIndex().filter((set) => set.ready);
   const stats = getStats();
 
@@ -29,7 +30,7 @@ export default function ProgressPage() {
       </header>
 
       <div className="mt-8">
-        <ProgressDetail lessons={lessons} vocab={vocab} />
+        <ProgressDetail lessons={lessons} finalTests={finalTests} vocab={vocab} />
       </div>
 
       <nav className="mt-10 flex flex-wrap items-center justify-between gap-3 border-t border-ink-200 pt-6 dark:border-white/10">

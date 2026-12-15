@@ -1,0 +1,609 @@
+{
+  "slug": "test-1",
+  "number": 1,
+  "title": "Grammar Final Test 1 — Core Foundation",
+  "titleVi": "Final Test 1 — Tổng hợp nền tảng chuẩn Band 7.0",
+  "level": "B1–B2",
+  "bandTarget": "7.0",
+  "timeMinutes": 35,
+  "description": "Đề tổng hợp phủ đủ cả 16 nhóm ngữ pháp cốt lõi, tập trung vào các lỗi sai kinh điển khiến người học Việt mất điểm Grammatical Accuracy ở mức Band 6.5–7.0.",
+  "focus": "Độ chính xác thì, mạo từ, bị động, mệnh đề quan hệ, từ nối và mẫu động từ cốt lõi",
+  "questions": [
+    {
+      "id": "ft1-q01",
+      "type": "mcq",
+      "topic": "tenses",
+      "lessonSlug": "present-perfect-vs-past-simple",
+      "level": "B2",
+      "question": "Since 2018, municipal spending on renewable energy ___ by nearly 40 percent.",
+      "options": [
+        "rose",
+        "has risen",
+        "was rising",
+        "had risen"
+      ],
+      "answerIndex": 1,
+      "explanation": "**Since 2018** marks an unfinished time period continuing into the present, so the present perfect **has risen** is required."
+    },
+    {
+      "id": "ft1-q02",
+      "type": "mcq",
+      "topic": "articles-nouns",
+      "lessonSlug": "articles-a-an-the",
+      "level": "B1",
+      "question": "Governments should invest in ___ public healthcare system that every citizen can afford.",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "— (no article)"
+      ],
+      "answerIndex": 0,
+      "explanation": "A singular countable noun (*public healthcare system*) mentioned for the first time as one example of a type takes the indefinite article **a**."
+    },
+    {
+      "id": "ft1-q03",
+      "type": "gap",
+      "topic": "conditionals",
+      "lessonSlug": "zero-and-first-conditional",
+      "level": "B1",
+      "question": "If commuters ___ (switch) to electric buses, urban air quality will improve noticeably.",
+      "answers": [
+        "switch"
+      ],
+      "hint": "first conditional — if-clause",
+      "explanation": "In a **first conditional** sentence, the *if*-clause uses the **present simple** (`switch`), not *will*."
+    },
+    {
+      "id": "ft1-q04",
+      "type": "mcq",
+      "topic": "passive",
+      "lessonSlug": "passive-voice-forms",
+      "level": "B2",
+      "question": "More than two million tonnes of plastic waste ___ into coastal waters every year.",
+      "options": [
+        "dump",
+        "have dumped",
+        "are dumped",
+        "were dumping"
+      ],
+      "answerIndex": 2,
+      "explanation": "The subject (*plastic waste*) receives the action, and *every year* signals a regular fact → present simple passive **are dumped**."
+    },
+    {
+      "id": "ft1-q05",
+      "type": "mcq",
+      "topic": "modals",
+      "lessonSlug": "modals-obligation-and-advice",
+      "level": "B2",
+      "question": "Applicants ___ submit original paper copies because the university now accepts digital transcripts.",
+      "options": [
+        "mustn't",
+        "don't have to",
+        "shouldn't have",
+        "can't"
+      ],
+      "answerIndex": 1,
+      "explanation": "**don't have to** expresses lack of necessity, whereas *mustn't* expresses prohibition."
+    },
+    {
+      "id": "ft1-q06",
+      "type": "gap",
+      "topic": "verb-patterns",
+      "lessonSlug": "gerund-vs-infinitive",
+      "level": "B2",
+      "question": "Several major retailers have avoided ___ (use) single-use packaging in their stores.",
+      "answers": [
+        "using"
+      ],
+      "hint": "avoid + -ing or to-infinitive?",
+      "explanation": "The verb **avoid** is always followed by a gerund (**-ing**): *avoid using*."
+    },
+    {
+      "id": "ft1-q07",
+      "type": "mcq",
+      "topic": "relative-clauses",
+      "lessonSlug": "defining-relative-clauses",
+      "level": "B2",
+      "question": "Students ___ parents read to them regularly tend to develop stronger literacy skills.",
+      "options": [
+        "who",
+        "which",
+        "whom",
+        "whose"
+      ],
+      "answerIndex": 3,
+      "explanation": "**whose** is the possessive relative pronoun meaning *the parents of whom*."
+    },
+    {
+      "id": "ft1-q08",
+      "type": "mcq",
+      "topic": "conjunctions",
+      "lessonSlug": "contrast-linkers",
+      "level": "B2",
+      "question": "___ the high cost of solar panels, household adoption has grown rapidly over the last five years.",
+      "options": [
+        "Despite",
+        "Although",
+        "Whereas",
+        "Even though"
+      ],
+      "answerIndex": 0,
+      "explanation": "**Despite** is followed by a noun phrase (*the high cost of solar panels*), whereas *although*, *even though*, and *whereas* require a full clause."
+    },
+    {
+      "id": "ft1-q09",
+      "type": "gap",
+      "topic": "tenses",
+      "lessonSlug": "past-simple-and-past-continuous",
+      "level": "B1",
+      "question": "While engineers ___ (inspect) the old bridge, they discovered deep cracks in its foundation.",
+      "answers": [
+        "were inspecting"
+      ],
+      "hint": "background action interrupted in the past",
+      "explanation": "Use the **past continuous** (`were inspecting`) for an ongoing background action interrupted by a past simple event (*discovered*)."
+    },
+    {
+      "id": "ft1-q10",
+      "type": "mcq",
+      "topic": "prepositions",
+      "lessonSlug": "prepositions-of-time-and-place",
+      "level": "B1",
+      "question": "The new metro line is scheduled to open ___ Monday morning after three years of delays.",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "by"
+      ],
+      "answerIndex": 2,
+      "explanation": "Specific days and parts of a specific day (*Monday morning*) take the preposition **on**."
+    },
+    {
+      "id": "ft1-q11",
+      "type": "mcq",
+      "topic": "comparison",
+      "lessonSlug": "comparatives-and-much-far",
+      "level": "B1",
+      "question": "Travelling by high-speed rail is ___ more environmentally friendly than taking domestic flights.",
+      "options": [
+        "very",
+        "so",
+        "too",
+        "far"
+      ],
+      "answerIndex": 3,
+      "explanation": "Use **far** or **much** (never *very*) to intensify a comparative adjective (*far more environmentally friendly*)."
+    },
+    {
+      "id": "ft1-q12",
+      "type": "gap",
+      "topic": "reported-speech",
+      "lessonSlug": "reported-speech-statements",
+      "level": "B2",
+      "question": "The minister announced that the new housing policy ___ (take) effect the following month.",
+      "answers": [
+        "would take"
+      ],
+      "hint": "backshift of 'will take'",
+      "explanation": "In reported speech with a past reporting verb (*announced*), *will* backshifts to **would** (`would take`)."
+    },
+    {
+      "id": "ft1-q13",
+      "type": "mcq",
+      "topic": "pronouns-determiners",
+      "lessonSlug": "determiners-all-most-none",
+      "level": "B2",
+      "question": "___ of the two proposed railway routes passes through the protected wetland.",
+      "options": [
+        "Neither",
+        "None",
+        "All",
+        "Every"
+      ],
+      "answerIndex": 0,
+      "explanation": "**Neither** refers to zero out of **two** items and takes a singular verb (*passes*). *None* is used for three or more."
+    },
+    {
+      "id": "ft1-q14",
+      "type": "mcq",
+      "topic": "adjectives-adverbs",
+      "lessonSlug": "adjective-order-and-ed-ing-adjectives",
+      "level": "B1",
+      "question": "Many graduates felt deeply ___ when entry-level salaries failed to keep pace with inflation.",
+      "options": [
+        "frustrating",
+        "frustrated",
+        "frustrate",
+        "frustration"
+      ],
+      "answerIndex": 1,
+      "explanation": "**-ed** adjectives describe how people feel (*felt frustrated*); **-ing** adjectives describe the cause (*a frustrating situation*)."
+    },
+    {
+      "id": "ft1-q15",
+      "type": "gap",
+      "topic": "tenses",
+      "lessonSlug": "past-perfect-and-past-perfect-continuous",
+      "level": "B2",
+      "question": "By the time the rescue team arrived, local volunteers ___ (already / clear) the main road.",
+      "answers": [
+        "had already cleared"
+      ],
+      "hint": "earlier past action before 'arrived'",
+      "explanation": "An action completed before another past point (*arrived*) uses the **past perfect**: **had already cleared**."
+    },
+    {
+      "id": "ft1-q16",
+      "type": "mcq",
+      "topic": "word-order",
+      "lessonSlug": "word-order-verb-object-place-time",
+      "level": "B2",
+      "question": "Which sentence has the most natural English word order?",
+      "options": [
+        "The committee published in Geneva yesterday its annual report.",
+        "The committee published yesterday its annual report in Geneva.",
+        "The committee published its annual report in Geneva yesterday.",
+        "The committee in Geneva published its annual report yesterday."
+      ],
+      "answerIndex": 2,
+      "explanation": "English keeps **verb + object** together, followed by **place** and then **time**: *published its annual report (O) in Geneva (P) yesterday (T)*."
+    },
+    {
+      "id": "ft1-q17",
+      "type": "mcq",
+      "topic": "articles-nouns",
+      "lessonSlug": "countable-uncountable-and-quantifiers",
+      "level": "B1",
+      "question": "The report provides ___ useful information about how urban design affects mental health.",
+      "options": [
+        "a",
+        "many",
+        "several",
+        "a great deal of"
+      ],
+      "answerIndex": 3,
+      "explanation": "**Information** is an uncountable noun, so it pairs with **a great deal of** (not *a*, *many*, or *several*)."
+    },
+    {
+      "id": "ft1-q18",
+      "type": "gap",
+      "topic": "conditionals",
+      "lessonSlug": "second-conditional-and-wish",
+      "level": "B2",
+      "question": "If cities ___ (invest) more in cycling lanes, fewer residents would rely on private cars.",
+      "answers": [
+        "invested"
+      ],
+      "hint": "second conditional — unreal present/future",
+      "explanation": "A **second conditional** uses the **past simple** (`invested`) in the *if*-clause paired with *would + base verb*."
+    },
+    {
+      "id": "ft1-q19",
+      "type": "mcq",
+      "topic": "verb-patterns",
+      "lessonSlug": "verb-object-infinitive-patterns",
+      "level": "B2",
+      "question": "The new regulation encourages small businesses ___ cleaner production methods.",
+      "options": [
+        "to adopt",
+        "adopting",
+        "adopt",
+        "adopted"
+      ],
+      "answerIndex": 0,
+      "explanation": "**encourage + object + to-infinitive** is the standard pattern: *encourages small businesses to adopt*."
+    },
+    {
+      "id": "ft1-q20",
+      "type": "mcq",
+      "topic": "phrasal-verbs",
+      "lessonSlug": "phrasal-verbs-for-ielts",
+      "level": "B2",
+      "question": "The researchers decided to ___ a long-term study into the effects of sleep deprivation.",
+      "options": [
+        "put off",
+        "carry out",
+        "turn down",
+        "break down"
+      ],
+      "answerIndex": 1,
+      "explanation": "**carry out** means *conduct* or *perform* (a study, experiment, or survey)."
+    },
+    {
+      "id": "ft1-q21",
+      "type": "gap",
+      "topic": "passive",
+      "lessonSlug": "passive-voice-forms",
+      "level": "B2",
+      "question": "A new desalination plant ___ (build) on the southern coast right now to prevent water shortages.",
+      "answers": [
+        "is being built"
+      ],
+      "hint": "present continuous passive",
+      "explanation": "**right now** indicates an action in progress, and the plant receives the action → present continuous passive **is being built**."
+    },
+    {
+      "id": "ft1-q22",
+      "type": "mcq",
+      "topic": "clauses",
+      "lessonSlug": "participle-clauses",
+      "level": "C1",
+      "question": "___ with mounting debt, the local authority was forced to delay the stadium project.",
+      "options": [
+        "Facing",
+        "To face",
+        "Faced",
+        "Having face"
+      ],
+      "answerIndex": 2,
+      "explanation": "The passive participle **Faced with** means *Because it was faced with* and matches the subject *the local authority*."
+    },
+    {
+      "id": "ft1-q23",
+      "type": "mcq",
+      "topic": "modals",
+      "lessonSlug": "modals-deduction-and-speculation",
+      "level": "B2",
+      "question": "The streetlights are still off even though it is already dark; there ___ be a power cut in this district.",
+      "options": [
+        "can't",
+        "would",
+        "need",
+        "must"
+      ],
+      "answerIndex": 3,
+      "explanation": "**must** expresses a strong logical deduction in the present based on visible evidence."
+    },
+    {
+      "id": "ft1-q24",
+      "type": "gap",
+      "topic": "prepositions",
+      "lessonSlug": "dependent-prepositions",
+      "level": "B2",
+      "question": "Excessive screen time is closely associated ___ poor concentration among adolescents.",
+      "answers": [
+        "with"
+      ],
+      "hint": "associated + preposition",
+      "explanation": "The fixed academic collocation is **be associated with**."
+    },
+    {
+      "id": "ft1-q25",
+      "type": "mcq",
+      "topic": "tenses",
+      "lessonSlug": "used-to-and-past-habits",
+      "level": "B1",
+      "question": "Before online banking became common, customers ___ queue at local branches every Friday.",
+      "options": [
+        "used to",
+        "are used to",
+        "use to",
+        "were using to"
+      ],
+      "answerIndex": 0,
+      "explanation": "**used to + base verb** describes a regular past habit that no longer happens. *be used to* means *be accustomed to* and takes *-ing*."
+    },
+    {
+      "id": "ft1-q26",
+      "type": "mcq",
+      "topic": "conjunctions",
+      "lessonSlug": "cause-effect-and-purpose-linkers",
+      "level": "B2",
+      "question": "The airport was closed for six hours ___ heavy fog reduced visibility to under fifty metres.",
+      "options": [
+        "because of",
+        "because",
+        "due to",
+        "owing to"
+      ],
+      "answerIndex": 1,
+      "explanation": "**because** introduces a full clause (*heavy fog reduced visibility...*), while *because of*, *due to*, and *owing to* take a noun phrase."
+    },
+    {
+      "id": "ft1-q27",
+      "type": "gap",
+      "topic": "comparison",
+      "lessonSlug": "superlatives-and-so-such",
+      "level": "B1",
+      "question": "The drought was ___ severe that thousands of farmers lost their entire harvest.",
+      "answers": [
+        "so"
+      ],
+      "hint": "so + adjective vs such + noun",
+      "explanation": "Use **so + adjective + that** (`so severe that`). *Such* requires a noun (*such a severe drought that*)."
+    },
+    {
+      "id": "ft1-q28",
+      "type": "mcq",
+      "topic": "relative-clauses",
+      "lessonSlug": "non-defining-relative-clauses",
+      "level": "C1",
+      "question": "Copenhagen, ___ is widely praised for its cycling infrastructure, aims to become carbon-neutral.",
+      "options": [
+        "that",
+        "where",
+        "which",
+        "what"
+      ],
+      "answerIndex": 2,
+      "explanation": "In a **non-defining relative clause** (between commas), **which** refers to a thing/place as the subject of the clause; *that* cannot be used after a comma."
+    },
+    {
+      "id": "ft1-q29",
+      "type": "mcq",
+      "topic": "adjectives-adverbs",
+      "lessonSlug": "enough-too-quite-rather",
+      "level": "B2",
+      "question": "The current subway network is not ___ to handle the projected rise in daily passengers.",
+      "options": [
+        "enough large",
+        "too large",
+        "large too",
+        "large enough"
+      ],
+      "answerIndex": 3,
+      "explanation": "**enough** comes **after** adjectives and adverbs (`large enough`), whereas it comes before nouns (*enough capacity*)."
+    },
+    {
+      "id": "ft1-q30",
+      "type": "gap",
+      "topic": "tenses",
+      "lessonSlug": "future-forms-will-and-going-to",
+      "level": "B1",
+      "question": "Look at the dark clouds gathering over the harbour — it ___ (rain) before the ceremony starts.",
+      "answers": [
+        "is going to rain",
+        "'s going to rain"
+      ],
+      "hint": "prediction based on present evidence",
+      "explanation": "Use **be going to** (`is going to rain`) for predictions backed by clear present evidence (*dark clouds gathering*)."
+    },
+    {
+      "id": "ft1-q31",
+      "type": "mcq",
+      "topic": "reported-speech",
+      "lessonSlug": "reported-questions-and-commands",
+      "level": "B2",
+      "question": "The interviewer asked the candidate why ___ to work in public policy.",
+      "options": [
+        "she wanted",
+        "did she want",
+        "does she want",
+        "wants she"
+      ],
+      "answerIndex": 0,
+      "explanation": "Reported questions keep **statement word order** (subject + verb) without *do/does/did*: *why she wanted*."
+    },
+    {
+      "id": "ft1-q32",
+      "type": "mcq",
+      "topic": "pronouns-determiners",
+      "lessonSlug": "referencing-this-that-such",
+      "level": "B2",
+      "question": "Factories continue to release untreated waste into rivers; ___ practice threatens rural drinking water.",
+      "options": [
+        "those",
+        "this",
+        "these",
+        "them"
+      ],
+      "answerIndex": 1,
+      "explanation": "**this + singular noun** (*this practice*) is a classic academic referencing device that sums up the preceding clause."
+    },
+    {
+      "id": "ft1-q33",
+      "type": "gap",
+      "topic": "modals",
+      "lessonSlug": "modals-ability-and-possibility",
+      "level": "B1",
+      "question": "Despite the severe storm, the coastal ferry ___ (manage) to reach the island safely last night.",
+      "answers": [
+        "managed"
+      ],
+      "hint": "specific past achievement (not 'could')",
+      "explanation": "For a single successful past achievement, use **managed to** (or *was able to*) rather than *could*."
+    },
+    {
+      "id": "ft1-q34",
+      "type": "mcq",
+      "topic": "verb-patterns",
+      "lessonSlug": "prefer-would-rather-had-better",
+      "level": "B2",
+      "question": "Many young professionals would rather ___ remotely than commute for two hours each day.",
+      "options": [
+        "to work",
+        "working",
+        "work",
+        "worked"
+      ],
+      "answerIndex": 2,
+      "explanation": "**would rather** is followed by the bare infinitive (**work**) when the subject is the same for both actions."
+    },
+    {
+      "id": "ft1-q35",
+      "type": "mcq",
+      "topic": "articles-nouns",
+      "lessonSlug": "singular-plural-and-compound-nouns",
+      "level": "B2",
+      "question": "The ministry approved a ___ programme to retrain workers affected by automation.",
+      "options": [
+        "five-years",
+        "five years'",
+        "five years",
+        "five-year"
+      ],
+      "answerIndex": 3,
+      "explanation": "In a hyphenated compound modifier before a noun, the noun stays singular: **a five-year programme**."
+    },
+    {
+      "id": "ft1-q36",
+      "type": "gap",
+      "topic": "conjunctions",
+      "lessonSlug": "condition-and-concession-linkers",
+      "level": "C1",
+      "question": "___ governments tighten emissions standards soon, coastal cities will face far higher flood costs.",
+      "answers": [
+        "unless"
+      ],
+      "hint": "means 'if ... not'",
+      "explanation": "**Unless** means *if ... not* (`Unless governments tighten...` = *If governments do not tighten...*)."
+    },
+    {
+      "id": "ft1-q37",
+      "type": "mcq",
+      "topic": "relative-clauses",
+      "lessonSlug": "reduced-relative-clauses",
+      "level": "C1",
+      "question": "The data ___ in the 2024 census reveals a sharp decline in rural populations.",
+      "options": [
+        "collected",
+        "collecting",
+        "which collected",
+        "to collecting"
+      ],
+      "answerIndex": 0,
+      "explanation": "A passive relative clause (*which was collected*) reduces to the past participle **collected**."
+    },
+    {
+      "id": "ft1-q38",
+      "type": "gap",
+      "topic": "passive",
+      "lessonSlug": "passive-in-academic-writing",
+      "level": "C1",
+      "question": "In the first stage of recycling, plastic bottles ___ (sort) by colour before they are washed.",
+      "answers": [
+        "are sorted"
+      ],
+      "hint": "present simple passive for a process",
+      "explanation": "IELTS Task 1 process descriptions use the **present simple passive** (`are sorted`) to focus on each step."
+    },
+    {
+      "id": "ft1-q39",
+      "type": "gap",
+      "topic": "conditionals",
+      "lessonSlug": "third-conditional-and-mixed",
+      "level": "C1",
+      "question": "If the airline ___ (maintain) its fleet properly, the technical failure would not have occurred.",
+      "answers": [
+        "had maintained"
+      ],
+      "hint": "third conditional — unreal past",
+      "explanation": "The **third conditional** pairs **had + past participle** (`had maintained`) in the *if*-clause with *would (not) have + V3*."
+    },
+    {
+      "id": "ft1-q40",
+      "type": "gap",
+      "topic": "word-order",
+      "lessonSlug": "emphasis-and-inversion",
+      "level": "C1",
+      "question": "Not only ___ (do) urban parks cool the air, but they also reduce stress levels among residents.",
+      "answers": [
+        "do"
+      ],
+      "hint": "negative inversion after 'Not only'",
+      "explanation": "When **Not only** opens a sentence, invert the auxiliary and subject: **Not only do urban parks cool...**."
+    }
+  ]
+}

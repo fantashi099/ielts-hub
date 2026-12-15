@@ -177,8 +177,8 @@ export default async function GrammarLessonPage({ params }: { params: Promise<{ 
                 Bài tiếp: {next.titleVi} →
               </Link>
             ) : (
-              <Link href="/writing" className="btn-primary !justify-end">
-                Học xong ngữ pháp? Sang Writing →
+              <Link href="/grammar/final-tests" className="btn-primary !justify-end">
+                Học xong ngữ pháp? Làm 5 đề Final Tests →
               </Link>
             )}
           </nav>
@@ -218,6 +218,12 @@ export default async function GrammarLessonPage({ params }: { params: Promise<{ 
                 Luyện thêm
               </p>
               <div className="mt-2.5 space-y-2">
+                <Link
+                  href="/grammar/final-tests"
+                  className="block text-[13px] font-semibold text-brand-700 transition hover:underline dark:text-brand-300"
+                >
+                  5 đề Final Tests tổng hợp →
+                </Link>
                 <Link
                   href="/vocabulary"
                   className="block text-[13px] text-ink-600 transition hover:text-brand-700 dark:text-ink-300 dark:hover:text-brand-300"

@@ -64,6 +64,25 @@ export interface GrammarLesson {
   exercises: GrammarExercise[];
 }
 
+export interface GrammarFinalTestQuestion extends GrammarExercise {
+  topic: GrammarTopic;
+  lessonSlug: string;
+  level: Level;
+}
+
+export interface GrammarFinalTest {
+  slug: string;
+  number: number;
+  title: string;
+  titleVi: string;
+  level: string;
+  bandTarget: string;
+  timeMinutes: number;
+  description: string;
+  focus: string;
+  questions: GrammarFinalTestQuestion[];
+}
+
 // -----------------------------------------------------------------------------
 // Vocabulary
 // -----------------------------------------------------------------------------

@@ -4,13 +4,15 @@ import Link from 'next/link';
 import { useMemo } from 'react';
 import { useProgress } from '@/components/ProgressProvider';
 import { LEVEL_LABEL } from '@/lib/labels';
-import type { LessonIndexItem, VocabSetIndexItem } from '@/lib/content';
+import type { GrammarFinalTestMeta, LessonIndexItem, VocabSetIndexItem } from '@/lib/content';
 
 export function ProgressDetail({
   lessons,
+  finalTests,
   vocab,
 }: {
   lessons: LessonIndexItem[];
+  finalTests: GrammarFinalTestMeta[];
   vocab: VocabSetIndexItem[];
 }) {
   const { state, summary, ready, reset } = useProgress();
@@ -18,6 +20,11 @@ export function ProgressDetail({
   const done = useMemo(
     () => lessons.filter((lesson) => state.lessons[lesson.slug]),
     [lessons, state.lessons],
+  );
+
+  const doneFinalTests = useMemo(
+    () => finalTests.filter((test) => state.finalTests[test.slug]),
+    [finalTests, state.finalTests],
   );
 
   const knownBySet = useMemo(() => {
@@ -94,6 +101,64 @@ export function ProgressDetail({
                         percent >= 80
                           ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300'
                           : percent >= 50
+                            ? 'bg-gold-100 text-gold-700 dark:bg-gold-400/20 dark:text-gold-200'
+                            : 'bg-rose-100 text-rose-700 dark:bg-rose-500/20 dark:text-rose-300'
+                      }`}
+                    >
+                      {entry.score}/{entry.total}
+                    </span>
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
+        )}
+      </section>
+
+      <section>
+        <div className="flex flex-wrap items-end justify-between gap-2">
+          <h2 className="font-display text-xl font-semibold text-ink-900 dark:text-white">
+            Final Tests ngữ pháp ({doneFinalTests.length}/{finalTests.length})
+          </h2>
+          <Link
+            href="/grammar/final-tests"
+            className="text-xs font-semibold text-brand-700 hover:underline dark:text-brand-300"
+          >
+            Mở tổ hợp 5 đề →
+          </Link>
+        </div>
+        {doneFinalTests.length === 0 ? (
+          <p className="mt-2 text-sm text-ink-500 dark:text-ink-400">
+            Chưa hoàn thành đề Final Test nào. Thử sức với{' '}
+            <Link href="/grammar/final-tests" className="underline">
+              5 đề tổng hợp 200 câu
+            </Link>
+            .
+          </p>
+        ) : (
+          <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+            {doneFinalTests.map((test) => {
+              const entry = state.finalTests[test.slug];
+              const percent = entry.total ? Math.round((entry.score / entry.total) * 100) : 0;
+              return (
+                <li key={test.slug}>
+                  <Link
+                    href={`/grammar/final-tests/${test.slug}`}
+                    className="flex items-center justify-between gap-3 rounded-xl border border-ink-200 bg-white/70 px-3.5 py-2.5 transition hover:border-brand-300 dark:border-white/10 dark:bg-white/[0.03]"
+                  >
+                    <span className="min-w-0">
+                      <span className="block truncate text-[13.5px] font-medium text-ink-900 dark:text-white">
+                        {test.titleVi}
+                      </span>
+                      <span className="block text-[11px] text-ink-500 dark:text-ink-400">
+                        {test.level} · Band {test.bandTarget} · {entry.attempts} lần làm
+                      </span>
+                    </span>
+                    <span
+                      className={`shrink-0 rounded-lg px-2 py-1 text-[11px] font-bold ${
+                        percent >= 80
+                          ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300'
+                          : percent >= 65
                             ? 'bg-gold-100 text-gold-700 dark:bg-gold-400/20 dark:text-gold-200'
                             : 'bg-rose-100 text-rose-700 dark:bg-rose-500/20 dark:text-rose-300'
                       }`}

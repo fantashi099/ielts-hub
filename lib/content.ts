@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import type {
   BandDescriptors,
+  GrammarFinalTest,
   GrammarLesson,
   StudyPlan,
   VocabSet,
@@ -121,6 +122,56 @@ export function getGrammarLesson(slug: string): GrammarLesson | null {
   return readCached<GrammarLesson>(
     `grammar:${slug}.json`,
     path.join(CONTENT_DIR, 'grammar', `${slug}.json`),
+  );
+}
+
+// ------------------------------------------------------- grammar final tests --
+
+export interface GrammarFinalTestMeta {
+  slug: string;
+  number: number;
+  title: string;
+  titleVi: string;
+  level: string;
+  bandTarget: string;
+  timeMinutes: number;
+  description: string;
+  focus: string;
+  questionCount: number;
+  topicCount: number;
+}
+
+export function getGrammarFinalTests(): GrammarFinalTest[] {
+  const dir = path.join(CONTENT_DIR, 'grammar-tests');
+  const tests: GrammarFinalTest[] = [];
+  for (const file of listJson(dir)) {
+    const data = readCached<GrammarFinalTest>(`grammar-test:${file}`, path.join(dir, file));
+    if (data?.slug) tests.push(data);
+  }
+  return tests.sort((a, b) => a.number - b.number);
+}
+
+export function getGrammarFinalTestIndex(): GrammarFinalTestMeta[] {
+  return getGrammarFinalTests().map((test) => ({
+    slug: test.slug,
+    number: test.number,
+    title: test.title,
+    titleVi: test.titleVi,
+    level: test.level,
+    bandTarget: test.bandTarget,
+    timeMinutes: test.timeMinutes,
+    description: test.description,
+    focus: test.focus,
+    questionCount: test.questions.length,
+    topicCount: new Set(test.questions.map((q) => q.topic)).size,
+  }));
+}
+
+export function getGrammarFinalTest(slug: string): GrammarFinalTest | null {
+  if (!/^[a-z0-9-]+$/.test(slug)) return null;
+  return readCached<GrammarFinalTest>(
+    `grammar-test:${slug}.json`,
+    path.join(CONTENT_DIR, 'grammar-tests', `${slug}.json`),
   );
 }
 

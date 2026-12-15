@@ -1,0 +1,611 @@
+{
+  "slug": "test-2",
+  "number": 2,
+  "title": "Grammar Final Test 2 — Academic Writing Precision",
+  "titleVi": "Final Test 2 — Thực chiến văn phong IELTS Band 7.0–7.5",
+  "level": "B2",
+  "bandTarget": "7.5",
+  "timeMinutes": 35,
+  "description": "Đề tổng hợp toàn bộ 16 nhóm ngữ pháp trong ngữ cảnh IELTS Task 1 (xu hướng, quy trình) và Task 2 (lập luận học thuật), rèn tốc độ nhận diện cấu trúc chính xác.",
+  "focus": "Ngôn ngữ xu hướng Task 1, liên kết lập luận Task 2, bị động học thuật và mẫu động từ – giới từ",
+  "questions": [
+    {
+      "id": "ft2-q01",
+      "type": "mcq",
+      "topic": "tenses",
+      "lessonSlug": "present-simple-and-continuous",
+      "level": "B1",
+      "question": "At present, an increasing proportion of university lectures ___ available through online platforms.",
+      "options": [
+        "are becoming",
+        "become",
+        "became",
+        "had become"
+      ],
+      "answerIndex": 0,
+      "explanation": "**At present** combined with a changing trend (*an increasing proportion*) calls for the **present continuous** (`are becoming`)."
+    },
+    {
+      "id": "ft2-q02",
+      "type": "mcq",
+      "topic": "passive",
+      "lessonSlug": "impersonal-and-causative-passive",
+      "level": "C1",
+      "question": "It ___ that rising housing costs are the main driver of delayed marriage in East Asia.",
+      "options": [
+        "widely believes",
+        "is widely believed",
+        "has widely believing",
+        "was widely believe"
+      ],
+      "answerIndex": 1,
+      "explanation": "The impersonal academic structure is **It is + adverb + past participle + that**: *It is widely believed that...*."
+    },
+    {
+      "id": "ft2-q03",
+      "type": "gap",
+      "topic": "tenses",
+      "lessonSlug": "present-perfect-continuous",
+      "level": "B2",
+      "question": "Scientists ___ (monitor) glacial melt in the region for more than three decades, and the pace is still accelerating.",
+      "answers": [
+        "have been monitoring",
+        "have monitored"
+      ],
+      "hint": "ongoing activity for 30+ years",
+      "explanation": "Use **have been monitoring** (present perfect continuous) to highlight a continuous activity that started in the past and is still underway."
+    },
+    {
+      "id": "ft2-q04",
+      "type": "mcq",
+      "topic": "conjunctions",
+      "lessonSlug": "contrast-linkers",
+      "level": "B2",
+      "question": "Renewable energy investment doubled in Europe, ___ coal consumption continued to climb in several developing economies.",
+      "options": [
+        "despite",
+        "in spite of",
+        "whereas",
+        "however"
+      ],
+      "answerIndex": 2,
+      "explanation": "**whereas** joins two contrasting clauses in one sentence after a comma. *However* cannot join two independent clauses with only a comma."
+    },
+    {
+      "id": "ft2-q05",
+      "type": "mcq",
+      "topic": "articles-nouns",
+      "lessonSlug": "articles-advanced-zero-article",
+      "level": "C1",
+      "question": "___ access to clean drinking water should be treated as a fundamental human right.",
+      "options": [
+        "A",
+        "An",
+        "The",
+        "— (no article)"
+      ],
+      "answerIndex": 3,
+      "explanation": "An abstract uncountable noun used in a general sense (**access to clean drinking water**) takes the **zero article**."
+    },
+    {
+      "id": "ft2-q06",
+      "type": "gap",
+      "topic": "verb-patterns",
+      "lessonSlug": "adjective-and-preposition-patterns",
+      "level": "B2",
+      "question": "Many elderly citizens are reluctant ___ (adopt) cashless payment apps without in-person training.",
+      "answers": [
+        "to adopt"
+      ],
+      "hint": "reluctant + infinitive",
+      "explanation": "Adjectives expressing willingness or hesitation (*reluctant, willing, eager*) take a **to-infinitive**: *reluctant to adopt*."
+    },
+    {
+      "id": "ft2-q07",
+      "type": "mcq",
+      "topic": "modals",
+      "lessonSlug": "modal-perfects-past-speculation",
+      "level": "C1",
+      "question": "The city council ___ expanded the drainage network earlier; doing so would have prevented last autumn's floods.",
+      "options": [
+        "should have",
+        "must have",
+        "may have",
+        "would rather have"
+      ],
+      "answerIndex": 0,
+      "explanation": "**should have + past participle** expresses criticism or regret about a past action that did not happen."
+    },
+    {
+      "id": "ft2-q08",
+      "type": "mcq",
+      "topic": "relative-clauses",
+      "lessonSlug": "non-defining-relative-clauses",
+      "level": "C1",
+      "question": "Car ownership rose by 25 percent in five years, ___ placed severe strain on inner-city roads.",
+      "options": [
+        "that",
+        "which",
+        "what",
+        "where"
+      ],
+      "answerIndex": 1,
+      "explanation": "A **sentential relative clause** referring back to the entire previous clause always uses **, which**."
+    },
+    {
+      "id": "ft2-q09",
+      "type": "gap",
+      "topic": "tenses",
+      "lessonSlug": "future-perfect-and-future-continuous",
+      "level": "C1",
+      "question": "By 2035, automated delivery drones ___ (replace) a large share of short-distance courier trips.",
+      "answers": [
+        "will have replaced"
+      ],
+      "hint": "completed before a future deadline ('By 2035')",
+      "explanation": "**By + future year** requires the **future perfect** (`will have replaced`) for an action completed before that point."
+    },
+    {
+      "id": "ft2-q10",
+      "type": "mcq",
+      "topic": "conditionals",
+      "lessonSlug": "second-conditional-and-wish",
+      "level": "B2",
+      "question": "Many working parents wish their employers ___ more flexible childcare support.",
+      "options": [
+        "offer",
+        "will offer",
+        "offered",
+        "have offered"
+      ],
+      "answerIndex": 2,
+      "explanation": "**wish + past simple** (`offered`) expresses dissatisfaction with a present reality."
+    },
+    {
+      "id": "ft2-q11",
+      "type": "mcq",
+      "topic": "adjectives-adverbs",
+      "lessonSlug": "adverbs-and-adverb-placement",
+      "level": "B2",
+      "question": "Public trust in traditional news outlets has ___ declined over the past decade.",
+      "options": [
+        "steady",
+        "steadiness",
+        "more steady",
+        "steadily"
+      ],
+      "answerIndex": 3,
+      "explanation": "An adverb (**steadily**) is needed to modify the verb *declined*, placed neatly between the auxiliary and main verb."
+    },
+    {
+      "id": "ft2-q12",
+      "type": "gap",
+      "topic": "prepositions",
+      "lessonSlug": "dependent-prepositions",
+      "level": "B2",
+      "question": "There has been a sharp increase ___ the number of students studying abroad since 2015.",
+      "answers": [
+        "in"
+      ],
+      "hint": "an increase + preposition + category",
+      "explanation": "Use **increase/rise/drop + in** before the thing that changes (*an increase in the number of...*); *of* is used before a numerical amount (*an increase of 10%*)."
+    },
+    {
+      "id": "ft2-q13",
+      "type": "mcq",
+      "topic": "pronouns-determiners",
+      "lessonSlug": "referencing-this-that-such",
+      "level": "B2",
+      "question": "The literacy rate in urban districts was 96 percent, compared with ___ of only 78 percent in remote villages.",
+      "options": [
+        "that",
+        "those",
+        "it",
+        "them"
+      ],
+      "answerIndex": 0,
+      "explanation": "**that of** replaces a singular noun phrase (*the literacy rate*) cleanly in Task 1 comparisons; *those of* is for plural nouns."
+    },
+    {
+      "id": "ft2-q14",
+      "type": "mcq",
+      "topic": "comparison",
+      "lessonSlug": "comparatives-and-much-far",
+      "level": "B1",
+      "question": "According to the chart, households spent almost twice ___ on housing in 2022 as they did in 2002.",
+      "options": [
+        "more",
+        "as much",
+        "as many",
+        "so much"
+      ],
+      "answerIndex": 1,
+      "explanation": "Multiplier comparisons use **twice/three times as much/many ... as**. Money/spending is uncountable → **twice as much**."
+    },
+    {
+      "id": "ft2-q15",
+      "type": "gap",
+      "topic": "passive",
+      "lessonSlug": "passive-in-academic-writing",
+      "level": "C1",
+      "question": "Once the cocoa beans ___ (roast), their outer shells are removed mechanically.",
+      "answers": [
+        "have been roasted",
+        "are roasted"
+      ],
+      "hint": "passive after 'Once'",
+      "explanation": "After **Once** in a process description, either **have been roasted** (completed step) or **are roasted** (present simple passive) is natural and accurate."
+    },
+    {
+      "id": "ft2-q16",
+      "type": "mcq",
+      "topic": "verb-patterns",
+      "lessonSlug": "gerund-vs-infinitive",
+      "level": "B2",
+      "question": "Cutting university tuition fees would mean ___ public funds from other essential services.",
+      "options": [
+        "to divert",
+        "divert",
+        "diverting",
+        "diverted"
+      ],
+      "answerIndex": 2,
+      "explanation": "**mean + -ing** means *involve as a consequence* (*would mean diverting*), whereas *mean + to-infinitive* means *intend*."
+    },
+    {
+      "id": "ft2-q17",
+      "type": "mcq",
+      "topic": "reported-speech",
+      "lessonSlug": "reported-questions-and-commands",
+      "level": "B2",
+      "question": "Health authorities urged residents ___ boiling tap water until the pipeline repairs were finished.",
+      "options": [
+        "keeping",
+        "that they keep",
+        "kept",
+        "to keep"
+      ],
+      "answerIndex": 3,
+      "explanation": "Reporting verbs of instruction/persuasion (**urge, advise, warn, instruct**) follow the pattern **verb + object + to-infinitive**: *urged residents to keep*."
+    },
+    {
+      "id": "ft2-q18",
+      "type": "gap",
+      "topic": "conjunctions",
+      "lessonSlug": "cause-effect-and-purpose-linkers",
+      "level": "B2",
+      "question": "The charity launched an awareness campaign so ___ to encourage families to reduce food waste.",
+      "answers": [
+        "as"
+      ],
+      "hint": "formal purpose linker: so ___ to",
+      "explanation": "**so as to + infinitive** (and *in order to*) expresses purpose formally in academic writing."
+    },
+    {
+      "id": "ft2-q19",
+      "type": "mcq",
+      "topic": "tenses",
+      "lessonSlug": "present-perfect-vs-past-simple",
+      "level": "B2",
+      "question": "Between 1995 and 2010, manufacturing employment in the country ___ from 34% to 21%.",
+      "options": [
+        "fell",
+        "has fallen",
+        "was falling",
+        "has been falling"
+      ],
+      "answerIndex": 0,
+      "explanation": "**Between 1995 and 2010** is a closed past timeframe → **past simple** (`fell`)."
+    },
+    {
+      "id": "ft2-q20",
+      "type": "mcq",
+      "topic": "word-order",
+      "lessonSlug": "emphasis-and-inversion",
+      "level": "C1",
+      "question": "___ the lack of affordable childcare that prevents many parents from returning to full-time work.",
+      "options": [
+        "There is",
+        "It is",
+        "What is",
+        "That is"
+      ],
+      "answerIndex": 1,
+      "explanation": "An **it-cleft sentence** (`It is + focused noun phrase + that...`) highlights the exact cause cleanly in Task 2."
+    },
+    {
+      "id": "ft2-q21",
+      "type": "gap",
+      "topic": "modals",
+      "lessonSlug": "modals-deduction-and-speculation",
+      "level": "B2",
+      "question": "The figures in the table ___ (can / not) be accurate, because the percentages add up to 118%.",
+      "answers": [
+        "cannot",
+        "can't",
+        "can not"
+      ],
+      "hint": "logical impossibility in the present",
+      "explanation": "Use **cannot / can't** (not *mustn't*) when evidence proves something is logically impossible."
+    },
+    {
+      "id": "ft2-q22",
+      "type": "mcq",
+      "topic": "articles-nouns",
+      "lessonSlug": "countable-uncountable-and-quantifiers",
+      "level": "B1",
+      "question": "Unfortunately, very ___ progress has been made towards reducing regional income inequality.",
+      "options": [
+        "few",
+        "many",
+        "little",
+        "a few"
+      ],
+      "answerIndex": 2,
+      "explanation": "**Progress** is uncountable, and **very little** conveys a negative tone (*almost none*)."
+    },
+    {
+      "id": "ft2-q23",
+      "type": "mcq",
+      "topic": "relative-clauses",
+      "lessonSlug": "reduced-relative-clauses",
+      "level": "C1",
+      "question": "Companies ___ to lower their carbon footprint are increasingly switching to rail freight.",
+      "options": [
+        "aimed",
+        "which aiming",
+        "are aiming",
+        "aiming"
+      ],
+      "answerIndex": 3,
+      "explanation": "An active relative clause (*which are aiming*) reduces to the present participle **aiming**."
+    },
+    {
+      "id": "ft2-q24",
+      "type": "gap",
+      "topic": "conditionals",
+      "lessonSlug": "third-conditional-and-mixed",
+      "level": "C1",
+      "question": "If the municipality had preserved its historic canals, the neighbourhood ___ (be) far more attractive today.",
+      "answers": [
+        "would be"
+      ],
+      "hint": "mixed conditional — past condition, present result ('today')",
+      "explanation": "A **mixed conditional** links a past unreal condition (*had preserved*) to a present result (**would be ... today**)."
+    },
+    {
+      "id": "ft2-q25",
+      "type": "mcq",
+      "topic": "phrasal-verbs",
+      "lessonSlug": "phrasal-verbs-for-ielts",
+      "level": "B2",
+      "question": "Rising fuel prices forced the logistics company to ___ its plan to open three regional depots.",
+      "options": [
+        "put off",
+        "bring about",
+        "come across",
+        "take over"
+      ],
+      "answerIndex": 0,
+      "explanation": "**put off** means *postpone* or *delay*."
+    },
+    {
+      "id": "ft2-q26",
+      "type": "mcq",
+      "topic": "adjectives-adverbs",
+      "lessonSlug": "still-yet-already-anymore",
+      "level": "B2",
+      "question": "Although the recycling law passed two years ago, several rural districts have not implemented it ___.",
+      "options": [
+        "still",
+        "yet",
+        "already",
+        "anymore"
+      ],
+      "answerIndex": 1,
+      "explanation": "**yet** is used at the end of negative sentences and questions to show an expected action has not happened up to now."
+    },
+    {
+      "id": "ft2-q27",
+      "type": "gap",
+      "topic": "clauses",
+      "lessonSlug": "participle-clauses",
+      "level": "C1",
+      "question": "___ (complete) a two-year apprenticeship, graduates are far better prepared for industrial workplaces.",
+      "answers": [
+        "having completed"
+      ],
+      "hint": "perfect participle for an earlier action",
+      "explanation": "**Having + past participle** (`Having completed`) shows one action finished before the main clause."
+    },
+    {
+      "id": "ft2-q28",
+      "type": "mcq",
+      "topic": "pronouns-determiners",
+      "lessonSlug": "determiners-all-most-none",
+      "level": "B2",
+      "question": "___ university student in the survey reported spending at least three hours a day online.",
+      "options": [
+        "All",
+        "Most",
+        "Every",
+        "Both"
+      ],
+      "answerIndex": 2,
+      "explanation": "**Every** takes a singular countable noun (*university student*). *All*, *Most*, and *Both* require plural nouns here."
+    },
+    {
+      "id": "ft2-q29",
+      "type": "mcq",
+      "topic": "verb-patterns",
+      "lessonSlug": "verb-object-infinitive-patterns",
+      "level": "B2",
+      "question": "Strict zoning rules prevent developers ___ high-rise towers near the historic citadel.",
+      "options": [
+        "to build",
+        "building",
+        "build",
+        "from building"
+      ],
+      "answerIndex": 3,
+      "explanation": "The accurate academic structure is **prevent + object + from + -ing**: *prevent developers from building*."
+    },
+    {
+      "id": "ft2-q30",
+      "type": "gap",
+      "topic": "tenses",
+      "lessonSlug": "past-perfect-and-past-perfect-continuous",
+      "level": "B2",
+      "question": "Before the 2008 financial crisis struck, property prices ___ (climb) continuously for nearly ten years.",
+      "answers": [
+        "had been climbing",
+        "had climbed"
+      ],
+      "hint": "duration before a past event ('struck')",
+      "explanation": "Use the **past perfect continuous** (`had been climbing`) to emphasise duration up to a past turning point (*struck*)."
+    },
+    {
+      "id": "ft2-q31",
+      "type": "mcq",
+      "topic": "comparison",
+      "lessonSlug": "superlatives-and-so-such",
+      "level": "B1",
+      "question": "Air pollution has become ___ an urgent public health concern that mayors are banning older diesel cars.",
+      "options": [
+        "such",
+        "so",
+        "too",
+        "very"
+      ],
+      "answerIndex": 0,
+      "explanation": "**such + a/an + adjective + singular countable noun + that**: *such an urgent public health concern that*."
+    },
+    {
+      "id": "ft2-q32",
+      "type": "mcq",
+      "topic": "prepositions",
+      "lessonSlug": "prepositions-of-time-and-place",
+      "level": "B1",
+      "question": "The percentage of renewable electricity peaked ___ 68 percent in 2023 before dipping slightly.",
+      "options": [
+        "on",
+        "at",
+        "to",
+        "by"
+      ],
+      "answerIndex": 1,
+      "explanation": "In Task 1 data language, **peak at** and **stand at** take the preposition **at** before a specific figure."
+    },
+    {
+      "id": "ft2-q33",
+      "type": "gap",
+      "topic": "reported-speech",
+      "lessonSlug": "reported-speech-statements",
+      "level": "B2",
+      "question": "The report claimed that air quality in the capital ___ (deteriorate) sharply during the previous winter.",
+      "answers": [
+        "had deteriorated"
+      ],
+      "hint": "backshift of past simple in reported speech",
+      "explanation": "Past simple (*deteriorated*) backshifts to **past perfect** (`had deteriorated`) when reported after a past verb (*claimed*)."
+    },
+    {
+      "id": "ft2-q34",
+      "type": "mcq",
+      "topic": "conjunctions",
+      "lessonSlug": "condition-and-concession-linkers",
+      "level": "C1",
+      "question": "Remote work can boost productivity, ___ employees have reliable internet and a quiet workspace.",
+      "options": [
+        "unless",
+        "even if",
+        "provided that",
+        "whereas"
+      ],
+      "answerIndex": 2,
+      "explanation": "**provided that** means *on the condition that*, introducing a necessary condition for the result."
+    },
+    {
+      "id": "ft2-q35",
+      "type": "mcq",
+      "topic": "articles-nouns",
+      "lessonSlug": "singular-plural-and-compound-nouns",
+      "level": "B2",
+      "question": "The number of applicants to medical faculties ___ increased dramatically over the last five years.",
+      "options": [
+        "have",
+        "were",
+        "are",
+        "has"
+      ],
+      "answerIndex": 3,
+      "explanation": "**The number of + plural noun** takes a **singular verb** (`has`). (*A number of* takes a plural verb.)"
+    },
+    {
+      "id": "ft2-q36",
+      "type": "gap",
+      "topic": "passive",
+      "lessonSlug": "impersonal-and-causative-passive",
+      "level": "C1",
+      "question": "Many homeowners are having solar panels ___ (install) on their roofs to cut electricity bills.",
+      "answers": [
+        "installed"
+      ],
+      "hint": "causative passive: have + object + V3",
+      "explanation": "The **causative passive** uses **have + object + past participle** (`having solar panels installed`) when someone arranges for a service to be done."
+    },
+    {
+      "id": "ft2-q37",
+      "type": "gap",
+      "topic": "relative-clauses",
+      "lessonSlug": "defining-relative-clauses",
+      "level": "B2",
+      "question": "The primary reason ___ rural clinics struggle to retain doctors is the lack of modern equipment.",
+      "answers": [
+        "why",
+        "that"
+      ],
+      "hint": "relative adverb after 'the reason'",
+      "explanation": "After *the reason*, use **why** (or *that*) — never *because* (*the reason because* is a classic redundancy error)."
+    },
+    {
+      "id": "ft2-q38",
+      "type": "gap",
+      "topic": "modals",
+      "lessonSlug": "modals-obligation-and-advice",
+      "level": "B2",
+      "question": "Policy makers ___ (ought) to consult local communities before approving major mining projects.",
+      "answers": [
+        "ought"
+      ],
+      "hint": "modal of advice followed by 'to'",
+      "explanation": "**ought to + base verb** gives strong formal advice or moral obligation, similar to *should*."
+    },
+    {
+      "id": "ft2-q39",
+      "type": "gap",
+      "topic": "word-order",
+      "lessonSlug": "word-order-verb-object-place-time",
+      "level": "B2",
+      "question": "Seldom ___ (have) international climate summits produced binding targets on the first day.",
+      "answers": [
+        "have"
+      ],
+      "hint": "inversion after 'Seldom'",
+      "explanation": "Starting a sentence with the restrictive adverb **Seldom** requires auxiliary-subject inversion: **Seldom have international climate summits produced...**."
+    },
+    {
+      "id": "ft2-q40",
+      "type": "gap",
+      "topic": "conditionals",
+      "lessonSlug": "zero-and-first-conditional",
+      "level": "B1",
+      "question": "When water temperatures ___ (rise) above 30°C for extended periods, coral reefs begin to bleach.",
+      "answers": [
+        "rise"
+      ],
+      "hint": "zero conditional — scientific fact",
+      "explanation": "A **zero conditional** describes a general scientific truth using **present simple** in both clauses (`rise` ... `begin`)."
+    }
+  ]
+}

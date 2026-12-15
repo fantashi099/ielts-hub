@@ -32,6 +32,7 @@ interface ProgressContextValue {
   summary: ProgressSummary;
   ready: boolean;
   recordLesson: (slug: string, score: number, total: number) => void;
+  recordFinalTest: (slug: string, score: number, total: number) => void;
   setWord: (setSlug: string, word: string, status: WordStatus | null) => void;
   markWriting: (key: string, kind: 'read' | 'practiced') => void;
   reset: () => void;
@@ -90,6 +91,27 @@ export function ProgressProvider({
     [commit],
   );
 
+  const recordFinalTest = useCallback(
+    (slug: string, score: number, total: number) => {
+      commit((prev) => {
+        const existing = prev.finalTests[slug];
+        return {
+          ...prev,
+          finalTests: {
+            ...prev.finalTests,
+            [slug]: {
+              score: Math.max(score, existing?.score ?? 0),
+              total,
+              completedAt: new Date().toISOString(),
+              attempts: (existing?.attempts ?? 0) + 1,
+            },
+          },
+        };
+      });
+    },
+    [commit],
+  );
+
   const setWord = useCallback(
     (setSlug: string, word: string, status: WordStatus | null) => {
       commit((prev) => {
@@ -128,8 +150,8 @@ export function ProgressProvider({
   const summary = useMemo(() => summarise(state, totals), [state, totals]);
 
   const value = useMemo<ProgressContextValue>(
-    () => ({ state, summary, ready, recordLesson, setWord, markWriting, reset }),
-    [state, summary, ready, recordLesson, setWord, markWriting, reset],
+    () => ({ state, summary, ready, recordLesson, recordFinalTest, setWord, markWriting, reset }),
+    [state, summary, ready, recordLesson, recordFinalTest, setWord, markWriting, reset],
   );
 
   return <ProgressContext.Provider value={value}>{children}</ProgressContext.Provider>;
