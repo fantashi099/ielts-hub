@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from 'react';
 import { RichText } from '@/components/RichText';
+import { Task1Visual } from '@/components/Task1Visual';
 import { useProgress } from '@/components/ProgressProvider';
 import type { WritingPrompt } from '@/lib/types';
 
@@ -18,6 +19,7 @@ const TYPE_LABEL: Record<WritingPrompt['type'], string> = {
   table: 'Table',
   process: 'Process',
   map: 'Map',
+  mixed: 'Mixed chart',
 };
 
 export function PromptLibrary({ prompts }: { prompts: WritingPrompt[] }) {
@@ -136,6 +138,8 @@ function PromptCard({ prompt }: { prompt: WritingPrompt }) {
       <p className="mt-3 text-[15px] font-medium leading-relaxed text-ink-900 dark:text-white">
         {prompt.prompt}
       </p>
+
+      {prompt.visualData ? <Task1Visual visual={prompt.visualData} /> : null}
 
       <div className="mt-4 flex gap-1.5">
         {(

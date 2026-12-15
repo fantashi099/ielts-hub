@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from 'react';
 import { useProgress } from '@/components/ProgressProvider';
+import { Task1Visual } from '@/components/Task1Visual';
 import type { ModelAnswer } from '@/lib/types';
 
 type Segment = { text: string; note?: string; num?: number };
@@ -51,6 +52,11 @@ export function ModelEssay({ model, taskSlug }: { model: ModelAnswer; taskSlug: 
   return (
     <article id={model.id} className="card scroll-mt-24 p-5 sm:p-6">
       <div className="flex flex-wrap items-center gap-2">
+        {model.typeLabel ? (
+          <span className="badge bg-brand-50 text-brand-700 dark:bg-brand-500/15 dark:text-brand-200">
+            {model.typeLabel}
+          </span>
+        ) : null}
         <span className="badge border-gold-300 bg-gold-50 text-gold-700 dark:border-gold-400/40 dark:bg-gold-400/10 dark:text-gold-200">
           Band {model.band}
         </span>
@@ -77,15 +83,17 @@ export function ModelEssay({ model, taskSlug }: { model: ModelAnswer; taskSlug: 
         </p>
       </div>
 
+      {model.visualData ? <Task1Visual visual={model.visualData} /> : null}
+
       {model.visual ? (
-        <div className="mt-3">
+        <div className="mt-2">
           <button
             type="button"
             onClick={() => setShowVisual((value) => !value)}
-            className="text-xs font-semibold text-brand-700 hover:underline dark:text-brand-300"
+            className="text-xs font-semibold text-ink-500 hover:text-brand-700 hover:underline dark:text-ink-400 dark:hover:text-brand-300"
             aria-expanded={showVisual}
           >
-            {showVisual ? 'Ẩn dữ liệu hình' : 'Xem dữ liệu hình (dạng chữ)'}
+            {showVisual ? 'Ẩn tóm tắt số liệu dạng chữ' : 'Xem tóm tắt số liệu dạng chữ'}
           </button>
           {showVisual ? (
             <pre className="mt-2 overflow-x-auto whitespace-pre-wrap rounded-lg border border-ink-200 bg-ink-50 p-3 font-mono text-[12px] leading-relaxed text-ink-700 dark:border-white/10 dark:bg-white/[0.03] dark:text-ink-200">

@@ -2,7 +2,7 @@
   "slug": "task2",
   "title": "Writing Task 2 — the band 8 essay",
   "titleVi": "Writing Task 2 — bài luận band 8",
-  "subtitle": "Từ việc đọc đề, chốt thesis đến từng đoạn thân bài: cách viết một bài 270–310 từ đạt band 8, kèm 6 bài mẫu được chú thích đến từng câu.",
+  "subtitle": "Từ việc đọc đề, chốt thesis đến từng đoạn thân bài: cách viết một bài 270–310 từ đạt band 8, kèm 7 bài mẫu phủ đủ mọi dạng đề được chú thích đến từng câu.",
   "sections": [
     {
       "heading": "The four criteria, as an examiner applies them",
@@ -474,6 +474,7 @@
   "models": [
     {
       "id": "t2-opinion-transport",
+      "typeLabel": "Opinion (Agree / Disagree)",
       "prompt": "Some people believe that governments should invest more in public transport than in new roads. To what extent do you agree or disagree?",
       "band": "8.0",
       "wordCount": 271,
@@ -523,6 +524,7 @@
     },
     {
       "id": "t2-discussion-assessment",
+      "typeLabel": "Discussion (Both views)",
       "prompt": "Some people believe that formal examinations are the fairest way to assess students, while others argue that continuous assessment gives a more accurate picture of their ability. Discuss both views and give your own opinion.",
       "band": "8.0",
       "wordCount": 276,
@@ -576,6 +578,7 @@
     },
     {
       "id": "t2-advantage-disadvantage-ai",
+      "typeLabel": "Advantage / Disadvantage",
       "prompt": "A growing number of people use artificial intelligence tools to complete everyday tasks such as writing emails, planning trips and managing finances. What are the advantages and disadvantages of this trend?",
       "band": "8.0",
       "wordCount": 289,
@@ -625,6 +628,7 @@
     },
     {
       "id": "t2-problem-solution-air",
+      "typeLabel": "Causes & Solutions",
       "prompt": "Air pollution in many cities is becoming worse. What are the main causes of this problem, and what measures could governments take to address it?",
       "band": "8.0",
       "wordCount": 275,
@@ -678,6 +682,7 @@
     },
     {
       "id": "t2-two-part-cooking",
+      "typeLabel": "Two-part question",
       "prompt": "In many countries, people now spend less time cooking at home than in the past. Why is this the case? What effects does this have on individuals and families?",
       "band": "8.0",
       "wordCount": 276,
@@ -731,6 +736,7 @@
     },
     {
       "id": "t2-outweigh-remote-work",
+      "typeLabel": "Outweigh",
       "prompt": "More employers are allowing their staff to work from home. Do the advantages of this development outweigh the disadvantages?",
       "band": "8.0",
       "wordCount": 277,
@@ -781,6 +787,52 @@
         "restore much of what is lost",
         "carry more weight",
         "difficult to obtain by any other means"
+      ]
+    },
+    {
+      "id": "t2-positive-negative-cashless",
+      "typeLabel": "Positive / Negative",
+      "prompt": "In many countries, societies are moving rapidly away from cash towards digital and contactless payments. Is this a positive or negative development?",
+      "band": "8.0",
+      "wordCount": 284,
+      "essay": "Cash is steadily disappearing from everyday commerce in many economies, replaced by bank cards, mobile wallets and instant QR transfers. On balance, I view this transition as a positive development, because it lowers transaction costs and improves financial transparency, although it requires deliberate safeguards to prevent vulnerable groups from being excluded.\n\nThe practical advantages of digital payments are substantial for both consumers and businesses. Paying by phone or card eliminates the time and security risks involved in counting, transporting and storing physical banknotes, which is particularly valuable for small retailers. Digital records also make personal budgeting easier and widen access to formal credit: micro-entrepreneurs who previously operated outside the banking system can build verifiable transaction histories and qualify for business loans. At the national level, electronic trails make tax evasion and informal bribery harder to conceal, strengthening public revenues.\n\nNevertheless, a completely cashless economy carries genuine risks that cannot be dismissed. Older citizens, low-income households without bank accounts and residents in rural areas with unreliable internet can find themselves shut out of basic services when shops refuse banknotes. Reliance on digital infrastructure also introduces systemic vulnerability: a banking outage or cyberattack can halt retail trade across an entire city within minutes. In addition, electronic payments generate detailed personal spending records, raising legitimate concerns over commercial tracking and state surveillance.\n\nOverall, the shift towards digital payments delivers clear gains in efficiency and accountability, making it broadly beneficial. Its drawbacks are serious, yet they argue for regulation rather than reversal: retaining legal-tender protections for cash where needed and enforcing strict data privacy rules allow societies to capture the convenience without leaving anyone behind.",
+      "outline": [
+        "Introduction: the shift from cash to digital payments + clear positive verdict with a safeguard condition",
+        "Body 1: efficiency & security for retailers, credit access via verifiable records, tax transparency",
+        "Body 2: financial exclusion of vulnerable groups, outage/cyber resilience, privacy concerns",
+        "Conclusion: confirm positive verdict while specifying regulation as the remedy"
+      ],
+      "annotations": [
+        {
+          "quote": "On balance, I view this transition as a positive development, because it lowers transaction costs and improves financial transparency, although it requires deliberate safeguards to prevent vulnerable groups from being excluded.",
+          "note": "Thesis chuẩn cho dạng *positive or negative*: chọn rõ một phía (`On balance, I view this ... as a positive development`), nêu lý do cốt lõi và giới hạn điều kiện ngay trong câu."
+        },
+        {
+          "quote": "micro-entrepreneurs who previously operated outside the banking system can build verifiable transaction histories and qualify for business loans",
+          "note": "Cụ thể hoá lợi ích kinh tế bằng cơ chế thực tế (tiểu thương xây lịch sử giao dịch để vay vốn) thay vì viết chung *it helps the economy*."
+        },
+        {
+          "quote": "Older citizens, low-income households without bank accounts and residents in rural areas with unreliable internet can find themselves shut out of basic services when shops refuse banknotes.",
+          "note": "Chỉ đích danh ba nhóm dễ tổn thương — độ cụ thể cao giúp Task Response và Lexical Resource cùng chạm band 8."
+        },
+        {
+          "quote": "Reliance on digital infrastructure also introduces systemic vulnerability: a banking outage or cyberattack can halt retail trade across an entire city within minutes.",
+          "note": "Dấu hai chấm giải thích khái niệm `systemic vulnerability` bằng kịch bản cụ thể, không cần thêm liên từ cơ học."
+        },
+        {
+          "quote": "Its drawbacks are serious, yet they argue for regulation rather than reversal",
+          "note": "Câu chuyển kết luận sắc bén: thừa nhận rủi ro nhưng chỉ ra vì sao chúng không làm đảo ngược đánh giá tổng thể (`positive`)."
+        }
+      ],
+      "keyLanguage": [
+        "on balance",
+        "deliberate safeguards",
+        "verifiable transaction histories",
+        "electronic trails",
+        "shut out of basic services",
+        "systemic vulnerability",
+        "legal-tender protections",
+        "argue for regulation rather than reversal"
       ]
     }
   ]

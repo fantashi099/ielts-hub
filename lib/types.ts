@@ -157,11 +157,91 @@ export interface WritingSection {
   blocks: WritingBlock[];
 }
 
+// -----------------------------------------------------------------------------
+// Task 1 Visuals (data-driven SVG charts, tables, processes & maps)
+// -----------------------------------------------------------------------------
+
+export interface LineChartVisual {
+  kind: 'line';
+  title: string;
+  unit: string;
+  labels: string[];
+  yMax: number;
+  yStep: number;
+  series: { name: string; values: number[]; dashedFrom?: number }[];
+}
+
+export interface BarChartVisual {
+  kind: 'bar';
+  title: string;
+  unit: string;
+  categories: string[];
+  yMax: number;
+  yStep: number;
+  series: { name: string; values: number[] }[];
+  note?: string;
+}
+
+export interface PieChartVisual {
+  kind: 'pie';
+  title: string;
+  charts: { label: string; slices: { name: string; value: number }[] }[];
+  companionTable?: { title?: string; headers: string[]; rows: string[][] };
+}
+
+export interface TableVisual {
+  kind: 'table';
+  title: string;
+  subtitle?: string;
+  headers: string[];
+  rows: string[][];
+}
+
+export interface ProcessVisual {
+  kind: 'process';
+  title: string;
+  mode: 'linear' | 'cyclical';
+  cycleLabel?: string;
+  steps: { label: string; detail?: string }[];
+}
+
+export interface MapItem {
+  label: string;
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+  tone: 'water' | 'green' | 'sand' | 'building' | 'sport' | 'parking' | 'farm';
+  changed?: boolean;
+}
+
+export interface MapVisual {
+  kind: 'map';
+  title: string;
+  panels: {
+    label: string;
+    items: MapItem[];
+    paths?: { d: string; label?: string; labelX?: number; labelY?: number; dashed?: boolean }[];
+  }[];
+}
+
+export type Task1VisualSpec =
+  | LineChartVisual
+  | BarChartVisual
+  | PieChartVisual
+  | TableVisual
+  | ProcessVisual
+  | MapVisual;
+
 export interface ModelAnswer {
   id: string;
+  /** Human-readable format label (e.g. 'Line graph', 'Process (Linear)', 'Positive / Negative'). */
+  typeLabel?: string;
   prompt: string;
   /** Short description of the chart/diagram for Task 1. */
   visual?: string;
+  /** Structured chart/diagram/map spec rendered directly in the UI. */
+  visualData?: Task1VisualSpec;
   band: '7.5' | '8.0';
   wordCount: number;
   essay: string;
@@ -211,13 +291,16 @@ export type WritingTaskType =
   | 'pie-chart'
   | 'table'
   | 'process'
-  | 'map';
+  | 'map'
+  | 'mixed';
 
 export interface WritingPrompt {
   id: string;
   task: '1' | '2';
   type: WritingTaskType;
   prompt: string;
+  /** Structured visual chart/table/process/map for Task 1 prompts. */
+  visualData?: Task1VisualSpec;
   timeMinutes: number;
   minWords: number;
   /** Guided ideas so the learner never faces a blank page. */

@@ -85,6 +85,13 @@ export default async function WritingGuidePage({ params }: Params) {
               Đọc bài trước, đoán xem câu nào là câu ăn điểm, rồi mở chú thích để kiểm tra. Câu được tô vàng
               là câu giám khảo sẽ ghi nhận.
             </p>
+            <div className="mt-4 flex flex-wrap gap-1.5">
+              {guide.models.map((model, idx) => (
+                <a key={model.id} href={`#${model.id}`} className="chip">
+                  {idx + 1}. {model.typeLabel ?? model.id} ({model.band})
+                </a>
+              ))}
+            </div>
             <div className="mt-5 space-y-5">
               {guide.models.map((model) => (
                 <ModelEssay key={model.id} model={model} taskSlug={guide.slug} />
@@ -148,7 +155,7 @@ export default async function WritingGuidePage({ params }: Params) {
                       href={`#${model.id}`}
                       className="flex items-center justify-between gap-2 text-[12.5px] text-ink-600 hover:text-brand-700 dark:text-ink-300 dark:hover:text-brand-300"
                     >
-                      <span className="line-clamp-1">{model.prompt.slice(0, 46)}…</span>
+                      <span className="line-clamp-1">{model.typeLabel ?? model.prompt.slice(0, 46)}</span>
                       <span className="shrink-0 font-mono text-[10px] text-ink-400 dark:text-ink-500">
                         {model.band}
                       </span>

@@ -4,6 +4,20 @@
     "task": "1",
     "type": "line-graph",
     "prompt": "The line graph below shows the number of overseas students enrolled at four universities in Australia between 2010 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualData": {
+      "kind": "line",
+      "title": "Overseas student enrolments at four Australian universities (2010–2020)",
+      "unit": "students",
+      "labels": ["2010", "2012", "2014", "2016", "2018", "2020"],
+      "yMax": 35000,
+      "yStep": 5000,
+      "series": [
+        { "name": "University A", "values": [12000, 15000, 19000, 23000, 27000, 31000] },
+        { "name": "University B", "values": [8000, 10000, 13000, 16000, 21000, 26000] },
+        { "name": "University C", "values": [15000, 15500, 15000, 15000, 15500, 15000] },
+        { "name": "University D", "values": [18000, 17000, 15500, 14000, 12500, 11000] }
+      ]
+    },
     "timeMinutes": 20,
     "minWords": 150,
     "ideaBank": [
@@ -39,6 +53,19 @@
     "task": "1",
     "type": "line-graph",
     "prompt": "The line graph below shows the amount of electricity generated from coal, wind and nuclear power in one European country between 2000 and 2020, measured in terawatt-hours (TWh). Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualData": {
+      "kind": "line",
+      "title": "Electricity generation by source in one European country (2000–2020)",
+      "unit": "TWh",
+      "labels": ["2000", "2005", "2010", "2015", "2017", "2020"],
+      "yMax": 200,
+      "yStep": 40,
+      "series": [
+        { "name": "Coal", "values": [180, 165, 145, 118, 102, 90] },
+        { "name": "Wind", "values": [5, 18, 42, 78, 104, 110] },
+        { "name": "Nuclear", "values": [60, 59, 58, 57, 56, 55] }
+      ]
+    },
     "timeMinutes": 20,
     "minWords": 150,
     "ideaBank": [
@@ -74,6 +101,20 @@
     "task": "1",
     "type": "bar-chart",
     "prompt": "The bar chart below shows the percentage of household income spent on housing, food, transport and leisure in four countries in 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualData": {
+      "kind": "bar",
+      "title": "Household expenditure by category in four countries (2019)",
+      "unit": "% of household income",
+      "categories": ["Japan", "UK", "Nigeria", "Germany"],
+      "yMax": 50,
+      "yStep": 10,
+      "series": [
+        { "name": "Housing", "values": [22, 26, 15, 24] },
+        { "name": "Food", "values": [18, 12, 45, 14] },
+        { "name": "Transport", "values": [12, 14, 10, 13] },
+        { "name": "Leisure", "values": [10, 12, 4, 11] }
+      ]
+    },
     "timeMinutes": 20,
     "minWords": 150,
     "ideaBank": [
@@ -109,6 +150,25 @@
     "task": "1",
     "type": "bar-chart",
     "prompt": "The bar chart below shows the main reasons why male and female students chose a particular university in 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualData": {
+      "kind": "bar",
+      "title": "Main reasons for choosing a university by gender (2024)",
+      "unit": "% of students",
+      "categories": [
+        "Course reputation",
+        "Campus facilities",
+        "Proximity to home",
+        "Scholarship availability",
+        "Family tradition"
+      ],
+      "yMax": 80,
+      "yStep": 20,
+      "series": [
+        { "name": "Female students", "values": [68, 40, 35, 22, 12] },
+        { "name": "Male students", "values": [55, 38, 30, 28, 18] }
+      ],
+      "note": "Respondents could select more than one reason, so percentages do not sum to 100%."
+    },
     "timeMinutes": 20,
     "minWords": 150,
     "ideaBank": [
@@ -144,6 +204,32 @@
     "task": "1",
     "type": "pie-chart",
     "prompt": "The pie charts below show the composition of household waste in one city in 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualData": {
+      "kind": "pie",
+      "title": "Composition of household waste in one city (2000 vs 2020)",
+      "charts": [
+        {
+          "label": "2000",
+          "slices": [
+            { "name": "Food waste", "value": 30 },
+            { "name": "Plastic", "value": 12 },
+            { "name": "Paper", "value": 28 },
+            { "name": "Glass", "value": 10 },
+            { "name": "Other", "value": 20 }
+          ]
+        },
+        {
+          "label": "2020",
+          "slices": [
+            { "name": "Food waste", "value": 22 },
+            { "name": "Plastic", "value": 24 },
+            { "name": "Paper", "value": 18 },
+            { "name": "Glass", "value": 8 },
+            { "name": "Other", "value": 28 }
+          ]
+        }
+      ]
+    },
     "timeMinutes": 20,
     "minWords": 150,
     "ideaBank": [
@@ -179,6 +265,25 @@
     "task": "1",
     "type": "table",
     "prompt": "The table below shows the number of international tourist arrivals (in millions) and tourism revenue (in billions of US dollars) in five countries in 2019 and 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualData": {
+      "kind": "table",
+      "title": "International tourist arrivals and tourism revenue (2019 & 2023)",
+      "subtitle": "Arrivals in millions · Revenue in US$ billions",
+      "headers": [
+        "Country",
+        "Arrivals 2019 (M)",
+        "Arrivals 2023 (M)",
+        "Revenue 2019 ($B)",
+        "Revenue 2023 ($B)"
+      ],
+      "rows": [
+        ["France", "90", "100", "65", "82"],
+        ["Thailand", "40", "28", "60", "45"],
+        ["Japan", "32", "25", "46", "36"],
+        ["Egypt", "13", "15", "13", "18"],
+        ["Brazil", "6", "6", "6", "7"]
+      ]
+    },
     "timeMinutes": 20,
     "minWords": 150,
     "ideaBank": [
@@ -214,6 +319,22 @@
     "task": "1",
     "type": "process",
     "prompt": "The diagram below shows the process by which used glass bottles are recycled and turned into new bottles. Summarise the information by selecting and reporting the main features.",
+    "visualData": {
+      "kind": "process",
+      "title": "Closed-loop recycling of used glass bottles",
+      "mode": "cyclical",
+      "cycleLabel": "After use by consumers, empty bottles return to Stage 1 (Collection), repeating the cycle indefinitely.",
+      "steps": [
+        { "label": "Collection", "detail": "Used bottles gathered from households and collection banks" },
+        { "label": "Sorting by colour", "detail": "Separated into clear, green and brown glass" },
+        { "label": "Washing", "detail": "High-pressure water removes labels and residue" },
+        { "label": "Crushing into cullet", "detail": "Bottles broken into small uniform glass fragments" },
+        { "label": "Melting in furnace", "detail": "Heated at 1,500°C with sand and soda ash" },
+        { "label": "Moulding", "detail": "Molten glass shaped into new bottle moulds" },
+        { "label": "Cooling", "detail": "Newly formed bottles cooled gradually to strengthen" },
+        { "label": "Filling & retail", "detail": "Bottles filled, sealed and dispatched to shops" }
+      ]
+    },
     "timeMinutes": 20,
     "minWords": 150,
     "ideaBank": [
@@ -249,6 +370,39 @@
     "task": "1",
     "type": "map",
     "prompt": "The maps below show the changes that have taken place in a coastal village between 1985 and the present day. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualData": {
+      "kind": "map",
+      "title": "Development of a coastal village (1985 vs Present day)",
+      "panels": [
+        {
+          "label": "1985",
+          "items": [
+            { "label": "Forest", "x": 16, "y": 14, "w": 288, "h": 44, "tone": "green" },
+            { "label": "Fishing\nHarbour", "x": 16, "y": 72, "w": 78, "h": 54, "tone": "water" },
+            { "label": "Church", "x": 116, "y": 76, "w": 76, "h": 46, "tone": "building" },
+            { "label": "Farmland", "x": 210, "y": 72, "w": 94, "h": 54, "tone": "farm" },
+            { "label": "Southern Beach", "x": 16, "y": 164, "w": 288, "h": 34, "tone": "sand" }
+          ],
+          "paths": [
+            { "d": "M 16 146 L 304 146", "label": "Unpaved coastal path", "labelX": 160, "labelY": 139, "dashed": true }
+          ]
+        },
+        {
+          "label": "Present day",
+          "items": [
+            { "label": "Golf Course", "x": 16, "y": 14, "w": 288, "h": 44, "tone": "sport", "changed": true },
+            { "label": "Marina\n(Pleasure Boats)", "x": 16, "y": 72, "w": 84, "h": 54, "tone": "water", "changed": true },
+            { "label": "Church\n(Unchanged)", "x": 116, "y": 76, "w": 76, "h": 46, "tone": "building" },
+            { "label": "Hotel", "x": 210, "y": 72, "w": 52, "h": 54, "tone": "building", "changed": true },
+            { "label": "Car\nPark", "x": 266, "y": 72, "w": 38, "h": 54, "tone": "parking", "changed": true },
+            { "label": "Southern Beach (Unchanged)", "x": 16, "y": 164, "w": 288, "h": 34, "tone": "sand" }
+          ],
+          "paths": [
+            { "d": "M 16 146 L 304 146", "label": "Paved coastal road", "labelX": 160, "labelY": 139 }
+          ]
+        }
+      ]
+    },
     "timeMinutes": 20,
     "minWords": 150,
     "ideaBank": [
@@ -277,6 +431,71 @@
       "Band 8 nêu **xu hướng tổng** trước khi nêu chi tiết: `a shift from fishing to tourism`. Nếu chỉ liệt kê từng toà nhà, bài sẽ dừng ở band 6 dù từ vựng tốt.",
       "Đừng bỏ qua những gì còn nguyên. Một câu `the church and the southern beach are the only features that have survived` là nhận xét so sánh thực sự và làm `overview` chắc hơn.",
       "Dùng đa dạng cấu trúc bị động: `was replaced by`, `has been converted into`, `was laid out`, `was upgraded to` — bốn động từ khác nhau cho bốn kiểu thay đổi, tránh lặp `was changed`."
+    ]
+  },
+  {
+    "id": "t1-mixed-01",
+    "task": "1",
+    "type": "mixed",
+    "prompt": "The pie charts below show the proportion of books borrowed by genre from a city library in 2015 and 2024, while the table gives the total number of loans and active members in those two years. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualData": {
+      "kind": "pie",
+      "title": "City library borrowing by genre & overall usage (2015 vs 2024)",
+      "charts": [
+        {
+          "label": "2015",
+          "slices": [
+            { "name": "Fiction", "value": 45 },
+            { "name": "Non-fiction", "value": 25 },
+            { "name": "Children's", "value": 20 },
+            { "name": "Reference", "value": 10 }
+          ]
+        },
+        {
+          "label": "2024",
+          "slices": [
+            { "name": "Fiction", "value": 35 },
+            { "name": "Non-fiction", "value": 30 },
+            { "name": "Children's", "value": 30 },
+            { "name": "Reference", "value": 5 }
+          ]
+        }
+      ],
+      "companionTable": {
+        "title": "Total annual loans & active members",
+        "headers": ["Metric", "2015", "2024"],
+        "rows": [
+          ["Total book loans", "120,000", "160,000"],
+          ["Active library members", "15,000", "20,000"]
+        ]
+      }
+    },
+    "timeMinutes": 20,
+    "minWords": 150,
+    "ideaBank": [
+      "Biểu đồ tròn: Fiction giảm tỉ trọng (45% → 35%) nhưng vẫn dẫn đầu; Children's tăng mạnh nhất (20% → 30%); Non-fiction tăng nhẹ (25% → 30%); Reference giảm một nửa (10% → 5%).",
+      "Bảng đi kèm: tổng lượt mượn tăng 1/3 (120,000 → 160,000) và số thành viên tăng tương ứng (15,000 → 20,000) → trung bình mỗi thành viên vẫn mượn đúng 8 cuốn/năm.",
+      "Nhận xét liên kết hai hình (Band 8): dù tỉ trọng Fiction giảm từ 45% xuống 35%, số lượt mượn thực tế vẫn tăng nhẹ (54,000 → 56,000 cuốn) do tổng lượt mượn tăng mạnh.",
+      "Cách chia đoạn: Body 1 phân tích tổng lượt mượn + nhóm tăng (Children's, Non-fiction); Body 2 phân tích nhóm giảm tỉ trọng (Fiction, Reference) và đối chiếu số tuyệt đối."
+    ],
+    "structure": [
+      "Introduction — paraphrase cả hai hình (biểu đồ tròn về tỉ trọng thể loại và bảng tổng lượt mượn/thành viên).",
+      "Overview — hai câu: Fiction dẫn đầu nhưng mất thị phần cho sách thiếu nhi và phi hư cấu; đồng thời tổng quy mô mượn và thành viên đều tăng thêm một phần ba.",
+      "Body 1 — tổng lượt mượn từ bảng và hai nhóm tăng tỉ trọng (Children's, Non-fiction).",
+      "Body 2 — hai nhóm giảm tỉ trọng (Fiction, Reference), nêu rõ sự khác nhau giữa tỉ trọng và số lượt mượn tuyệt đối."
+    ],
+    "usefulLanguage": [
+      "while the accompanying table details overall membership and loan volume",
+      "rose by a third, from 120,000 to 160,000",
+      "average borrowing per member held steady at eight books per year",
+      "saw the sharpest proportional gain, climbing ten percentage points",
+      "halved in share, falling from 10% to 5%",
+      "in absolute terms, however, fiction loans edged up slightly",
+      "remained the single largest category despite losing ground"
+    ],
+    "bandBooster": [
+      "Đề `mixed chart` chấm nặng việc **nối hai hình** với nhau. Tính nhẩm nhanh `120,000 ÷ 15,000 = 8` và `160,000 ÷ 20,000 = 8` để chỉ ra lượng mượn bình quân không đổi là điểm nhấn `Task Achievement` band 8.",
+      "Không tách bài thành hai bài mini rời rạc (viết hết pie rồi mới nhắc table). Đưa dữ liệu bảng vào ngay để giải thích sự khác biệt giữa **tỉ trọng** và **số tuyệt đối**."
     ]
   },
   {

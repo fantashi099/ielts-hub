@@ -2,7 +2,7 @@
   "slug": "task1",
   "title": "Writing Task 1 — the band 8 data report",
   "titleVi": "Writing Task 1 — báo cáo dữ liệu band 8",
-  "subtitle": "Bốn đoạn, một overview đắt giá và năm bài mẫu band 7.5–8.0 được chú thích từng câu: đọc hình, chọn số, viết đúng.",
+  "subtitle": "Bốn đoạn, một overview đắt giá và 8 bài mẫu band 7.5–8.0 phủ đủ mọi dạng (Line, Bar, Pie, Table, Mixed, Process tuyến tính, Process tuần hoàn, Map) có biểu đồ trực quan và chú thích từng câu.",
   "sections": [
     {
       "heading": "What the examiner actually rewards",
@@ -559,8 +559,22 @@
   "models": [
     {
       "id": "t1-line-commuters",
+      "typeLabel": "Line graph",
       "prompt": "The line graph shows the percentage of commuters in a city who used cars, buses or bicycles as their main means of transport between 2010 and 2025.",
       "visual": "Line graph, 2010-2025, four plotted years. Cars: 65%, 58%, 50%, 45%. Buses: 20%, 24%, 28%, 30%. Bicycles: 15%, 18%, 22%, 25%.",
+      "visualData": {
+        "kind": "line",
+        "title": "Main means of transport used by city commuters (2010–2025)",
+        "unit": "% of commuters",
+        "labels": ["2010", "2015", "2020", "2025"],
+        "yMax": 70,
+        "yStep": 10,
+        "series": [
+          { "name": "Cars", "values": [65, 58, 50, 45] },
+          { "name": "Buses", "values": [20, 24, 28, 30] },
+          { "name": "Bicycles", "values": [15, 18, 22, 25] }
+        ]
+      },
       "band": "8.0",
       "essay": "The line graph compares the proportion of commuters in a city who travelled mainly by car, bus or bicycle at four points between 2010 and 2025.\n\nOverall, cars remained the dominant mode of transport throughout the period, although their share fell steadily. Buses and bicycles both became more common, and the five-percentage-point gap between them stayed constant.\n\nIn 2010, cars carried 65% of commuters, more than three times the figure for bicycles. Car use then declined at each recorded point, dropping to 58% in 2015 and 50% in 2020 before settling at 45% in 2025. Even so, the car remained the single most popular option, and its share was still 15 percentage points higher than that of buses in the final year.\n\nBus use moved in the opposite direction, climbing gradually from 20% to 24%, then 28%, and finally 30%. Cycling followed a similar trajectory from a lower base, rising from 15% to 25% over the same period. Because both modes gained ten percentage points, buses remained five points ahead of bicycles in every year shown.",
       "outline": [
@@ -608,8 +622,22 @@
     },
     {
       "id": "t1-bar-leisure",
+      "typeLabel": "Bar chart",
       "prompt": "The bar chart compares the percentage of men and women in a town who took part in four leisure activities in 2025. Participants could select more than one activity.",
       "visual": "Grouped bar chart, 2025. Swimming: women 48%, men 42%. Yoga: women 36%, men 12%. Running: women 28%, men 38%. Cycling: women 18%, men 30%.",
+      "visualData": {
+        "kind": "bar",
+        "title": "Participation in four leisure activities by gender (2025)",
+        "unit": "% of respondents",
+        "categories": ["Swimming", "Yoga", "Running", "Cycling"],
+        "yMax": 60,
+        "yStep": 10,
+        "series": [
+          { "name": "Women", "values": [48, 36, 28, 18] },
+          { "name": "Men", "values": [42, 12, 38, 30] }
+        ],
+        "note": "Participants could choose more than one activity, so figures do not sum to 100%."
+      },
       "band": "7.5",
       "essay": "The bar chart compares the proportion of men and women in a town who took part in four leisure activities in 2025. Respondents could report more than one activity, so the four figures for each group do not total 100%.\n\nOverall, swimming attracted the highest proportion of both men and women, whereas yoga drew the lowest figure among men. Women were more likely to take part in swimming and yoga, while men recorded higher rates for running and cycling.\n\nSwimming was reported by 48% of women and 42% of men, a difference of only six percentage points. Yoga showed by far the widest gender gap: more than a third of women practised it, compared with 12% of men. Indeed, yoga ranked second among women but last among men.\n\nThe pattern was reversed for the two remaining activities. Running attracted 38% of men but 28% of women, and cycling was chosen by 30% of men against 18% of women. Cycling was therefore the least popular option for women, whereas for men it came third, ahead of yoga.",
       "outline": [
@@ -656,9 +684,172 @@
       "wordCount": 176
     },
     {
+      "id": "t1-pie-energy",
+      "typeLabel": "Pie chart",
+      "prompt": "The pie charts compare the proportions of electricity generated from five energy sources in a Nordic country in 2005 and 2025.",
+      "visual": "Two pie charts. 2005: Hydropower 46%, Coal 24%, Natural gas 16%, Wind 8%, Nuclear 6%. 2025: Hydropower 42%, Wind 34%, Nuclear 12%, Natural gas 9%, Coal 3%.",
+      "visualData": {
+        "kind": "pie",
+        "title": "Electricity generation by energy source in a Nordic country (2005 vs 2025)",
+        "charts": [
+          {
+            "label": "2005",
+            "slices": [
+              { "name": "Hydropower", "value": 46 },
+              { "name": "Coal", "value": 24 },
+              { "name": "Natural gas", "value": 16 },
+              { "name": "Wind", "value": 8 },
+              { "name": "Nuclear", "value": 6 }
+            ]
+          },
+          {
+            "label": "2025",
+            "slices": [
+              { "name": "Hydropower", "value": 42 },
+              { "name": "Coal", "value": 3 },
+              { "name": "Natural gas", "value": 9 },
+              { "name": "Wind", "value": 34 },
+              { "name": "Nuclear", "value": 12 }
+            ]
+          }
+        ]
+      },
+      "band": "7.5",
+      "essay": "The pie charts compare how electricity generation in a Nordic country was divided among five sources in 2005 and 2025.\n\nOverall, hydropower remained the single largest source in both years, while fossil fuels contracted sharply. The most striking shift was the expansion of wind power, which overtook both coal and natural gas to become the second largest contributor by 2025.\n\nIn 2005, renewable sources already led the mix, with hydropower supplying 46% of total electricity and wind contributing 8%. Twenty years later, hydropower had edged down slightly to 42%, whereas wind power had more than quadrupled to 34%. Nuclear generation followed a similar upward path from a modest base, doubling from 6% to 12% over the two decades.\n\nBy contrast, both fossil fuels lost substantial ground. Coal experienced the steepest contraction, falling from nearly a quarter of generation (24%) to a negligible 3% in 2025. Natural gas also declined, though less abruptly, dropping from 16% to 9%. Together, the two fossil fuels shrank from 40% of the mix to just 12%.",
+      "outline": [
+        "Introduction — paraphrase what the two pie charts compare and the timeframe",
+        "Overview — hydropower stays first, fossil fuels shrink, wind surges to second place",
+        "Body 1 — renewables and nuclear: slight dip in hydro, fourfold rise in wind, doubling in nuclear",
+        "Body 2 — fossil fuels: collapse of coal, decline in gas, and their combined drop from 40% to 12%"
+      ],
+      "annotations": [
+        {
+          "quote": "Overall, hydropower remained the single largest source in both years, while fossil fuels contracted sharply.",
+          "note": "Overview gom nhóm theo bản chất (năng lượng sạch vs nhiên liệu hoá thạch) thay vì kể tên đủ 5 nguồn — đúng tư duy `main features` band 7.5–8.0."
+        },
+        {
+          "quote": "The most striking shift was the expansion of wind power, which overtook both coal and natural gas to become the second largest contributor by 2025.",
+          "note": "Nêu rõ sự **đảo thứ hạng** (`overtook ... to become the second largest`) — dấu hiệu đọc biểu đồ sâu thay vì chỉ liệt kê phần trăm."
+        },
+        {
+          "quote": "Twenty years later, hydropower had edged down slightly to 42%, whereas wind power had more than quadrupled to 34%.",
+          "note": "Quá khứ hoàn thành (`had edged down`, `had more than quadrupled`) chuẩn xác với mốc `Twenty years later`, và `more than quadrupled` thay cho `increased a lot`."
+        },
+        {
+          "quote": "Coal experienced the steepest contraction, falling from nearly a quarter of generation (24%) to a negligible 3% in 2025.",
+          "note": "Đổi 24% thành phân số `nearly a quarter` và dùng `a negligible 3%` giúp Lexical Resource rất tự nhiên."
+        },
+        {
+          "quote": "Together, the two fossil fuels shrank from 40% of the mix to just 12%.",
+          "note": "Cộng gộp hợp lý (24%+16% = 40% → 3%+9% = 12%) giúp kết đoạn bằng một nhận xét tổng quát sắc gọn."
+        }
+      ],
+      "keyLanguage": [
+        "contracted sharply",
+        "edged down slightly",
+        "more than quadrupled",
+        "from a modest base",
+        "lost substantial ground",
+        "a negligible 3%",
+        "shrank from 40% of the mix"
+      ],
+      "wordCount": 176
+    },
+    {
+      "id": "t1-table-spending",
+      "typeLabel": "Table",
+      "prompt": "The table below shows average weekly household spending (in euros) on five categories in four European countries in 2022.",
+      "visual": "Table (euros/week, 2022). Germany: Housing 260, Food 125, Transport 95, Healthcare 45, Leisure 75 (Total 600). France: 240, 140, 85, 40, 70 (Total 575). Spain: 180, 115, 65, 35, 65 (Total 460). Poland: 120, 95, 50, 30, 35 (Total 330).",
+      "visualData": {
+        "kind": "table",
+        "title": "Average weekly household spending in four European countries (2022)",
+        "subtitle": "Measured in euros (€) per week",
+        "headers": ["Country", "Housing", "Food", "Transport", "Healthcare", "Leisure", "Total"],
+        "rows": [
+          ["Germany", "260", "125", "95", "45", "75", "600"],
+          ["France", "240", "140", "85", "40", "70", "575"],
+          ["Spain", "180", "115", "65", "35", "65", "460"],
+          ["Poland", "120", "95", "50", "30", "35", "330"]
+        ]
+      },
+      "band": "8.0",
+      "essay": "The table compares average weekly household expenditure, measured in euros, across five categories in Germany, France, Spain and Poland in 2022.\n\nOverall, households in Germany and France spent substantially more each week than those in Spain and Poland. Despite these differences in total outlay, housing was consistently the largest expense in all four nations, whereas healthcare attracted the lowest spending everywhere.\n\nGermany recorded the highest weekly total at €600, closely followed by France at €575. Housing accounted for the greatest share in both countries, at €260 and €240 respectively, although French households outspent German ones on food (€140 against €125). Transport and leisure followed a similar pattern, with Germany leading slightly in both categories (€95 and €75).\n\nSpending levels were noticeably lower in Spain (€460) and lowest of all in Poland (€330), just over half the German figure. Even so, the internal ranking barely changed: housing (€180 in Spain; €120 in Poland) and food (€115 and €95) still absorbed the bulk of each weekly budget. Healthcare remained the smallest outlay across the entire table, ranging narrowly from €30 in Poland to €45 in Germany.",
+      "outline": [
+        "Introduction — paraphrase variables, unit (euros/week), countries and year",
+        "Overview — higher totals in Germany/France vs Spain/Poland; housing highest and healthcare lowest everywhere",
+        "Body 1 — high-spending pair (Germany & France), highlighting the sole exception where France leads on food",
+        "Body 2 — lower-spending pair (Spain & Poland), showing consistent ranking and narrow healthcare range"
+      ],
+      "annotations": [
+        {
+          "quote": "Despite these differences in total outlay, housing was consistently the largest expense in all four nations, whereas healthcare attracted the lowest spending everywhere.",
+          "note": "Overview mẫu mực cho dạng Table: tách rõ **mức tổng** (khác nhau) khỏi **thứ tự hạng mục** (giống nhau ở cả 4 nước)."
+        },
+        {
+          "quote": "Housing accounted for the greatest share in both countries, at €260 and €240 respectively, although French households outspent German ones on food (€140 against €125).",
+          "note": "Gom nhóm Đức–Pháp rồi chỉ ra **ngoại lệ duy nhất** (`outspent ... on food`) — chọn lọc thông minh thay vì đọc từng ô."
+        },
+        {
+          "quote": "Spending levels were noticeably lower in Spain (€460) and lowest of all in Poland (€330), just over half the German figure.",
+          "note": "So sánh tương đối (`just over half the German figure`) gắn hai đầu bảng với nhau, tăng mạnh Task Achievement."
+        },
+        {
+          "quote": "Even so, the internal ranking barely changed: housing (€180 in Spain; €120 in Poland) and food (€115 and €95) still absorbed the bulk of each weekly budget.",
+          "note": "`absorbed the bulk of` là collocation band 8 cho ngân sách; nén 4 ô dữ liệu vào một câu dễ đọc."
+        },
+        {
+          "quote": "Healthcare remained the smallest outlay across the entire table, ranging narrowly from €30 in Poland to €45 in Germany.",
+          "note": "Dùng `ranging narrowly from ... to ...` để tóm cả một cột 4 số trong 1 cụm mà không cần liệt kê hết."
+        }
+      ],
+      "keyLanguage": [
+        "total outlay",
+        "outspent German ones on",
+        "just over half the German figure",
+        "the internal ranking barely changed",
+        "absorbed the bulk of",
+        "ranging narrowly from ... to ...",
+        "respectively"
+      ],
+      "wordCount": 191
+    },
+    {
       "id": "t1-pie-table-spending",
+      "typeLabel": "Mixed: Pie + Table",
       "prompt": "The pie charts show how household spending in a country was divided among four categories in 2015 and 2025. The table shows average annual household expenditure in the same two years.",
       "visual": "Two pie charts. 2015: housing 30%, food 25%, transport 20%, other 25%. 2025: housing 40%, food 20%, transport 15%, other 25%. Table: average annual expenditure $20,000 (2015) and $25,000 (2025).",
+      "visualData": {
+        "kind": "pie",
+        "title": "Household budget shares & average annual expenditure (2015 vs 2025)",
+        "charts": [
+          {
+            "label": "2015",
+            "slices": [
+              { "name": "Housing", "value": 30 },
+              { "name": "Food", "value": 25 },
+              { "name": "Transport", "value": 20 },
+              { "name": "Other", "value": 25 }
+            ]
+          },
+          {
+            "label": "2025",
+            "slices": [
+              { "name": "Housing", "value": 40 },
+              { "name": "Food", "value": 20 },
+              { "name": "Transport", "value": 15 },
+              { "name": "Other", "value": 25 }
+            ]
+          }
+        ],
+        "companionTable": {
+          "title": "Average annual household expenditure",
+          "headers": ["Year", "Average annual expenditure"],
+          "rows": [
+            ["2015", "$20,000"],
+            ["2025", "$25,000"]
+          ]
+        }
+      },
       "band": "8.0",
       "essay": "The pie charts compare how household spending in a country was distributed across four categories in 2015 and 2025, and the table shows average annual expenditure per household in the same two years.\n\nOverall, housing took the largest share of the budget in both years and was the only category whose proportion rose. Food and transport accounted for less of the total by 2025, whereas the share spent on other items was unchanged. Because average expenditure rose by a quarter, only transport attracted a smaller sum in the final year.\n\nHousing represented 30% of the household budget in 2015, and this figure climbed to 40% a decade later. With average spending rising from $20,000 to $25,000, the annual housing bill grew from roughly $6,000 to $10,000. Other items held their share at 25% throughout, which meant that this category also absorbed a larger sum once the total increased.\n\nFood fell from 25% to 20%, moving below other items by 2025. The decline was one of share rather than of outlay: at around $5,000 in both years, the amount spent on food hardly moved. Transport recorded the sharpest proportional fall, from 20% to 15%, and it was the only category to receive less money overall, with the average household spending just under $3,750 on it by the end of the period.",
       "outline": [
@@ -706,8 +897,23 @@
     },
     {
       "id": "t1-process-notebooks",
+      "typeLabel": "Process (Tuyến tính)",
       "prompt": "The diagram shows a simplified process for making notebooks from used paper.",
       "visual": "Seven-stage linear flow: collect used paper, sort it, add water and pulp, filter the pulp, press into sheets, dry the sheets, cut and bind into notebooks.",
+      "visualData": {
+        "kind": "process",
+        "title": "Making notebooks from used paper (linear manufacturing process)",
+        "mode": "linear",
+        "steps": [
+          { "label": "Collect used paper", "detail": "Waste paper gathered from collection points" },
+          { "label": "Sort paper", "detail": "Separated by grade and contaminants removed" },
+          { "label": "Add water & pulp", "detail": "Soaked and broken down into wet fibre pulp" },
+          { "label": "Filter pulp", "detail": "Impurities strained to produce clean pulp" },
+          { "label": "Press into sheets", "detail": "Filtered pulp compressed into thin sheets" },
+          { "label": "Dry sheets", "detail": "Moisture removed from pressed paper sheets" },
+          { "label": "Cut & bind", "detail": "Trimmed to size and bound into notebooks" }
+        ]
+      },
       "band": "7.5",
       "essay": "The diagram illustrates how used paper is converted into notebooks, from the collection of waste material to the binding of the finished product.\n\nOverall, the process is linear and consists of seven stages, from the collection of used paper to the binding of finished notebooks. It falls into two broad phases: the paper is first reduced to a pulp, and this pulp is then pressed, dried, cut and bound.\n\nThe process begins with the collection of used paper, which is then sorted. Once this stage has been completed, water is added and the mixture is pulped. The resulting pulp is filtered in the next stage, at which point the material is ready to be formed into new sheets.\n\nIn the second phase, the filtered pulp is pressed into thin sheets. These are subsequently dried, after which they are cut to size. Cutting and binding appear as a single stage in the diagram, and the notebooks are then ready for use. No further processing is required once the books have been bound.",
       "outline": [
@@ -755,9 +961,106 @@
       "wordCount": 171
     },
     {
+      "id": "t1-process-salmon",
+      "typeLabel": "Process (Tuần hoàn)",
+      "prompt": "The diagram below illustrates the natural life cycle of the Atlantic salmon, from egg to adult fish.",
+      "visual": "Six-stage cyclical natural life cycle: (1) Eggs laid among reeds and small stones in slow-moving upper river (~5–6 months); (2) Fry (3–8 cm) move to fast-flowing lower river (~4 years); (3) Smolt (12–15 cm) migrate to the open sea; (4) Adult salmon (70–76 cm) spend ~5 years growing in the open sea; (5) Mature salmon swim back upstream to the upper river; (6) Spawning — adult salmon lay eggs and the cycle begins again.",
+      "visualData": {
+        "kind": "process",
+        "title": "Natural life cycle of the Atlantic salmon",
+        "mode": "cyclical",
+        "cycleLabel": "After spawning in the upper river, the newly laid eggs hatch in 5–6 months and restart the 9-to-10-year cycle.",
+        "steps": [
+          { "label": "Eggs in upper river", "detail": "Laid among reeds & pebbles; slow-moving water (5–6 months)" },
+          { "label": "Fry in lower river", "detail": "3–8 cm long; move to fast-flowing water (~4 years)" },
+          { "label": "Smolt migration", "detail": "Grow to 12–15 cm; migrate downstream to open sea" },
+          { "label": "Growth in open sea", "detail": "Spend ~5 years at sea, reaching 70–76 cm" },
+          { "label": "Upstream return", "detail": "Adult salmon migrate back up to upper river" },
+          { "label": "Spawning", "detail": "Lay new eggs in gravel beds; cycle repeats" }
+        ]
+      },
+      "band": "8.0",
+      "essay": "The diagram illustrates the stages in the natural life cycle of the Atlantic salmon as it moves between river and ocean habitats.\n\nOverall, the cycle is continuous and consists of six main stages spanning roughly nine to ten years. During this time, the fish grows from a tiny fry of a few centimetres into a mature adult measuring over 70 cm, migrating from freshwater rivers to the open sea before returning upstream to reproduce.\n\nThe cycle begins in the slow-moving upper reaches of a river, where adult salmon lay their eggs among reeds and small stones. After five to six months, these eggs hatch into fry measuring between 3 and 8 cm. The young fish then move downstream into the fast-flowing lower river, where they remain for approximately four years.\n\nOnce they reach 12 to 15 cm in length, the fish become smolts and migrate out to the open sea. They spend around five years in marine waters, growing substantially into full-sized adults of 70 to 76 cm. Finally, mature salmon swim back upstream to their birthplace in the upper river to spawn, at which point the cycle starts anew.",
+      "outline": [
+        "Introduction — paraphrase what the diagram shows and the freshwater–ocean movement",
+        "Overview — cyclical, six stages, ~9–10 years, dramatic growth and round-trip migration",
+        "Body 1 — freshwater phase: eggs in slow upper river (5–6 months) → fry in fast lower river (~4 years)",
+        "Body 2 — marine phase & return: smolt migration → 5-year growth at sea → upstream return and spawning"
+      ],
+      "annotations": [
+        {
+          "quote": "Overall, the cycle is continuous and consists of six main stages spanning roughly nine to ten years.",
+          "note": "Overview của Process tự nhiên nêu ngay tính chất **tuần hoàn** (`continuous`), số bước (`six main stages`) và tổng thời gian (~9–10 năm)."
+        },
+        {
+          "quote": "During this time, the fish grows from a tiny fry of a few centimetres into a mature adult measuring over 70 cm, migrating from freshwater rivers to the open sea before returning upstream to reproduce.",
+          "note": "Khác với quy trình nhà máy (chủ yếu bị động), quy trình tự nhiên dùng **chủ động** (`grows`, `migrating`, `returning`) vì con cá tự thực hiện hành động."
+        },
+        {
+          "quote": "The cycle begins in the slow-moving upper reaches of a river, where adult salmon lay their eggs among reeds and small stones.",
+          "note": "Mệnh đề quan hệ chỉ nơi chốn (`where`) gắn môi trường sống với hành động trong một câu mượt mà."
+        },
+        {
+          "quote": "Once they reach 12 to 15 cm in length, the fish become smolts and migrate out to the open sea.",
+          "note": "Đoạn Body 2 mở bằng mốc chuyển pha (`Once they reach...`) — chia đúng điểm cá rời sông ra biển."
+        },
+        {
+          "quote": "Finally, mature salmon swim back upstream to their birthplace in the upper river to spawn, at which point the cycle starts anew.",
+          "note": "`at which point the cycle starts anew` khép vòng tuần hoàn rất tinh tế — công thức chốt bài band 8 cho mọi dạng cyclical process."
+        }
+      ],
+      "keyLanguage": [
+        "spanning roughly nine to ten years",
+        "freshwater rivers",
+        "upper reaches of a river",
+        "move downstream into",
+        "migrate out to the open sea",
+        "growing substantially into",
+        "at which point the cycle starts anew"
+      ],
+      "wordCount": 195
+    },
+    {
       "id": "t1-map-park",
+      "typeLabel": "Map (Bản đồ)",
       "prompt": "The maps show the layout of a public park in 2010 and 2025.",
       "visual": "Two plan views of the same park. 2010: pond in the north-west, playground in the centre-north, trees to its east, flower garden and lawn in the south, entrance in the south-west, path along the southern edge. 2025: café replaces the pond, car park replaces the flower garden, sports court replaces the lawn; playground, trees, entrance and paths unchanged.",
+      "visualData": {
+        "kind": "map",
+        "title": "Public park layout redevelopment (2010 vs 2025)",
+        "panels": [
+          {
+            "label": "2010",
+            "items": [
+              { "label": "Pond", "x": 16, "y": 16, "w": 84, "h": 62, "tone": "water" },
+              { "label": "Playground", "x": 114, "y": 16, "w": 92, "h": 62, "tone": "sport" },
+              { "label": "Trees", "x": 220, "y": 16, "w": 84, "h": 62, "tone": "green" },
+              { "label": "Flower\nGarden", "x": 64, "y": 106, "w": 106, "h": 58, "tone": "farm" },
+              { "label": "Open Lawn", "x": 184, "y": 106, "w": 120, "h": 58, "tone": "green" },
+              { "label": "Entrance", "x": 16, "y": 176, "w": 66, "h": 22, "tone": "building" }
+            ],
+            "paths": [
+              { "d": "M 82 187 L 304 187", "label": "Southern path", "labelX": 200, "labelY": 180 },
+              { "d": "M 160 187 L 160 78" }
+            ]
+          },
+          {
+            "label": "2025",
+            "items": [
+              { "label": "Café", "x": 16, "y": 16, "w": 84, "h": 62, "tone": "building", "changed": true },
+              { "label": "Playground\n(Unchanged)", "x": 114, "y": 16, "w": 92, "h": 62, "tone": "sport" },
+              { "label": "Trees\n(Unchanged)", "x": 220, "y": 16, "w": 84, "h": 62, "tone": "green" },
+              { "label": "Car Park", "x": 64, "y": 106, "w": 106, "h": 58, "tone": "parking", "changed": true },
+              { "label": "Sports Court", "x": 184, "y": 106, "w": 120, "h": 58, "tone": "sport", "changed": true },
+              { "label": "Entrance", "x": 16, "y": 176, "w": 66, "h": 22, "tone": "building" }
+            ],
+            "paths": [
+              { "d": "M 82 187 L 304 187", "label": "Southern path (unchanged)", "labelX": 200, "labelY": 180 },
+              { "d": "M 160 187 L 160 78" }
+            ]
+          }
+        ]
+      },
       "band": "7.5",
       "essay": "The maps compare the layout of a public park in 2010 and 2025.\n\nOverall, the park was substantially redeveloped over the fifteen-year period. Three new facilities — a café, a car park and a sports court — replaced existing features, whereas the playground, the trees, the entrance and the paths were retained.\n\nIn the north-western corner, the pond shown in 2010 had given way to a café by 2025. The playground occupied the centre of the northern section in both years, and the trees to its east were left untouched, so the northern half of the park changed only in its western corner.\n\nThe southern section experienced more extensive change. The flower garden on the western side made way for a car park, while the open lawn to the east was removed and a sports court built in its place. By contrast, the entrance in the south-western corner stayed where it was, and the path along the southern edge, together with its branch leading north to the playground, followed the same route in both years.",
       "outline": [

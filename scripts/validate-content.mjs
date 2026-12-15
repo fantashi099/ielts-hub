@@ -27,8 +27,9 @@ const levels = new Set(['B1', 'B2', 'C1']);
 const blockTypes = new Set(['p', 'list', 'table', 'callout', 'quote', 'compare']);
 const promptTypes = new Set([
   'opinion', 'discussion', 'advantage-disadvantage', 'problem-solution', 'two-part',
-  'positive-negative', 'line-graph', 'bar-chart', 'pie-chart', 'table', 'process', 'map',
+  'positive-negative', 'line-graph', 'bar-chart', 'pie-chart', 'table', 'process', 'map', 'mixed',
 ]);
+const visualKinds = new Set(['line', 'bar', 'pie', 'table', 'process', 'map']);
 
 const errors = [];
 const warnings = [];
@@ -260,6 +261,41 @@ function validateBlocks(file, blocks, where) {
   });
 }
 
+function validateVisualData(file, v, tag) {
+  if (!v || typeof v !== 'object') return err(file, `${tag}: visualData must be an object`);
+  if (!visualKinds.has(v.kind)) return err(file, `${tag}: visualData.kind "${v.kind}" invalid`);
+  if (!isStr(v.title)) err(file, `${tag}: visualData.title missing`);
+  if (v.kind === 'line') {
+    if (!isStrArr(v.labels, 2)) err(file, `${tag}: line visual needs 2+ labels`);
+    if (!Array.isArray(v.series) || !v.series.length) err(file, `${tag}: line visual needs series`);
+    (v.series || []).forEach((s, i) => {
+      if (!isStr(s.name) || !Array.isArray(s.values) || s.values.length !== v.labels.length)
+        err(file, `${tag}: line series[${i}] values length mismatch`);
+    });
+  } else if (v.kind === 'bar') {
+    if (!isStrArr(v.categories, 2)) err(file, `${tag}: bar visual needs 2+ categories`);
+    if (!Array.isArray(v.series) || !v.series.length) err(file, `${tag}: bar visual needs series`);
+    (v.series || []).forEach((s, i) => {
+      if (!isStr(s.name) || !Array.isArray(s.values) || s.values.length !== v.categories.length)
+        err(file, `${tag}: bar series[${i}] values length mismatch`);
+    });
+  } else if (v.kind === 'pie') {
+    if (!Array.isArray(v.charts) || !v.charts.length) err(file, `${tag}: pie visual needs charts`);
+    (v.charts || []).forEach((c, i) => {
+      if (!isStr(c.label) || !Array.isArray(c.slices) || c.slices.length < 2)
+        err(file, `${tag}: pie charts[${i}] invalid`);
+    });
+  } else if (v.kind === 'table') {
+    if (!isStrArr(v.headers, 2) || !Array.isArray(v.rows) || !v.rows.length)
+      err(file, `${tag}: table visual needs headers and rows`);
+  } else if (v.kind === 'process') {
+    if (!['linear', 'cyclical'].includes(v.mode)) err(file, `${tag}: process mode must be linear|cyclical`);
+    if (!Array.isArray(v.steps) || v.steps.length < 3) err(file, `${tag}: process needs 3+ steps`);
+  } else if (v.kind === 'map') {
+    if (!Array.isArray(v.panels) || v.panels.length !== 2) err(file, `${tag}: map needs 2 panels`);
+  }
+}
+
 function validateWriting(file, data, expectedSlug) {
   if (data.slug !== expectedSlug) err(file, `slug must be "${expectedSlug}"`);
   if (!isStr(data.title)) err(file, 'title missing');
@@ -302,6 +338,10 @@ function validateWriting(file, data, expectedSlug) {
       else if (isStr(m.essay) && !m.essay.includes(a.quote))
         err(file, `${tag}.annotations[${ai}].quote is not verbatim in essay: "${a.quote.slice(0, 60)}..."`);
     });
+    if (expectedSlug === 'task1') {
+      if (!m.visualData) err(file, `${tag}: Task 1 model requires visualData`);
+      else validateVisualData(file, m.visualData, tag);
+    }
     if (!isStrArr(m.keyLanguage, 5)) err(file, `${tag}: keyLanguage needs 5+`);
   });
 }
@@ -338,6 +378,10 @@ function validatePrompts(file, data) {
     if (!promptTypes.has(p.type)) err(file, `${tag}: type "${p.type}" invalid`);
     if (!isStr(p.prompt)) err(file, `${tag}: prompt missing`);
     if (Number(p.task) === 1 && p.type === 'opinion') err(file, `${tag}: Task 1 cannot be opinion`);
+    if (String(p.task) === '1') {
+      if (!p.visualData) err(file, `${tag}: Task 1 prompt requires visualData`);
+      else validateVisualData(file, p.visualData, tag);
+    }
     if (!Number.isInteger(p.timeMinutes) || !Number.isInteger(p.minWords)) err(file, `${tag}: timeMinutes/minWords must be integers`);
     if (!isStrArr(p.ideaBank, 3)) err(file, `${tag}: ideaBank needs 3+`);
     if (!isStrArr(p.structure, 3)) err(file, `${tag}: structure needs 3+`);
